@@ -4,14 +4,14 @@
 
 ## Produtos (cadastro ou compra direta)
 - Barberias — sistema de gestão para barbearias; a partir de R$ 49/mês, 14 dias grátis: https://barberias.com.br/
-- Members — área de membros para vender cursos e conteúdos digitais; 6,99% por venda: https://members.ia.br/
+- Members — área de membros para vender cursos e conteúdos digitais; taxa padrão de 6,99% sobre o líquido após as tarifas do processador, com tarifas do Asaas à parte: https://members.ia.br/. Política de taxas: https://members.ia.br/politica-de-taxas
 - Viajeki — planejamento de viagens em grupo com IA; grátis, roteiro com IA por R$ 19,90: https://viajeki.com.br/
 - AG LABS App — imagens, vídeos, narrações e músicas com IA; 120 créditos grátis, planos a partir de R$ 26,32/mês: https://aglabs.app.br/sobre
 - MeCard — cartão de visita digital e página profissional; grátis, Pro por R$ 9,90/mês: https://mecard.com.br/
 - VibeKit — 52 templates React; R$ 97, pagamento único: https://templates.aglabs.ia.br/
 
 ## Serviços da AG LABS
-- Site profissional — R$ 497 + R$ 97/mês: https://lp.aglabs.ia.br/
+- Site profissional — oferta padrão com domínio .com.br; R$ 497 de criação + R$ 97/mês de hospedagem, SSL, suporte e uma atualização mensal. Primeira versão em até 48 horas após confirmar o escopo, o pagamento e receber os materiais necessários. Projetos com escopo adicional recebem orçamento próprio: https://lp.aglabs.ia.br/
 - Atendente de IA para WhatsApp — a partir de R$ 147/mês: https://rag.aglabs.ia.br/
 - Automações (Workflows) — sob proposta: https://wf.aglabs.ia.br/
 
