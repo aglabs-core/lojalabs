@@ -8,6 +8,8 @@ export type Product = {
   description: string;
   /** Condição de entrada, como aparece na página do produto. */
   price: string;
+  priceNote?: string;
+  feesHref?: string;
   cta: string;
   href: string;
   /** Página descritiva, quando o botão leva direto para dentro do app. */
@@ -19,6 +21,8 @@ export type Service = {
   name: string;
   description: string;
   price: string;
+  priceNote?: string;
+  cta?: string;
   image: string;
   href: string;
 };
@@ -49,6 +53,9 @@ export const PRODUCTS: Product[] = [
     description:
       "Área de membros para hospedar, vender e entregar cursos e conteúdos digitais.",
     price: "6,99% por venda",
+    priceNote:
+      "Taxa padrão sobre o líquido após as tarifas do processador. As tarifas do Asaas são cobradas à parte.",
+    feesHref: "https://members.ia.br/politica-de-taxas",
     cta: "Conhecer",
     href: "https://members.ia.br/",
     logo: "/logos/members.png",
@@ -97,8 +104,11 @@ export const SERVICES: Service[] = [
   {
     name: "Site profissional",
     description:
-      "Landing page ou site para o seu negócio, com domínio .com.br incluso e primeira versão em até 48 horas.",
+      "Landing page ou site na oferta padrão da AG LABS, com domínio .com.br incluso. Primeira versão em até 48 horas após confirmar o escopo, o pagamento e receber os materiais necessários.",
     price: "R$ 497 + R$ 97/mês",
+    priceNote:
+      "R$ 497 de criação + R$ 97/mês de hospedagem, SSL, suporte e uma atualização mensal. Projetos com escopo adicional recebem orçamento próprio.",
+    cta: "Ver a oferta e pedir orçamento",
     image: "/cards/websites.webp",
     href: "https://lp.aglabs.ia.br/",
   },

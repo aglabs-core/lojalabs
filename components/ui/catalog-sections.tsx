@@ -65,6 +65,16 @@ export function CatalogSections() {
               </p>
               <p className="mb-6 mt-4 text-sm font-medium text-foreground">
                 {product.price}
+                {product.priceNote && (
+                  <span className="mt-2 block font-normal leading-relaxed text-muted-foreground">
+                    {product.priceNote}{" "}
+                    {product.feesHref && (
+                      <a href={product.feesHref} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-foreground">
+                        Consulte a política de taxas.
+                      </a>
+                    )}
+                  </span>
+                )}
               </p>
               <a
                 href={product.href}
@@ -118,8 +128,13 @@ export function CatalogSections() {
                   <p className="mt-4 text-sm font-medium text-foreground">
                     {service.price}
                   </p>
+                  {service.priceNote && (
+                    <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                      {service.priceNote}
+                    </p>
+                  )}
                   <span className="mt-auto inline-flex items-center gap-1 pt-6 text-sm font-semibold text-primary">
-                    Ver detalhes
+                    {service.cta ?? "Ver detalhes"}
                     <ArrowUpRight aria-hidden="true" className="size-4" />
                   </span>
                 </div>
