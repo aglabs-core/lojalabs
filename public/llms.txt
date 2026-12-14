@@ -16,9 +16,8 @@
 - Automações (Workflows) — sob proposta: https://wf.aglabs.ia.br/
 
 ## Packs digitais (ofertas independentes de Antonio Garcia)
-- Cortes Virais — cortes de vídeo para redes sociais: https://cortes.lojalabs.com.br/
 - Pack Canva — templates para Canva: https://pack.lojalabs.com.br/
-- Achadinhos — produtos recomendados (afiliados): https://afiliados-aeq.pages.dev/amz/
+- Achadinhos — produtos recomendados (afiliados): https://afag.shop/
 
 ## Sobre a AG LABS
 A AG LABS é uma empresa brasileira de inteligência artificial aplicada a negócios: agentes de IA, automação de processos, integrações de dados e websites de alto desempenho.

@@ -133,12 +133,6 @@ export const SERVICES: Service[] = [
 // Ofertas independentes de Antonio Garcia, vendidas na página de cada uma.
 export const PACKS: Pack[] = [
   {
-    name: "Cortes Virais",
-    description: "Pack de cortes de vídeo prontos para redes sociais.",
-    image: "/cards/cortes-virais.webp",
-    href: "https://cortes.lojalabs.com.br/",
-  },
-  {
     name: "Pack Canva",
     description: "Pacote de templates editáveis no Canva.",
     image: "/cards/pack-canva.webp",
@@ -148,6 +142,6 @@ export const PACKS: Pack[] = [
     name: "Achadinhos",
     description: "Seleção de produtos recomendados, com links de afiliado.",
     image: "/cards/achadinhos.webp",
-    href: "https://afiliados-aeq.pages.dev/amz/",
+    href: "https://afag.shop/",
   },
 ];

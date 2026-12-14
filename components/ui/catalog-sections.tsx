@@ -1,3 +1,4 @@
+import { DadosComerciais } from "@/components/dados-comerciais";
 import { ArrowUpRight, LayoutTemplate, MessageCircle } from "lucide-react";
 import { PACKS, PRODUCTS, SERVICES, WHATSAPP_URL } from "@/lib/catalog";
 
@@ -173,6 +174,7 @@ export function CatalogSections() {
             <li key={pack.name}>
               <a
                 href={pack.href}
+                data-campaign-link={pack.href === "https://pack.lojalabs.com.br/" ? "" : undefined}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="group flex h-full flex-col overflow-hidden rounded-3xl border border-white/10 bg-muted/50 transition-colors hover:border-primary/40"
@@ -248,6 +250,7 @@ export function CatalogSections() {
             WhatsApp
           </a>
         </nav>
+        <DadosComerciais />
       </footer>
     </div>
   );
