@@ -28,6 +28,7 @@ export type Service = {
 };
 
 export type Pack = {
+  price?: string;
   name: string;
   description: string;
   image: string;
@@ -130,19 +131,35 @@ export const SERVICES: Service[] = [
   },
 ];
 
-// Ofertas independentes de Antonio Garcia, vendidas na página de cada uma.
+// Os preços abaixo correspondem às ofertas padrão da Members.
 export const PACKS: Pack[] = [
   {
-    name: "Cortes Virais",
-    description: "Pack de cortes de vídeo prontos para redes sociais.",
-    image: "/cards/cortes-virais.webp",
-    href: "https://cortes.lojalabs.com.br/",
+    name: "Fornecedores de moda",
+    description: "PDF com contatos de atacado em 12 segmentos. Consulte o pedido mínimo e o frete com cada fornecedor.",
+    image: "/cards/avulsos/fornecedores-moda.svg",
+    href: "https://members.ia.br/marketplace/lista-de-1681-fornecedores-j25ll",
+    price: "R$ 27",
   },
   {
-    name: "Pack Canva",
-    description: "Pacote de templates editáveis no Canva.",
-    image: "/cards/pack-canva.webp",
-    href: "https://pack.lojalabs.com.br/",
+    name: "Pack de Templates Canva",
+    description: "Modelos por tema. Aulas de lançamentos, roupas e promoção no módulo Lojas. Alguns elementos podem exigir Canva Pro.",
+    image: "/cards/avulsos/templates-canva.svg",
+    href: "https://members.ia.br/marketplace/123",
+    price: "R$ 17",
+  },
+  {
+    name: "Lista de 20 Produtos",
+    description: "Uma lista em PDF de duas páginas para comparar ideias. Confira as condições de uso e revenda de cada item.",
+    image: "/cards/avulsos/lista-20-produtos.svg",
+    href: "https://members.ia.br/marketplace/20-produtos-digitais-que-vendem-ab5zf",
+    price: "R$ 27",
+  },
+  {
+    name: "Cortes Virais",
+    description: "Aulas com links externos. Confira a origem e as permissões de cada vídeo antes de usar ou publicar.",
+    image: "/cards/avulsos/cortes-virais.svg",
+    href: "https://members.ia.br/marketplace/canva-pro",
+    price: "R$ 17",
   },
   {
     name: "Achadinhos",
