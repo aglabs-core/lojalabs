@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quanto custa cada peça com o frete? | Loja Labs</title>
+<meta name="description" content="Compare duas cotações de moda no atacado. Some o frete e as taxas e veja o custo por peça e o total de cada pedido. Grátis, sem cadastro.">
+<meta name="theme-color" content="#10223b">
+<meta name="referrer" content="no-referrer">
+<link rel="canonical" href="https://lojalabs.com.br/comparar-atacado/">
+<meta property="og:title" content="Qual pedido de atacado custa menos por peça?">
+<meta property="og:description" content="Compare duas cotações com frete e taxas. Grátis, sem cadastro.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://lojalabs.com.br/comparar-atacado/">
+<meta property="og:image" content="https://lojalabs.com.br/og-cover.jpg">
+<link rel="icon" href="data:,">
+<style>
+:root{--ink:#10223b;--blue:#1750bb;--teal:#086455;--muted:#46566b;--line:#d7dfe9;--warm:#ffe5ab;--soft:#e8f0ff;color-scheme:light}
+*{box-sizing:border-box}body{margin:0;background:#f3f6fa;font:16px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;color:var(--ink)}
+p,h1,h2,h3,dl,dd{margin:0}a{color:inherit;text-underline-offset:.22em}button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid #ce5700;outline-offset:3px}button,a.cta{display:inline-flex;cursor:pointer;align-items:center;justify-content:center;gap:12px;border-radius:9px;text-decoration:none;min-height:46px;font-weight:700;padding:10px 16px;font-size:.92rem;border:1px solid var(--line);background:#fff;line-height:1.25}
+button:hover{border-color:#6585ae;background:#f4f7ff}a:hover{text-decoration:underline}
+.wrap{max-width:1112px;width:calc(100% - 72px);margin-inline:auto}
+header,.hero{background:var(--ink);color:white}
+header .wrap,footer .wrap,.between{display:flex;align-items:center;justify-content:space-between;gap:14px}
+header .wrap{min-height:67px;border-bottom:1px solid #38506d}.logo{display:inline-flex;align-items:center;gap:9px;font-weight:760;letter-spacing:-.045em;font-size:1.23rem;text-decoration:none}.logo svg{width:26px;flex:none}
+.label{font-size:.71rem;font-weight:700;letter-spacing:.11em;text-transform:uppercase}
+header .label{color:#cae0fe}
+.hero .wrap{display:flex;align-items:center;justify-content:space-between;gap:50px;padding-top:35px;padding-bottom:66px}
+.hero .eyebrow{color:var(--warm);margin-bottom:10px}
+h1{max-width:685px;font-size:clamp(2.6rem,4.3vw,3.5rem);line-height:1.02;letter-spacing:-.055em;text-wrap:balance}h1 span{color:#aed2ff}
+.hero .intro{max-width:610px;color:#dbebff;margin-top:16px;font-size:1.03rem;line-height:1.5}
+.math{max-width:280px;flex:0 0 27%;padding:19px 25px;background:#1b3656;border-radius:15px;border:1px solid #466482}
+.math .label{color:#bfd9ff}.formula{margin:9px 0 2px;font-weight:600;text-align:center}.formula span{display:block;border-bottom:1px solid #c1d4ed;padding-bottom:7px;margin-bottom:7px}
+main{margin-top:-35px}.board{display:grid;grid-template-columns:1.27fr 1fr;gap:20px;align-items:start}
+.box{background:#fff;border:1px solid #d7e0eb;border-radius:17px;padding:25px 27px;box-shadow:0 4px 12px #0c2c4c08}
+h2{font-size:1.34rem;letter-spacing:-.035em;line-height:1.18;text-wrap:balance}
+.minor,.helper{color:var(--muted);font-size:.9rem}.helper{margin-top:8px;line-height:1.45}
+.between{gap:10px;flex-wrap:wrap}.minor{font-size:.855rem}
+.tools{display:flex;gap:8px;flex-wrap:wrap;margin:17px 0 22px}.tools button{border-radius:8px;padding:9px 13px;min-height:44px;color:#174994}.tools button:first-child{background:var(--soft);border-color:#ccdbfb}.tools button:first-child:hover{border-color:#2f65c8}.tools button:last-child{color:var(--muted)}
+.matrix{display:grid;grid-template-columns:1.22fr repeat(2,1fr);column-gap:12px;row-gap:12px;align-items:center}.matrix>*{min-width:0}
+.matrix .col{font-weight:700;text-align:center;padding:7px 0;border-radius:8px;font-size:.87rem}
+.a{color:#174994;background:#e8f0ff}.b{color:var(--teal);background:#dff4eb}
+.row{font-weight:600;line-height:1.27;font-size:.94rem}.row small{display:block;font-weight:400;color:var(--muted);margin-top:3px;font-size:.79rem}
+input{width:100%;padding:11px 9px;border-radius:8px;border:1px solid #b1bece;text-align:right;min-height:47px;background:#fff;font-variant-numeric:tabular-nums}
+input:focus{border-color:var(--blue)}input::placeholder{color:#65748a}
+input[aria-invalid=true]{border:2px solid #ad3921;background:#fffaf7}
+#error{color:#9f321c;font-weight:bold;margin-top:12px;font-size:.9rem}
+[hidden]{display:none!important}
+.note{margin:18px 0 0;border-top:1px solid var(--line);padding-top:14px;display:flex;align-items:flex-start;gap:9px}
+.note svg{width:18px;flex:none}.note span{flex:1}.box .label{color:var(--blue);display:block}
+.right h2{margin:7px 0 12px;font-size:1.48rem}.empty{padding:20px 0 0}.empty p{margin:9px 0 0;color:var(--muted);font-size:.95rem}
+.result{font-variant-numeric:tabular-nums}
+.offerline{display:grid;gap:11px;grid-template-columns:1fr 1fr;margin:20px 0 14px}.offerline div{padding:13px;border-radius:12px;min-width:0}.offerline dt{font-size:.86rem;font-weight:600}.offerline dd{font-size:clamp(1.27rem,2.05vw,1.6rem);font-weight:700;line-height:1.27;letter-spacing:-.04em;overflow-wrap:anywhere;margin-top:5px}
+.offerline dd+dd{overflow-wrap:anywhere;font-size:.86rem;letter-spacing:normal;font-weight:500}
+.result .about{overflow-wrap:anywhere;font-size:.96rem;margin:9px 0 0}.tag{display:inline-block;border-radius:5px;font-size:.73rem;font-weight:700;color:#6c4100;background:#ffedc2;padding:4px 8px;margin-top:10px}
+#exportar{margin-top:15px;width:100%;color:#164998}
+#resumo{font-size:1.35rem;font-weight:750;line-height:1.22;text-wrap:balance;letter-spacing:-.035em}
+.extra{padding:24px 26px;margin-top:16px;border:1px solid #ccdcec;box-shadow:none;background:#e9f1fe;border-radius:17px}.extra p{font-size:.94rem;line-height:1.5;color:#2d486a;margin:10px 0 17px}
+.extra h2{font-size:1.24rem}.extra h2 small{display:block;font-size:.81rem;letter-spacing:0;color:#415472;font-weight:550;margin-bottom:11px}
+a.cta{background:var(--blue);border-color:var(--blue);color:#fff;min-height:48px;width:100%}a.cta:hover{background:#123e96;text-decoration:none}
+.extra .price{display:block;margin-top:9px;text-align:center;color:#40536d;font-size:.81rem}
+.learn{margin:24px 0 38px}.learn .copy{margin-top:17px;padding:18px 22px;border-radius:10px;background:#f5f7fb;border-left:4px solid #4d7aca;line-height:1.62}
+.learn summary{cursor:pointer;padding:15px 0 4px;font-weight:650;color:var(--blue);text-decoration:underline;text-underline-offset:3px}
+.learn details p{font-size:.93rem;max-width:820px;margin-top:10px}.learn h2{font-size:1.28rem}
+footer .wrap{padding:20px 0 30px;border-top:1px solid var(--line);color:var(--muted);font-size:.82rem;flex-wrap:wrap}
+@media(max-width:920px){.wrap{width:calc(100% - 40px)}.box,.extra{padding:21px}.board{grid-template-columns:1.19fr 1fr;gap:14px}.math{padding-inline:17px;flex-basis:32%}.hero .wrap{gap:30px}.matrix{column-gap:8px}}
+@media(max-width:790px){.board{grid-template-columns:minmax(0,1fr)}.wrap{max-width:590px}.math{display:none}.hero .wrap{padding-top:28px;padding-bottom:60px}.offerline dd{font-size:1.55rem}.offerline>div{padding:16px}.extra{margin-top:14px}.learn{margin-top:14px}.label{font-size:.68rem}.right h2{font-size:1.33rem}}
+@media(max-width:510px){.wrap{width:calc(100% - 28px)}.hero h1{font-size:2.25rem}.hero .wrap{padding-top:23px;padding-bottom:49px}.hero .intro{margin-top:10px;font-size:.945rem}.hero .eyebrow{margin-bottom:9px}header .wrap{min-height:53px}.logo{font-size:1.1rem}.logo svg{width:23px}.label{font-size:.63rem}.box,.extra{padding:18px 15px;border-radius:13px}.box h2{font-size:1.23rem}.helper{font-size:.875rem}.tools{margin:13px 0}.matrix{grid-template-columns:1.1fr repeat(2,1fr);row-gap:9px;column-gap:7px}.row{font-size:.87rem}.row small{font-size:.75rem}input{font-size:1rem;padding:8px 6px;min-height:44px}.matrix .col{font-size:.82rem}.minor{font-size:.815rem}.learn .copy{padding:13px 15px;font-size:.95rem}.offerline{gap:8px}.offerline>div{padding:11px}.offerline dd{font-size:1.36rem}.note{margin-top:13px;padding-top:13px}.right h2{font-size:1.25rem}footer .wrap{gap:6px}}
+@media(max-width:355px){.wrap{width:calc(100% - 20px)}.box{padding:16px 12px}.hero h1{font-size:2rem}.hero .intro{font-size:.9rem}.row{font-size:.82rem}.tools button{font-size:.83rem;padding:8px 11px}.matrix .col{font-size:.77rem}.tools{gap:6px}.offerline dd{font-size:1.16rem}.label{letter-spacing:.045em}.matrix{column-gap:5px}}
+@media print{body{background:white;color:#111;font-size:11pt}header,.extra,footer,.math,.tools,#exportar,.learn,.hero .intro,.note,.hero .eyebrow{display:none}.hero{background:white;color:#111}.hero .wrap{padding:0 0 18px}.hero h1,.hero h1 span{color:#111;font-size:20pt}.wrap{width:100%}main{margin:0}.board{display:block}.box{break-inside:avoid;padding:15px;box-shadow:none;margin-bottom:12px}.matrix{row-gap:4px}input{min-height:34px;padding:5px}.offerline>div{border:1px solid #aaa}.offerline dd{font-size:15pt}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="https://lojalabs.com.br/#packs" aria-label="Loja Labs, início"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.65" aria-hidden="true"><path d="M2 6L12 1 22 6 12 11Z" fill="#659dff"/><path d="M2 6v12l10 5 10-5V6M12 11v12M7 3.5l10 5v4"/></svg>Loja Labs</a><span class="label">Moda no atacado</span></div></header>
+<div class="hero"><div class="wrap"><div>
+<p class="label eyebrow">Comparador gratuito</p>
+<h1>Quanto custa cada peça <span>com o frete?</span></h1>
+<p class="intro">Compare duas cotações. Veja quanto sai cada peça e quanto dinheiro você precisa para fechar cada pedido.</p>
+</div><div class="math"><p class="label">Custo por peça</p><p class="formula"><span>Mercadoria + frete + taxas</span>Quantidade de peças</p></div></div></div>
+<main id="principal"><div class="wrap">
+<noscript><p class="box">Ative o JavaScript para calcular automaticamente. No papel, some o valor da mercadoria, o frete e as taxas. Divida o total pelo número de peças.</p></noscript>
+<div class="board">
+<section class="box" aria-labelledby="preencher">
+<h2 id="preencher">Monte a comparação</h2><p class="helper" id="regras">Use valores em reais. Se o frete ou as taxas forem grátis, preencha com zero.</p>
+<div class="tools"><button type="button" id="exemplo">Usar exemplo</button><button type="button" id="limpar">Limpar</button></div>
+<div class="matrix" aria-describedby="regras">
+<div class="minor">Cotação</div><div class="col a">Pedido A</div><div class="col b">Pedido B</div>
+<div class="row">Peças<small>Quantidade</small></div>
+<input id="qa" aria-label="Quantidade de peças do pedido A" inputmode="numeric" autocomplete="off" maxlength="24" placeholder="—">
+<input id="qb" aria-label="Quantidade de peças do pedido B" inputmode="numeric" autocomplete="off" maxlength="24" placeholder="—">
+<div class="row">Cada peça<small>Preço unitário</small></div>
+<input id="pa" aria-label="Preço unitário do pedido A em reais" inputmode="decimal" autocomplete="off" maxlength="24" placeholder="R$">
+<input id="pb" aria-label="Preço unitário do pedido B em reais" inputmode="decimal" autocomplete="off" maxlength="24" placeholder="R$">
+<div class="row">Frete<small>Do pedido</small></div>
+<input id="fa" aria-label="Frete total do pedido A em reais" inputmode="decimal" autocomplete="off" maxlength="24" placeholder="R$">
+<input id="fb" aria-label="Frete total do pedido B em reais" inputmode="decimal" autocomplete="off" maxlength="24" placeholder="R$">
+<div class="row">Outras taxas<small>Do pedido</small></div>
+<input id="ta" aria-label="Outras taxas do pedido A em reais" inputmode="decimal" autocomplete="off" maxlength="24" placeholder="R$">
+<input id="tb" aria-label="Outras taxas do pedido B em reais" inputmode="decimal" autocomplete="off" maxlength="24" placeholder="R$">
+</div>
+<p role="alert" id="error" hidden></p>
+<p class="note minor"><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3.5" y="8" width="13" height="10" rx="2"/><path d="M6 8V6a4 4 0 0 1 8 0v2m-4 4v2"/></svg><span>O cálculo acontece no seu aparelho. A página não envia suas cotações.</span></p>
+</section>
+<div class="right">
+<section class="box" aria-labelledby="resultado">
+<span class="label">Resultado</span><h2 id="resultado">Custo por peça</h2>
+<div class="result" role="status" aria-live="polite" aria-atomic="true">
+<p class="tag" id="simulado" hidden>Valores de exemplo</p>
+<div class="offerline"><div class="a"><dl><dt>Pedido A</dt><dd id="ua">—</dd><dd id="va">Falta preencher</dd></dl></div><div class="b"><dl><dt>Pedido B</dt><dd id="ub">—</dd><dd id="vb">Falta preencher</dd></dl></div></div>
+<p id="resumo">Comece pelas quantidades.</p>
+<p class="about minor" id="detalhe">Preencha uma coluna para ver o custo. Complete a outra para comparar.</p>
+</div>
+<button type="button" id="exportar" hidden>Imprimir ou salvar em PDF</button>
+</section>
+<section class="extra" aria-labelledby="lista">
+<h2 id="lista"><small>Produto vendido à parte</small>Precisa de mais opções para cotar?</h2>
+<p>A Lista de 1.681 Fornecedores de Moda no Atacado reúne contatos em um PDF dividido em 12 segmentos. Confirme com cada loja os preços, o pedido mínimo e o prazo. Os contatos podem mudar.</p>
+<a class="cta" href="https://members.ia.br/marketplace/lista-de-1681-fornecedores-j25ll" rel="noreferrer noopener" target="_blank">Ver a Lista na Members <span aria-hidden="true">↗</span></a>
+<span class="price">R$ 27,00 em pagamento único</span>
+</section></div></div>
+<section class="box learn" aria-labelledby="dica"><h2 id="dica">O que perguntar antes de fechar o pedido?</h2>
+<p class="copy">“Olá! Qual é o pedido mínimo? Posso misturar tamanhos e cores? Preciso saber o valor unitário, o frete para o meu CEP, se há outras taxas e o prazo de envio. Como funciona a troca de uma peça com defeito?”</p>
+<details><summary>Como é feita a conta?</summary><p>Multiplicamos a quantidade pelo preço de uma peça. Depois somamos o frete e as taxas do pedido inteiro e dividimos pelo número de peças. Se houver itens com preços diferentes, faça a conta por lote ou use o preço médio por peça. O resultado considera somente o que você informou.</p><p>O custo por peça aparece arredondado em centavos. A comparação usa o valor antes do arredondamento. Confira se as peças têm qualidade parecida e se você consegue vender a quantidade pedida.</p></details>
+</section>
+</div></main><footer><div class="wrap"><a href="https://lojalabs.com.br/#packs">Voltar aos materiais da Loja Labs</a><a target="_blank" rel="noopener noreferrer" href="https://members.ia.br/ajuda/minhas-compras">Já comprou? Veja como acessar o material</a></div></footer>
+<script>
+'use strict';
+const $ = id => document.getElementById(id);
+function interpretar(s, tipo) {
+  let raw=s.trim();
+  if(!raw)return undefined;
+  if(tipo==='q'){
+    if(/^\d{1,3}\.\d{3}$/.test(raw))raw=raw.replace('.','');
+    if(!/^[0-9]{1,6}$/.test(raw))return null;
+    const q=Number(raw);return q>0 && q<=100000 ? q : null;
+  }
+  raw=raw.replace(/^R\$\s*/i,'');
+  if(/^\d{1,3}(?:\.\d{3})+(?:,\d{1,2})?$/.test(raw))raw=raw.replaceAll('.','');
+  const m=/^(\d{1,7})(?:[.,](\d{1,2}))?$/.exec(raw);
+  if(!m)return null;
+  const cents=Number(m[1])*100+Number((m[2]||'').padEnd(2,'0'));
+  return cents<=99999999&&(tipo!=='p'||cents>0)?cents:null;
+}
+const format=new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL'});
+const reais=c=>format.format(c/100);
+const arred=(n,d)=>Math.floor((n*2+d)/(2*d));
+function fechar(v) {
+  const total=v.p*v.q+v.f+v.t;
+  return {q:v.q,total,unit:arred(total,v.q)};
+}
+function diferenca(a,b) {
+  const num=BigInt(a.total)*BigInt(b.q)-BigInt(b.total)*BigInt(a.q);
+  const den=BigInt(a.q)*BigInt(b.q);
+  const abs=num<0n?-num:num;
+  const menor=num<0n?'A':num>0n?'B':'';
+  return {menor,centavos:Number((2n*abs+den)/(2n*den)),subcentavo:abs>0n&&abs<den};
+}
+const campos=[...document.querySelectorAll('.matrix input')];
+const modelos={qa:'12',pa:'20,00',fa:'60,00',ta:'0',qb:'20',pb:'21,00',fb:'20,00',tb:'0'};
+const ficticios=new Set();
+function atualizar(){
+  const grupos={},avisos=[];
+  for(const id of ['a','b']){
+    let pronto=true;const v={};
+    for(const k of ['q','p','f','t']){
+      const el=$(k+id),n=interpretar(el.value,k);
+      if(n===null){
+        el.setAttribute('aria-invalid','true');el.setAttribute('aria-describedby','error');
+        const motivo=k==='q'?'use um número inteiro de 1 a 100.000.':k==='p'?'use um valor de R$ 0,01 a R$ 999.999,99.':'use um valor de zero a R$ 999.999,99.';
+        avisos.push(el.getAttribute('aria-label')+', '+motivo);
+      }else{el.removeAttribute('aria-invalid');el.removeAttribute('aria-describedby')}
+      if(n==null)pronto=false;else v[k]=n;
+    }
+    const ped=pronto?fechar(v):null;grupos[id]=ped;
+    $('u'+id).textContent=ped?reais(ped.unit):'—';
+    $('v'+id).textContent=ped?'Total de '+reais(ped.total):'Falta preencher';
+  }
+  $('error').hidden=avisos.length===0;$('error').textContent=avisos.join(' ');
+  const {a,b}=grupos;
+  $('simulado').hidden=!ficticios.size;
+  $('simulado').textContent=ficticios.size===campos.length?'Valores de exemplo':'Há valores do exemplo. Limpe para começar do zero.';
+  let titulo='Comece pelas quantidades.',detalhe='Preencha uma coluna para ver o custo. Complete a outra para comparar.';
+  if(avisos.length){titulo='Revise os valores indicados.';detalhe='Corrija os campos destacados para comparar.'}
+  else if(a&&b){
+    const {menor,centavos,subcentavo}=diferenca(a,b);
+    titulo=!menor?'Mesmo custo por peça.':subcentavo?'O pedido '+menor+' custa um pouco menos por peça.':'Cada peça sai '+reais(centavos)+' mais barata no pedido '+menor+'.';
+    const dif=a.total-b.total;
+    detalhe=(subcentavo?'A diferença por peça é menor que um centavo. ':'')+(!dif?'Os pedidos têm o mesmo valor total.':'No total, o pedido '+(dif<0?'A':'B')+' exige '+reais(Math.abs(dif))+' a menos.');
+    if(a.q!==b.q)detalhe+=' As quantidades são diferentes. Compare também o estoque que você vai levar.';
+  }else if(a||b){titulo='Falta a outra cotação.';detalhe='Preencha o pedido '+(a?'B':'A')+' para comparar o total e o custo por peça.'}
+  else if(campos.some(el=>el.value.trim()))titulo='Complete uma das colunas.';
+  $('resumo').textContent=titulo;$('detalhe').textContent=detalhe;
+  $('exportar').hidden=!(a&&b);
+}
+for(const el of campos)el.addEventListener('input',()=>{ficticios.delete(el.id);atualizar()});
+$('exemplo').addEventListener('click',()=>{
+  if(campos.some(el=>el.value.trim()&&!ficticios.has(el.id))&&!confirm('Usar o exemplo vai substituir os valores que você digitou. Continuar?'))return;
+  for(const el of campos){el.value=modelos[el.id];ficticios.add(el.id)}
+  atualizar();$('resultado').closest('section').scrollIntoView({block:'nearest'});
+});
+$('limpar').addEventListener('click',()=>{
+  if(campos.some(el=>el.value.trim()&&!ficticios.has(el.id))&&!confirm('Limpar as duas cotações?'))return;
+  for(const el of campos)el.value='';
+  ficticios.clear();atualizar();$('qa').focus();
+});
+$('exportar').addEventListener('click',()=>window.print());
+atualizar();
+</script>
+</body>
+</html>

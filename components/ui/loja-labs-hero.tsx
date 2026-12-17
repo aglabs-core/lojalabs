@@ -18,7 +18,7 @@ import Link from "next/link";
 const navigation = [
   { name: "Produtos", href: "#produtos" },
   { name: "Serviços", href: "#servicos" },
-  { name: "Packs", href: "#packs" },
+  { name: "Avulsos", href: "#packs" },
   { name: "Blog", href: "https://aglabs.ia.br/blog", external: true },
 ];
 
