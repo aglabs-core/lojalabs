@@ -1,0 +1,42 @@
+.ag-cookies, .ag-cookie-settings {
+  color-scheme: light;
+  background: #fffdf8;
+  color: #231e19;
+  border: 1px solid #8f8071;
+  font: 500 14px/1.5 system-ui, sans-serif;
+}
+.ag-cookies[hidden], .ag-cookies [hidden] { display: none; }
+.ag-cookies {
+  position: fixed;
+  z-index: 50;
+  inset-inline-end: max(12px, env(safe-area-inset-right));
+  bottom: max(62px, calc(52px + env(safe-area-inset-bottom)));
+  width: min(410px, calc(100vw - 24px));
+  max-height: calc(100dvh - 76px);
+  overflow: auto;
+  border-radius: 12px;
+  padding: 16px;
+  box-sizing: border-box;
+  box-shadow: 0 8px 30px #25180f35;
+}
+.ag-cookies h2 { margin: 0; font-size: 17px; font-weight: 750; }
+.ag-cookies p { margin: 5px 0 12px; }
+.ag-cookie-actions { display: flex; gap: 7px; flex-wrap: wrap; }
+.ag-cookies button, .ag-cookie-settings {
+  min-height: 40px;
+  padding: 6px 10px;
+  border: 1px solid #8f8071;
+  border-radius: 6px;
+  background: #fff;
+  cursor: pointer;
+}
+.ag-cookies button:hover, .ag-cookie-settings:hover { background: #f2ece4; }
+.ag-cookies :focus-visible, .ag-cookie-settings:focus-visible { outline: 2px solid #174682; outline-offset: 2px; }
+.ag-cookies fieldset { margin: 12px 0 0; padding: 8px 10px; border: 1px solid #8f8071; }
+.ag-cookies label { display: block; margin: 4px 0; }
+.ag-cookie-settings {
+  position: fixed;
+  z-index: 50;
+  inset-inline-end: max(12px, env(safe-area-inset-right));
+  bottom: max(10px, env(safe-area-inset-bottom));
+}

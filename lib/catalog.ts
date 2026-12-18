@@ -165,6 +165,6 @@ export const PACKS: Pack[] = [
     name: "Achadinhos",
     description: "Seleção de produtos recomendados, com links de afiliado.",
     image: "/cards/achadinhos.webp",
-    href: "https://afiliados-aeq.pages.dev/amz/",
+    href: "https://afag.shop/",
   },
 ];

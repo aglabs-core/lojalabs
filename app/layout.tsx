@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Inter, Syne } from "next/font/google";
 import "./globals.css";
+import { Medicao } from "@/components/medicao";
 import { PACKS, PRODUCTS, SERVICES } from "@/lib/catalog";
 
 const inter = Inter({
@@ -136,6 +137,7 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
         {children}
+        <Medicao />
       </body>
     </html>
   );

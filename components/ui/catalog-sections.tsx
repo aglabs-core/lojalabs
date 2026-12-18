@@ -1,3 +1,4 @@
+import { DadosComerciais } from "@/components/dados-comerciais";
 import Image from "next/image";
 import { AtividadesAvulsas } from "@/components/ui/atividades-avulsas";
 import { ArrowUpRight, LayoutTemplate, MessageCircle } from "lucide-react";
@@ -182,6 +183,7 @@ export function CatalogSections() {
             <li key={pack.href}>
               <a
                 href={pack.href}
+                data-campaign-link={pack.href === "https://pack.lojalabs.com.br/" ? "" : undefined}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="group flex h-full flex-col overflow-hidden rounded-3xl border border-white/15 bg-muted/50 transition-colors hover:border-blue-300/60 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-300"
@@ -277,6 +279,7 @@ export function CatalogSections() {
             WhatsApp
           </a>
         </nav>
+        <DadosComerciais />
       </footer>
     </div>
   );
