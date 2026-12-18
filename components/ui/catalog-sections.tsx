@@ -1,4 +1,6 @@
 import { DadosComerciais } from "@/components/dados-comerciais";
+import Image from "next/image";
+import { AtividadesAvulsas } from "@/components/ui/atividades-avulsas";
 import { ArrowUpRight, LayoutTemplate, MessageCircle } from "lucide-react";
 import { PACKS, PRODUCTS, SERVICES, WHATSAPP_URL } from "@/lib/catalog";
 
@@ -166,50 +168,77 @@ export function CatalogSections() {
       {/* ─── Packs ─── */}
       <section id="packs" className="scroll-mt-6 pt-20">
         <SectionHeader
-          title="Packs digitais"
-          lead="Ofertas independentes de Antonio Garcia. Preço, compra e suporte ficam na página de cada uma."
+          title="Materiais avulsos"
+          lead="Comece com uma atividade gratuita, sem cadastro. Os produtos pagos são opcionais."
         />
-        <ul className="grid grid-cols-1 gap-4 sm:grid-cols-3">
-          {PACKS.map((pack) => (
-            <li key={pack.name}>
+        <AtividadesAvulsas />
+        <h3 className="mb-2 mt-12 text-xl font-semibold text-foreground">
+          Produtos na Members
+        </h3>
+        <p className="mb-5 text-sm leading-relaxed text-zinc-300">
+          Compra única. Abra cada página para ver a entrega e conferir a oferta padrão.
+        </p>
+        <ul className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          {PACKS.filter((pack) => pack.price).map((pack) => (
+            <li key={pack.href}>
               <a
                 href={pack.href}
                 data-campaign-link={pack.href === "https://pack.lojalabs.com.br/" ? "" : undefined}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group flex h-full flex-col overflow-hidden rounded-3xl border border-white/10 bg-muted/50 transition-colors hover:border-primary/40"
+                className="group flex h-full flex-col overflow-hidden rounded-3xl border border-white/15 bg-muted/50 transition-colors hover:border-blue-300/60 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-300"
               >
                 <div className="aspect-[16/10] overflow-hidden">
-                  <img
+                  <Image
+                    unoptimized
                     src={pack.image}
                     alt=""
+                    width={704}
+                    height={440}
                     loading="lazy"
                     decoding="async"
-                    className="size-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
+                    className="size-full object-cover"
                   />
                 </div>
                 <div className="flex flex-1 flex-col p-5">
-                  <h3 className="flex items-center justify-between gap-2 text-base font-semibold text-foreground">
-                    {pack.name}
-                    <ArrowUpRight
-                      aria-hidden="true"
-                      className="size-4 shrink-0 text-muted-foreground transition-colors group-hover:text-primary"
-                    />
-                  </h3>
-                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                  <h4 className="font-semibold text-foreground">{pack.name}</h4>
+                  <p className="mb-5 mt-2 flex-1 text-sm leading-relaxed text-zinc-300">
                     {pack.description}
                   </p>
+                  <span className="flex items-center justify-between gap-2 text-sm font-semibold text-blue-200">
+                    <span className="group-hover:underline">Ver detalhes</span>
+                    <span className="flex items-center gap-1">
+                      {pack.price}
+                      <ArrowUpRight aria-hidden="true" className="size-4 shrink-0" />
+                    </span>
+                  </span>
                 </div>
               </a>
             </li>
           ))}
         </ul>
+        {PACKS.filter((pack) => !pack.price).map((pack) => (
+          <a
+            key={pack.href}
+            href={pack.href}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group mt-6 flex items-center gap-4 rounded-2xl border border-white/10 p-4 hover:border-white/40"
+          >
+            <Image unoptimized src={pack.image} alt="" width={80} height={50} loading="lazy" decoding="async" className="h-12 w-20 rounded-lg object-cover" />
+            <span className="flex-1">
+              <span className="block font-semibold group-hover:underline">{pack.name}</span>
+              <span className="text-sm text-zinc-300">{pack.description}</span>
+            </span>
+            <ArrowUpRight aria-hidden="true" className="size-4 shrink-0" />
+          </a>
+        ))}
       </section>
 
       {/* ─── Rodapé ─── */}
       <footer className="mt-20 flex flex-col gap-6 border-t border-white/10 py-10 text-sm text-muted-foreground md:flex-row md:items-center md:justify-between">
         <div className="flex items-center gap-3">
-          <img
+          <Image
             src="/logo-aglabs.png"
             alt="AG LABS"
             className="h-6 w-auto brightness-0 invert"

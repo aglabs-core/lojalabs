@@ -3,7 +3,6 @@ import type { MetadataRoute } from "next";
 // Necessário com `output: export` para gerar /sitemap.xml estaticamente no build.
 export const dynamic = "force-static";
 
-/** /sitemap.xml — hub de página única por enquanto. */
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {
@@ -12,5 +11,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly",
       priority: 1,
     },
+    ...["comparar-atacado", "posts-para-loja", "escolher-produto-digital"].map((slug) => ({
+      url: `https://lojalabs.com.br/${slug}/`,
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    })),
   ];
 }
