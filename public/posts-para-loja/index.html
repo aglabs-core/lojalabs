@@ -365,4 +365,24 @@ on('baixar','click',()=>{
 loadDemo();
 
 </script>
+<script>
+// Repassa apenas as quatro etiquetas fixas das duas peças desta atividade.
+(() => {
+  const destinos = [
+    'utm_source=instagram&utm_medium=organic_social&utm_campaign=loja_amostra_story&utm_content=story_tres_posts',
+    'utm_source=instagram&utm_medium=organic_social&utm_campaign=loja_amostra_reel&utm_content=reel_bolsa'
+  ];
+  const entrada = new URLSearchParams(location.search);
+  const autorizado = destinos.find(modelo =>
+    Array.from(new URLSearchParams(modelo)).every(([chave, valor]) =>
+      entrada.getAll(chave).length === 1 && entrada.get(chave) === valor
+    )
+  );
+  if (!autorizado) return;
+  const original = 'https://members.ia.br/marketplace/123';
+  for (const link of document.querySelectorAll('a[href]')) {
+    if (link.href === original) link.href = original + '?' + autorizado;
+  }
+})();
+</script>
 </body></html>
