@@ -154,7 +154,7 @@ dl{margin:0}dt{font-weight:670;color:#254976;font-size:.85rem}dd{overflow-wrap:a
 <section class="box offer">
 <p class="tag">Produto vendido à parte</p>
 <h2>Precisa de ideias para comparar?</h2>
-<p>A Lista de 20 Produtos Digitais é um PDF de duas páginas. Escolha duas opções e volte aqui para planejar a amostra.</p>
+<p>Abra a descrição das 20 propostas na Members. Compare o público de duas delas e volte aqui para planejar uma amostra.</p>
 <p>O exercício e os exemplos acima são independentes da lista. Antes de editar ou revender um material de terceiros, confira as permissões de uso.</p>
 <a target="_blank" rel="noopener noreferrer" class="btn" href="https://members.ia.br/marketplace/20-produtos-digitais-que-vendem-ab5zf">Ver a lista por R$ 27 <span aria-hidden="true">↗</span></a>
 <div class="note">Compra única na Members. Confira a descrição e o preço antes de comprar.</div>
@@ -231,5 +231,25 @@ on('salvar','click',()=>{
 });
 update();
 
+</script>
+<script>
+// Repassa apenas as quatro etiquetas fixas das duas peças desta atividade.
+(() => {
+  const destinos = [
+    'utm_source=instagram&utm_medium=organic_social&utm_campaign=ideias_amostra_story&utm_content=story_escolher_ideia',
+    'utm_source=instagram&utm_medium=organic_social&utm_campaign=ideias_amostra_reel&utm_content=reel_fichas'
+  ];
+  const entrada = new URLSearchParams(location.search);
+  const autorizado = destinos.find(modelo =>
+    Array.from(new URLSearchParams(modelo)).every(([chave, valor]) =>
+      entrada.getAll(chave).length === 1 && entrada.get(chave) === valor
+    )
+  );
+  if (!autorizado) return;
+  const original = 'https://members.ia.br/marketplace/20-produtos-digitais-que-vendem-ab5zf';
+  for (const link of document.querySelectorAll('a[href]')) {
+    if (link.href === original) link.href = original + '?' + autorizado;
+  }
+})();
 </script>
 </body></html>
