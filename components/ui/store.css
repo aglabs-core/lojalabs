@@ -226,6 +226,9 @@ footer a:hover,
 .campaign.barberias {
   background: linear-gradient(110deg, #140607, #77310b);
 }
+.campaign.tom-crm {
+  background: linear-gradient(110deg, #0b0826, #2a1f8f);
+}
 .campaign.cortes {
   background: linear-gradient(110deg, #080421, #142582);
 }
@@ -644,6 +647,54 @@ footer a:hover,
 .card:hover img {
   transform: scale(1.025);
   filter: brightness(1.08);
+}
+/* Produto com selo de lançamento: ocupa a linha inteira da prateleira,
+   com a imagem larga à esquerda e o texto à direita. */
+#produtos .featured {
+  grid-column: 1 / -1;
+}
+#produtos .featured .card {
+  flex-direction: row;
+  align-items: stretch;
+  gap: 28px;
+}
+#produtos .featured .cover {
+  flex: 0 0 58%;
+}
+#produtos .featured .cover img {
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  object-position: 72% center;
+}
+#produtos .featured .card-body {
+  padding-top: 4px;
+  justify-content: center;
+}
+#produtos .featured .card-body strong {
+  font-size: 26px;
+}
+.summary {
+  font-size: 15px;
+  line-height: 1.5;
+  color: #e9e3f1;
+  margin: -6px 0 16px;
+  max-width: 34em;
+}
+.badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 1;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: #6366f1;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  line-height: 1;
+  box-shadow: 0 0 16px #6366f199;
 }
 .heart,
 .close {
@@ -1148,6 +1199,23 @@ footer nav svg {
   }
 }
 @media (max-width: 760px) {
+  #produtos .featured .card {
+    flex-direction: column;
+    gap: 0;
+  }
+  #produtos .featured .cover {
+    flex-basis: auto;
+  }
+  #produtos .featured .card-body {
+    padding-top: 14px;
+  }
+  #produtos .featured .card-body strong {
+    font-size: 20px;
+  }
+  .summary {
+    font-size: 14px;
+    margin-bottom: 12px;
+  }
   .shop .wrap {
     width: 92%;
   }
