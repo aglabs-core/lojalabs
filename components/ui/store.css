@@ -652,6 +652,7 @@ footer a:hover,
    com a imagem larga à esquerda e o texto à direita. */
 #produtos .featured {
   grid-column: 1 / -1;
+  margin-bottom: 10px;
 }
 #produtos .featured .card {
   flex-direction: row;
@@ -659,7 +660,7 @@ footer a:hover,
   gap: 28px;
 }
 #produtos .featured .cover {
-  flex: 0 0 58%;
+  flex: 0 0 50%;
 }
 #produtos .featured .cover img {
   aspect-ratio: 16/9;
