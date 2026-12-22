@@ -1,0 +1,250 @@
+:root {
+  color-scheme: dark;
+  --ink: #faf7ff;
+  --muted: #c9c0d3;
+  --line: #46384f;
+  --rule: var(--line);
+  --blue: #ff86b5;
+  --accent: #ce065a;
+  --pink: #ff3885;
+  --panel: #1b1524;
+  --dark: #100b17;
+  --soft: #331c36;
+}
+body,
+header {
+  background: var(--dark);
+}
+header .wrap {
+  border-color: #ffffff25;
+}
+header .logo {
+  font:
+    400 30px/1 Impact,
+    "Arial Narrow",
+    sans-serif;
+  gap: 0;
+  transform: skew(-10deg);
+  letter-spacing: -0.035em;
+  color: white;
+  text-decoration: none;
+}
+header .logo svg {
+  width: 1.3em;
+  margin-right: 4px;
+}
+.logo svg,
+.logo span {
+  color: var(--pink);
+}
+header .label,
+header .tag {
+  color: #e3dcea;
+  text-align: right;
+}
+.pedidos {
+  --art: url(/loja/pedidos.webp);
+}
+.posts {
+  --art: url(/loja/posts.webp);
+}
+.ideias {
+  --art: url(/loja/ideias.webp);
+}
+body > .intro,
+.hero {
+  position: relative;
+  background: linear-gradient(110deg, #221332, #130921);
+  isolation: isolate;
+}
+body > .intro:after,
+.hero:after {
+  content: "";
+  position: absolute;
+  right: max(0px, calc(50% - 720px));
+  width: min(57%, 760px);
+  inset-block: 0;
+  background: var(--art) center 47% / cover;
+  z-index: -1;
+  mask-image: linear-gradient(
+    90deg,
+    transparent 0%,
+    #000 60%,
+    #000 75%,
+    transparent
+  );
+}
+body > .intro .wrap,
+.hero .wrap {
+  padding-block: 46px 85px;
+}
+.hero .wrap > div:first-child,
+body > .intro h1,
+body > .intro .lede {
+  max-width: 59%;
+}
+.hero .math {
+  background: #14091ef2;
+  border-color: #ffffff3d;
+}
+.hero .math .label,
+.hero .eyebrow,
+body > .intro .tag {
+  color: #ff9dc2;
+}
+h1 {
+  font-weight: 800;
+  font-size: clamp(34px, 4vw, 58px);
+  line-height: 1.05;
+  letter-spacing: -0.045em;
+}
+h1 span {
+  color: #ff66a3;
+}
+.hero .intro,
+.lede {
+  color: #f2edf5;
+}
+main {
+  position: relative;
+}
+.box,
+.extra,
+.reading .offer {
+  border: 1px solid #ffffff21;
+  border-radius: 10px;
+  background: var(--panel);
+  box-shadow: none;
+}
+.extra,
+.reading .offer {
+  background: linear-gradient(135deg, #321829, #1b1524);
+  border-color: #853254;
+}
+.extra p,
+.extra h2 small,
+.extra .price,
+.pendente,
+dt {
+  color: var(--muted);
+}
+body .box input:not([type="radio"], [type="checkbox"], [type="file"]),
+.box textarea,
+.box select {
+  color: white;
+  border: 1px solid #645870;
+  background: #110d18;
+  border-radius: 6px;
+}
+body input::placeholder,
+body textarea::placeholder {
+  color: #ab9fb9;
+}
+button,
+.tabs,
+.learn .copy,
+.opcoes span {
+  background: #282132;
+  color: var(--ink);
+  border-color: var(--rule);
+  border-radius: 6px;
+}
+.tools button,
+.tools button:first-child,
+#exportar,
+#demo,
+#exemplos,
+.opcoes input:checked + span {
+  color: #ffabd0;
+  background: #39192e;
+  border-color: #83375b;
+  box-shadow: none;
+}
+body button:hover,
+body .tools button:hover,
+.tabs button:hover,
+#exemplos:hover,
+#demo:hover {
+  background: #433049;
+  color: white;
+  border-color: #ab88b9;
+}
+body .tabs button[aria-pressed="true"],
+body #escolha button[aria-pressed="true"],
+button.primary,
+a.btn,
+a.cta,
+.escolher {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: white;
+  border-radius: 6px;
+}
+button.primary:hover,
+a.btn:hover,
+a.cta:hover,
+.escolher:hover {
+  background: #b60350;
+}
+#escolha button {
+  color: #fff;
+}
+.box legend:not(.label),
+.matrix .a,
+.offerline .a {
+  color: #eacbff;
+  background: #382654;
+}
+#grupoB legend,
+.matrix .b,
+.offerline .b {
+  color: #aaf5e3;
+  background: #133838;
+}
+.box .tag:not(.result .tag) {
+  color: #ffa3cb;
+}
+.check input {
+  accent-color: var(--accent);
+}
+.box .error,
+#error,
+.notaex {
+  color: #ffa7aa;
+}
+:focus-visible {
+  outline-color: #ff8fb9;
+}
+footer a:hover {
+  color: var(--blue);
+}
+@media (max-width: 790px) {
+  .hero .wrap > div:first-child,
+  body > .intro h1,
+  body > .intro .lede {
+    max-width: 100%;
+  }
+  body > .intro .wrap,
+  .hero .wrap {
+    padding-block: 112px 62px;
+  }
+  body > .intro:after,
+  .hero:after {
+    mask-image: linear-gradient(0deg, transparent 12%, #000 75%);
+    width: 100%;
+    height: 155px;
+    background-position: center 37%;
+  }
+  h1,
+  .hero h1 {
+    font-size: clamp(32px, 7vw, 44px);
+  }
+  header .logo {
+    font-size: 23px;
+  }
+  header .label,
+  header .tag {
+    font-size: 10px;
+    letter-spacing: 0.04em;
+  }
+}
