@@ -1,34 +1,35 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, Syne } from "next/font/google";
+import { Inter, Barlow_Condensed } from "next/font/google";
 import "./globals.css";
 import { PACKS, PRODUCTS, SERVICES } from "@/lib/catalog";
 
 const inter = Inter({
   variable: "--font-inter",
   subsets: ["latin"],
-  weight: ["400", "500", "600"],
+  weight: ["400", "500", "600", "700"],
 });
 
-const syne = Syne({
-  variable: "--font-syne",
+const display = Barlow_Condensed({
+  variable: "--font-display",
   subsets: ["latin"],
-  weight: ["400", "600", "700", "800"],
+  weight: ["700", "800", "900"],
 });
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://lojalabs.com.br"),
-  title: "Loja Labs — Produtos e serviços da AG LABS, com preço",
+  title: "Loja Labs — Produtos digitais e serviços da AG LABS",
   alternates: { canonical: "/" },
   description:
     "A vitrine da AG LABS: Barberias, Members, Viajeki, AG LABS App, MeCard e VibeKit para assinar ou comprar direto, mais sites, atendente de IA e automações.",
   keywords: ["AG LABS", "Loja Labs", "Barberias", "Members", "Viajeki", "MeCard", "VibeKit", "sites", "atendente de IA", "automação"],
+  manifest: "/site.webmanifest",
   icons: {
-    icon: "/favicon.ico",
-    shortcut: "/favicon.ico",
-    apple: "/favicon.ico",
+    icon: "/loja/icon.svg",
+    shortcut: "/loja/icon.svg",
+    apple: "/loja/icon-180.png",
   },
   openGraph: {
-    title: "Loja Labs — Produtos e serviços da AG LABS, com preço",
+    title: "Loja Labs — Produtos digitais e serviços da AG LABS",
     description:
       "A vitrine da AG LABS: Barberias, Members, Viajeki, AG LABS App, MeCard e VibeKit para assinar ou comprar direto, mais sites, atendente de IA e automações.",
     url: "https://lojalabs.com.br",
@@ -36,19 +37,19 @@ export const metadata: Metadata = {
     locale: "pt_BR",
     type: "website",
     // Card 1200x630 em JPEG, abaixo dos ~300 KB que o WhatsApp aceita na prévia.
-    images: [{ url: "/og-cover.jpg", width: 1200, height: 630, alt: "Loja Labs — produtos digitais da AG LABS" }],
+    images: [{ url: "/loja/compartilhar.jpg", width: 1200, height: 630, alt: "Loja Labs — produtos digitais da AG LABS" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Loja Labs — Produtos e serviços da AG LABS, com preço",
+    title: "Loja Labs — Produtos digitais e serviços da AG LABS",
     description:
       "A vitrine da AG LABS: Barberias, Members, Viajeki, AG LABS App, MeCard e VibeKit para assinar ou comprar direto, mais sites, atendente de IA e automações.",
-    images: ["/og-cover.jpg"],
+    images: ["/loja/compartilhar.jpg"],
   },
 };
 
 export const viewport: Viewport = {
-  themeColor: "#0a0a0a",
+  themeColor: "#100b17",
 };
 
 // O ItemList sai do mesmo catálogo que a página renderiza (lib/catalog.ts).
@@ -130,7 +131,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="pt-BR" className="dark">
-      <body className={`${inter.variable} ${syne.variable} font-[family-name:var(--font-inter)] antialiased`}>
+      <body className={`${inter.variable} ${display.variable} font-[family-name:var(--font-inter)] antialiased`}>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
