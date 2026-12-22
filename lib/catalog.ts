@@ -14,6 +14,11 @@ export type Item = {
   feesHref?: string;
   cta?: string;
   infoHref?: string;
+  /** Selo de lançamento ("Novo"). O produto com selo ocupa a linha inteira
+   *  da prateleira, com a imagem larga em `banner`. Tirar quando deixar de
+   *  ser novidade. */
+  badge?: string;
+  banner?: string;
 };
 
 type Product = Item & { price: string; cta: string };
@@ -27,6 +32,21 @@ export const WHATSAPP_URL =
 
 // Produtos de marca própria: compra ou cadastro direto, sem conversa.
 export const PRODUCTS: Product[] = [
+  {
+    id: "tom-crm",
+    image: "/loja/tom-crm.webp",
+    banner: "/loja/tom-crm-banner.webp",
+    badge: "Novo",
+    tag: "CRM para WhatsApp com IA",
+    name: "Tom CRM",
+    description:
+      "O WhatsApp da sua equipe em um só lugar: conversas, contatos, funil e agenda, com o Tom, assistente de IA.",
+    price: "Grátis · CRM + Tom por R$ 149/mês",
+    priceNote:
+      "O plano grátis tem 1 número de WhatsApp, até 3 pessoas e não tem IA. No CRM + Tom, a assinatura ou o consumo da IA ficam por conta da empresa, e tarifas da Meta podem se aplicar.",
+    cta: "Conhecer o Tom CRM",
+    href: "https://tom.aglabs.ia.br/",
+  },
   {
     id: "barberias",
     image: "/loja/barberias.webp",

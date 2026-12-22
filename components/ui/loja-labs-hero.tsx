@@ -40,11 +40,20 @@ const benefits = [
   [Headset, "Atendimento", "Fale pelo WhatsApp", WHATSAPP_URL],
 ] as const;
 
+const tom = PRODUCTS.find((p) => p.id === "tom-crm")!;
 const app = PRODUCTS.find((p) => p.id === "aglabs")!;
 const trip = PRODUCTS.find((p) => p.id === "viajeki")!;
 const barber = PRODUCTS.find((p) => p.id === "barberias")!;
 const clips = PACKS.find((p) => p.id === "cortes")!;
 const slides = [
+  {
+    item: tom,
+    title: "Venda no",
+    accent: "WhatsApp",
+    copy:
+      "Conversas, contatos e funil da equipe em um só lugar, com o Tom, assistente de IA. Comece grátis.",
+    src: "/loja/tom-crm-banner.webp",
+  },
   {
     item: app,
     title: "Crie com",
@@ -131,7 +140,7 @@ function Showcase() {
           loading="eager"
           fetchPriority="high"
         />
-        {index === 0 && (
+        {slide.item.id === "aglabs" && (
           <div className="gallery" aria-hidden="true">
             {Array.from({ length: 8 }, (_, i) => (
               <span

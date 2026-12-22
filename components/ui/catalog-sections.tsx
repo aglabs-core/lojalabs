@@ -146,8 +146,9 @@ function Shelf({
       <ul className="shelf">
         {items.map((item) => {
           const liked = saved.includes(item.id);
+          const featured = kind === "produtos" && !!item.badge;
           return (
-            <li key={item.id}>
+            <li key={item.id} className={featured ? "featured" : undefined}>
               <a
                 href={item.href}
                 className="card"
@@ -166,11 +167,19 @@ function Shelf({
                 aria-label={"Ver detalhes de " + item.name + " — " + item.price}
               >
                 <span className="cover">
-                  <Image src={item.image} width={620} height={830} alt="" />
+                  {featured && item.banner ? (
+                    <Image src={item.banner} width={2172} height={724} alt="" />
+                  ) : (
+                    <Image src={item.image} width={620} height={830} alt="" />
+                  )}
+                  {item.badge && <span className="badge">{item.badge}</span>}
                 </span>
                 <span className="card-body">
                   <strong>{item.name}</strong>
                   <span className="tagline">{item.tag}</span>
+                  {featured && (
+                    <span className="summary">{item.description}</span>
+                  )}
                   <Price item={item} />
                   <span className="inspect">
                     {service ? "Ver serviço" : "Ver detalhes"} <ArrowRight />

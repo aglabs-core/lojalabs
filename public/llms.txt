@@ -3,6 +3,7 @@
 > Loja Labs reúne, num só lugar, os produtos próprios da AG LABS (com preço de entrada), os serviços da empresa e alguns packs digitais independentes. A AG LABS é uma empresa brasileira de inteligência artificial aplicada a negócios.
 
 ## Produtos (cadastro ou compra direta)
+- Tom CRM — CRM para atender e vender pelo WhatsApp em equipe, com o Tom, assistente de IA; plano grátis (1 número, até 3 pessoas, sem IA) e CRM + Tom por R$ 149/mês: https://tom.aglabs.ia.br/
 - Barberias — sistema de gestão para barbearias; a partir de R$ 49/mês, 14 dias grátis: https://barberias.com.br/
 - Members — área de membros para vender cursos e conteúdos digitais; taxa padrão de 6,99% sobre o líquido após as tarifas do processador, com tarifas do Asaas à parte: https://members.ia.br/. Política de taxas: https://members.ia.br/politica-de-taxas
 - Viajeki — planejamento de viagens em grupo com IA; grátis, roteiro com IA por R$ 19,90: https://viajeki.com.br/
