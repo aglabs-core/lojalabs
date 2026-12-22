@@ -1,202 +1,216 @@
 "use client";
 
-import { preload } from "react-dom";
-import { ArrowUpRight, Menu } from "lucide-react";
-import {
-  Sheet,
-  SheetClose,
-  SheetContent,
-  SheetHeader,
-  SheetTitle,
-  SheetTrigger,
-} from "@/components/ui/sheet";
-import { Button } from "@/components/ui/button";
-import { Separator } from "@/components/ui/separator";
-import { motion } from "framer-motion";
 import Link from "next/link";
+import { flushSync } from "react-dom";
+import { useState } from "react";
+import { Barlow_Condensed } from "next/font/google";
+import {
+  ArrowRight,
+  BookOpen,
+  ChevronLeft,
+  ChevronRight,
+  Gift,
+  Headset,
+  Layers,
+  LayoutGrid,
+  Package,
+  Search,
+  ShoppingBag,
+  Sparkles,
+  Tags,
+  Zap,
+} from "lucide-react";
+import { PRODUCTS, PACKS, WHATSAPP_URL } from "@/lib/catalog";
+import "./store.css";
 
-const navigation = [
-  { name: "Produtos", href: "#produtos" },
-  { name: "Serviços", href: "#servicos" },
-  { name: "Avulsos", href: "#packs" },
-  { name: "Blog", href: "https://aglabs.ia.br/blog", external: true },
+const display = Barlow_Condensed({ subsets: ["latin"], weight: "800" });
+const product = (name: string) => PRODUCTS.find((p) => p.name === name)!;
+const travel = product("Viajeki");
+const barber = product("Barberias");
+const video = PACKS.find((p) => p.name === "Cortes Virais")!;
+const campaigns = [
+  {
+    item: product("AG LABS App"),
+    art: "creative",
+    title: "Crie com",
+    accent: "IA",
+    copy: "Gere imagens, vídeos e músicas com 120 créditos grátis.",
+    action: "Criar agora",
+  },
+  {
+    item: travel,
+    art: "travel",
+    title: "Viaje com",
+    accent: "IA",
+    copy: travel.description,
+    action: travel.cta,
+  },
+  {
+    item: barber,
+    art: "barber",
+    title: "Agenda",
+    accent: "online",
+    copy: barber.description,
+    action: barber.cta,
+  },
+  {
+    item: video,
+    art: "video",
+    title: "Cortes",
+    accent: "virais",
+    copy: video.description,
+    action: "Ver pack",
+  },
 ];
+const features = [
+  [Gift, "Opções grátis", "Comece sem pagar"],
+  [Zap, "Acesso direto", "No site de cada produto"],
+  [Tags, "Preços visíveis", "Compare os planos"],
+  [Headset, "Atendimento", "Fale pelo WhatsApp"],
+] as const;
 
-export function CommerceHero() {
-  // Fundo do card do topo (maior elemento da tela): sem o preload, só é
-  // descoberto quando o CSS inline é aplicado.
-  preload("/hero-bg.webp", { as: "image", fetchPriority: "high" });
-
+export function CommerceHero({
+  query,
+  onSearch,
+}: {
+  query: string;
+  onSearch: (term: string) => void;
+}) {
+  const [index, setIndex] = useState(0);
+  const slide = campaigns[index];
+  const move = (delta: number) =>
+    setIndex((index + delta + campaigns.length) % campaigns.length);
   return (
-    <div className="w-full relative container px-2 mx-auto max-w-7xl">
-      {/* ─── Hero card ─── */}
-      <div
-        className="mt-6 rounded-2xl relative overflow-hidden"
-        style={{
-          backgroundImage: 'url("/hero-bg.webp")',
-          backgroundSize: "cover",
-          backgroundPosition: "center",
-        }}
-      >
-        {/* Dark overlay sobre o bg do card hero */}
-        <div className="absolute inset-0 bg-black/75 z-0" />
-        {/* ─── Header ─── */}
-        <header className="flex items-center relative z-10">
-          {/* Left: logo + nav */}
-          <div className="w-full md:w-2/3 lg:w-1/2 bg-background/95 backdrop-blur-sm p-4 rounded-br-2xl flex items-center gap-2">
-            <Link href="/" className="shrink-0 mr-2">
-              <img
-                src="/logo-aglabs.png"
-                alt="AG LABS"
-                className="h-8 w-auto brightness-0 invert"
-              />
-            </Link>
-
-            <nav className="hidden lg:flex items-center justify-between w-full">
-              {navigation.map((item) => (
-                <Button
-                  key={item.name}
-                  variant="link"
-                  className="cursor-pointer relative group hover:text-primary transition-colors font-medium text-foreground/80"
-                  asChild
-                >
-                  <a
-                    href={item.href}
-                    {...(item.external
-                      ? { target: "_blank", rel: "noopener noreferrer" }
-                      : {})}
-                  >
-                    {item.name}
-                  </a>
-                </Button>
-              ))}
-            </nav>
-
-            {/* Mobile hamburger */}
-            <Sheet>
-              <SheetTrigger asChild className="lg:hidden ml-auto">
-                <Button
-                  variant="ghost"
-                  size="icon"
-                  className="hover:text-primary transition-colors"
-                >
-                  <Menu className="w-5 h-5" />
-                </Button>
-              </SheetTrigger>
-              <SheetContent
-                side="left"
-                className="w-[300px] sm:w-[400px] p-0 bg-background/95 backdrop-blur-md border-r border-border/50"
-              >
-                <SheetHeader className="p-6 text-left border-b border-border/50">
-                  <SheetTitle className="flex items-center justify-between">
-                    <Link href="/">
-                      <img
-                        src="/logo-aglabs.png"
-                        alt="AG LABS"
-                        className="h-7 w-auto brightness-0 invert"
-                      />
-                    </Link>
-                  </SheetTitle>
-                </SheetHeader>
-                <nav className="flex flex-col p-6 space-y-1">
-                  {navigation.map((item) => (
-                    // SheetClose: os links de âncora rolam a própria página,
-                    // então o menu precisa sair da frente ao tocar.
-                    <SheetClose key={item.name} asChild>
-                      <Button
-                        variant="ghost"
-                        className="justify-start px-2 h-12 text-base font-medium hover:bg-accent/20 hover:text-primary transition-colors"
-                        asChild
-                      >
-                        <a
-                          href={item.href}
-                          {...(item.external
-                            ? { target: "_blank", rel: "noopener noreferrer" }
-                            : {})}
-                        >
-                          {item.name}
-                        </a>
-                      </Button>
-                    </SheetClose>
-                  ))}
-                </nav>
-                <Separator className="mx-6" />
-                <div className="p-6">
-                  <Button
-                    className="w-full h-12 bg-primary text-primary-foreground hover:bg-primary/90 transition-all duration-300 shadow-lg hover:shadow-xl"
-                    asChild
-                  >
-                    <a
-                      href="https://aglabs.ia.br"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      Ir para AG LABS
-                      <ArrowUpRight className="w-4 h-4 ml-2" />
-                    </a>
-                  </Button>
-                </div>
-              </SheetContent>
-            </Sheet>
-          </div>
-
-          {/* Right: CTA button */}
-          <div className="hidden md:flex w-1/2 justify-end items-center pr-4 gap-4 ml-auto">
-            <Button
-              variant="secondary"
-              className="cursor-pointer bg-primary/10 border border-primary/30 p-0 rounded-full shadow-lg hover:shadow-xl transition-all duration-300 group"
-              asChild
-            >
-              <a
-                href="https://aglabs.ia.br"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <span className="pl-4 py-2 text-sm font-medium text-foreground">
-                  Ir para AG LABS
-                </span>
-                <div className="rounded-full flex items-center justify-center m-auto bg-primary w-10 h-10 ml-2 group-hover:scale-110 transition-transform duration-300">
-                  <ArrowUpRight className="w-5 h-5 text-primary-foreground" />
-                </div>
-              </a>
-            </Button>
-          </div>
-        </header>
-
-        {/* ─── Hero text ─── */}
-        <motion.section
-          className="w-full px-4 py-24 relative z-10"
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, ease: "easeOut" }}
+    <div className="store">
+      <header>
+        <div className="wrap topbar">
+          <Link
+            onClick={() => onSearch("")}
+            href="/"
+            className={display.className + " brand"}
+          >
+            <ShoppingBag />
+            LOJA<span>LABS</span>
+          </Link>
+          <label className="finder">
+            <input
+              type="search"
+              placeholder="O que você procura?"
+              aria-label="Buscar na loja"
+              value={query}
+              onChange={(e) => onSearch(e.target.value)}
+              onKeyDown={(e) => {
+                if (e.key === "Escape") onSearch("");
+              }}
+            />
+            <Search size={20} />
+          </label>
+          <a href={WHATSAPP_URL} className="support">
+            <Headset />
+            Atendimento
+          </a>
+        </div>
+        <nav
+          aria-label="Categorias"
+          className="wrap"
+          onClick={() => flushSync(() => onSearch(""))}
         >
-          <div className="mx-auto text-center">
-            <motion.h1
-              className="text-4xl md:text-5xl lg:text-7xl font-bold tracking-tight mb-6 leading-[1.15]"
-              style={{ fontFamily: "var(--font-syne), sans-serif" }}
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.2, ease: "easeOut" }}
+          <a href="#destaques">
+            <Sparkles />
+            Destaques
+          </a>
+          <a href="#produtos">
+            <LayoutGrid />
+            Produtos
+          </a>
+          <a href="#servicos">
+            <Layers />
+            Serviços
+          </a>
+          <a href="#packs">
+            <Package />
+            Avulsos
+          </a>
+          <a href="https://aglabs.ia.br/blog">
+            <BookOpen />
+            Blog
+          </a>
+        </nav>
+      </header>
+      {!query.trim() && (
+        <>
+          <section
+            id="destaques"
+            aria-label="Destaques"
+            className={"campaign " + slide.art}
+            style={{ backgroundImage: "url(/cards/" + slide.art + ".webp)" }}
+          >
+            <div className="wrap" aria-live="polite">
+              <strong>{slide.item.name}</strong>
+              <h1 className={display.className}>
+                {slide.title} <em>{slide.accent}</em>
+              </h1>
+              <p>{slide.copy}</p>
+              <a className="buy" href={slide.item.href}>
+                {slide.action}
+                <ArrowRight size={18} />
+              </a>
+            </div>
+            <button
+              className="prev"
+              onClick={() => move(-1)}
+              aria-label="Anterior"
             >
-              <span className="bg-gradient-to-r from-primary via-primary/90 to-primary/70 bg-clip-text text-transparent">
-                Produtos da AG LABS
-              </span>
-              <br />
-              <span className="text-foreground">com preço na página.</span>
-            </motion.h1>
-            <motion.p
-              className="text-base md:text-lg text-muted-foreground max-w-2xl mx-auto leading-relaxed"
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.4, ease: "easeOut" }}
+              <ChevronLeft />
+            </button>
+            <button
+              className="next"
+              onClick={() => move(1)}
+              aria-label="Próximo"
             >
-              Sistemas e ferramentas de IA para assinar ou comprar direto,
-              sem reunião. E os serviços da AG LABS para quando o seu negócio
-              precisa de algo sob medida.
-            </motion.p>
+              <ChevronRight />
+            </button>
+            <div className="dots">
+              {campaigns.map(({ item }, i) => (
+                <button
+                  key={item.name}
+                  aria-label={item.name}
+                  aria-pressed={index === i}
+                  onClick={() => setIndex(i)}
+                />
+              ))}
+            </div>
+          </section>
+          <div className="benefits">
+            <div className="wrap">
+              {features.map(([Icon, title, sub]) => (
+                <div key={title}>
+                  <Icon />
+                  <div>
+                    <b>{title}</b>
+                    {sub}
+                  </div>
+                </div>
+              ))}
+            </div>
           </div>
-        </motion.section>
-      </div>
+          <div className="wrap promos">
+            {campaigns.slice(1).map(({ item, art }, i) => (
+              <a
+                key={art}
+                href={item.href}
+                style={{ backgroundImage: "url(/cards/" + art + ".webp)" }}
+              >
+                <small>{["Viagens", "Barbearias", "Vídeos"][i]}</small>
+                <b className={display.className}>{item.name}</b>
+                <span>
+                  Conferir <ArrowRight size={15} />
+                </span>
+              </a>
+            ))}
+          </div>
+        </>
+      )}
     </div>
   );
 }
