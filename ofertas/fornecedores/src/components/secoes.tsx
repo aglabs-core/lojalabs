@@ -217,7 +217,7 @@ export function Rodape() {
         </p>
         <p className="pt-2 text-xs text-ink-400">
           © {new Date().getFullYear()} · Pagamento processado pela Cakto ·
-          Suporte: antoniogsouza.ag@gmail.com
+          Suporte: antoniogsouza.ag<span>@</span>gmail.com
         </p>
       </div>
     </footer>

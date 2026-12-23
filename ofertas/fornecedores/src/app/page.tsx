@@ -386,7 +386,7 @@ export default function Home() {
           </p>
           <p className="pt-2 text-xs text-ink-400">
             © {new Date().getFullYear()} · Combo pela Members · Listas avulsas pela Cakto ·
-            Suporte: antoniogsouza.ag@gmail.com
+            Suporte: antoniogsouza.ag<span>@</span>gmail.com
           </p>
         </div>
       </footer>
