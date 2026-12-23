@@ -160,13 +160,25 @@ export const SERVICES: Service[] = [
 // Os preços abaixo correspondem às ofertas padrão da Members.
 export const PACKS: Pack[] = [
   {
+    id: "figurinhas",
+    image: "/loja/figurinhas.webp",
+    tag: "Stories, Status e WhatsApp",
+    name: "Figurinhas que Vendem",
+    description:
+      "292 figurinhas e selos para sua loja, 30 fundos e dois bônus. Explore mais de 15 mil figurinhas para Stories e a Caixa de Ferramentas.",
+    href: "https://lojalabs.com.br/figurinhas/",
+    price: "R$ 19,90",
+    cta: "Ver o pack",
+  },
+  {
     id: "moda",
     image: "/loja/moda.webp",
     tag: "PDF de contatos de atacado",
     name: "Fornecedores de moda",
     description:
       "PDF com contatos de atacado em 12 segmentos. Consulte o pedido mínimo e o frete com cada fornecedor.",
-    href: "https://members.ia.br/marketplace/lista-de-1681-fornecedores-j25ll",
+    href: "https://lojalabs.com.br/fornecedores/",
+    cta: "Ver oferta",
     price: "R$ 27",
   },
   {
@@ -176,7 +188,8 @@ export const PACKS: Pack[] = [
     name: "Pack de Templates Canva",
     description:
       "Modelos por tema. Aulas de lançamentos, roupas e promoção no módulo Lojas. Alguns elementos podem exigir Canva Pro.",
-    href: "https://members.ia.br/marketplace/123",
+    href: "https://lojalabs.com.br/templates-canva/",
+    cta: "Ver oferta",
     price: "R$ 17",
   },
   {
@@ -196,7 +209,8 @@ export const PACKS: Pack[] = [
     name: "Cortes Virais",
     description:
       "Aulas com links externos. Confira a origem e as permissões de cada vídeo antes de usar ou publicar.",
-    href: "https://members.ia.br/marketplace/canva-pro",
+    href: "https://lojalabs.com.br/cortes-virais/",
+    cta: "Ver oferta",
     price: "R$ 17",
   },
   {
@@ -204,8 +218,8 @@ export const PACKS: Pack[] = [
     image: "/loja/achadinhos.webp",
     tag: "Seleção de produtos",
     name: "Achadinhos",
-    description: "Seleção de produtos recomendados, com links de afiliado.",
-    href: "https://afiliados-aeq.pages.dev/amz/",
+    description: "Achados da Afag para casa, cozinha, beleza e pets, com links de afiliado.",
+    href: "https://afag.shop/achados/",
   },
 ];
 export const ACTIVITIES: Item[] = [

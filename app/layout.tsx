@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   title: "Loja Labs — Produtos digitais e serviços da AG LABS",
   alternates: { canonical: "/" },
   description:
-    "A vitrine da AG LABS: Barberias, Members, Viajeki, AG LABS App, MeCard e VibeKit para assinar ou comprar direto, mais sites, atendente de IA e automações.",
+    "Conheça os aplicativos e serviços da AG LABS, encontre figurinhas, templates e materiais digitais para sua loja e explore os achados da Afag.",
   keywords: ["AG LABS", "Loja Labs", "Barberias", "Members", "Viajeki", "MeCard", "VibeKit", "sites", "atendente de IA", "automação"],
   manifest: "/site.webmanifest",
   icons: {
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Loja Labs — Produtos digitais e serviços da AG LABS",
     description:
-      "A vitrine da AG LABS: Barberias, Members, Viajeki, AG LABS App, MeCard e VibeKit para assinar ou comprar direto, mais sites, atendente de IA e automações.",
+      "Conheça os aplicativos e serviços da AG LABS, encontre figurinhas, templates e materiais digitais para sua loja e explore os achados da Afag.",
     url: "https://lojalabs.com.br",
     siteName: "Loja Labs",
     locale: "pt_BR",
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Loja Labs — Produtos digitais e serviços da AG LABS",
     description:
-      "A vitrine da AG LABS: Barberias, Members, Viajeki, AG LABS App, MeCard e VibeKit para assinar ou comprar direto, mais sites, atendente de IA e automações.",
+      "Conheça os aplicativos e serviços da AG LABS, encontre figurinhas, templates e materiais digitais para sua loja e explore os achados da Afag.",
     images: ["/loja/compartilhar.jpg"],
   },
 };
