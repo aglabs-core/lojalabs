@@ -218,8 +218,8 @@ export const PACKS: Pack[] = [
     image: "/loja/achadinhos.webp",
     tag: "Seleção de produtos",
     name: "Achadinhos",
-    description: "Seleção de produtos recomendados, com links de afiliado.",
-    href: "https://afiliados-aeq.pages.dev/amz/",
+    description: "Achados da Afag para casa, cozinha, beleza e pets, com links de afiliado.",
+    href: "https://afag.shop/achados/",
   },
 ];
 export const ACTIVITIES: Item[] = [
