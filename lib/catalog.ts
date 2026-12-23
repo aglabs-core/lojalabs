@@ -160,6 +160,17 @@ export const SERVICES: Service[] = [
 // Os preços abaixo correspondem às ofertas padrão da Members.
 export const PACKS: Pack[] = [
   {
+    id: "figurinhas",
+    image: "/loja/figurinhas.webp",
+    tag: "Stories, Status e WhatsApp",
+    name: "Figurinhas que Vendem",
+    description:
+      "292 figurinhas e selos para divulgar ofertas, preços e entregas. Inclui 30 fundos e dois bônus da Members.",
+    href: "https://figurinhas.afag.shop/",
+    price: "R$ 19,90",
+    cta: "Ver o pack",
+  },
+  {
     id: "moda",
     image: "/loja/moda.webp",
     tag: "PDF de contatos de atacado",

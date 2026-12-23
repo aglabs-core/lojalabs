@@ -1649,8 +1649,32 @@ footer nav svg {
     transition: none !important;
   }
 }
-.rail-controls {
-  display: none;
+@media (min-width: 761px) {
+  #packs .catalog-rail {
+    --gap: 22px;
+    gap: var(--gap);
+    grid-template-columns: none;
+    grid-auto-flow: column;
+    grid-auto-columns: calc((100% - 3 * var(--gap)) / 4);
+    overflow-x: auto;
+    padding-block: 8px 18px;
+    scroll-snap-type: x mandatory;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none;
+  }
+  #packs .catalog-rail li {
+    scroll-snap-align: start;
+    min-width: 0;
+  }
+  #packs .catalog-rail li:last-child {
+    scroll-snap-align: end;
+  }
+}
+@media (min-width: 761px) and (max-width: 1140px) {
+  #packs .catalog-rail {
+    --gap: 16px;
+    grid-auto-columns: calc((100% - 2 * var(--gap)) / 3);
+  }
 }
 .tom-crm h1 {
   font-size: clamp(48px, 5.4vw, 112px);
@@ -1706,42 +1730,42 @@ footer nav svg {
   #servicos .card {
     aspect-ratio: 1.1;
   }
-  .rail-controls {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 18px;
-    margin-top: 10px;
-  }
-  .rail-controls button {
-    width: 42px;
-    height: 42px;
-    display: grid;
-    place-items: center;
-    border: 1px solid #ffffff40;
-    border-radius: 50%;
-    background: #21192d;
-  }
-  .rail-controls button:disabled {
-    opacity: 0.38;
-    cursor: default;
-  }
-  .rail-controls span {
-    position: relative;
-    width: 108px;
-    height: 4px;
-    border-radius: 4px;
-    background: #3d3249;
-  }
-  .rail-controls i {
-    position: absolute;
-    width: 25%;
-    height: 100%;
-    border-radius: inherit;
-    background: var(--pink);
-  }
 }
-@media (max-width: 760px) and (prefers-reduced-motion: no-preference) {
+.rail-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  margin-top: 10px;
+}
+.rail-controls button {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #ffffff40;
+  border-radius: 50%;
+  background: #21192d;
+}
+.rail-controls button:disabled {
+  opacity: 0.38;
+  cursor: default;
+}
+.rail-controls span {
+  position: relative;
+  width: 108px;
+  height: 4px;
+  border-radius: 4px;
+  background: #3d3249;
+}
+.rail-controls i {
+  position: absolute;
+  width: 25%;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--pink);
+}
+@media (prefers-reduced-motion: no-preference) {
   .catalog-rail {
     scroll-behavior: smooth;
   }
