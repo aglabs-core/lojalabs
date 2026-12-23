@@ -39,3 +39,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+/ofertas/fornecedores/.next/
+/ofertas/fornecedores/out/
+/ofertas/fornecedores/next-env.d.ts

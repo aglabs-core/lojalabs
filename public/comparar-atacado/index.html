@@ -13,8 +13,8 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:url" content="https://lojalabs.com.br/comparar-atacado/">
-<meta property="og:image" content="https://lojalabs.com.br/og-cover.jpg">
-<link rel="icon" href="data:,">
+<meta property="og:image" content="https://lojalabs.com.br/loja/compartilhar.jpg">
+<link rel="icon" href="/loja/icon.svg">
 <style>
 :root{--ink:#10223b;--blue:#1750bb;--teal:#086455;--muted:#46566b;--line:#d7dfe9;--warm:#ffe5ab;--soft:#e8f0ff;color-scheme:light}
 *{box-sizing:border-box}body{margin:0;background:#f3f6fa;font:16px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;color:var(--ink)}
@@ -71,9 +71,12 @@ footer .wrap{padding:20px 0 30px;border-top:1px solid var(--line);color:var(--mu
 @media(max-width:355px){.wrap{width:calc(100% - 20px)}.box{padding:16px 12px}.hero h1{font-size:2rem}.hero .intro{font-size:.9rem}.row{font-size:.82rem}.tools button{font-size:.83rem;padding:8px 11px}.matrix .col{font-size:.77rem}.tools{gap:6px}.offerline dd{font-size:1.16rem}.label{letter-spacing:.045em}.matrix{column-gap:5px}}
 @media print{body{background:white;color:#111;font-size:11pt}header,.extra,footer,.math,.tools,#exportar,.learn,.hero .intro,.note,.hero .eyebrow{display:none}.hero{background:white;color:#111}.hero .wrap{padding:0 0 18px}.hero h1,.hero h1 span{color:#111;font-size:20pt}.wrap{width:100%}main{margin:0}.board{display:block}.box{break-inside:avoid;padding:15px;box-shadow:none;margin-bottom:12px}.matrix{row-gap:4px}input{min-height:34px;padding:5px}.offerline>div{border:1px solid #aaa}.offerline dd{font-size:15pt}}
 </style>
+<link rel="stylesheet" href="/loja/oficinas.css" media="screen">
 </head>
-<body>
-<header><div class="wrap"><a class="logo" href="https://lojalabs.com.br/#packs" aria-label="Loja Labs, início"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.65" aria-hidden="true"><path d="M2 6L12 1 22 6 12 11Z" fill="#659dff"/><path d="M2 6v12l10 5 10-5V6M12 11v12M7 3.5l10 5v4"/></svg>Loja Labs</a><span class="label">Moda no atacado</span></div></header>
+<body class="pedidos">
+<header><div class="wrap"><a class="logo" href="/#gratis" aria-label="Voltar à Loja Labs">
+<svg viewBox="0 0 56 40" aria-hidden="true"><path fill="currentColor" d="M0 10h52l-5 28H14l2-7h-5l-4-6h17l1-2H8l-4-6h23l1-2H3z"/><path fill="none" stroke="currentColor" stroke-width="4" d="M23 13C26-2 43-2 41 13"/><path fill="#130c1a" d="M32 15h7l-5 7h8L27 35l4-9h-6z"/></svg>
+<span>LOJA</span>LABS</a><span class="label">Moda no atacado</span></div></header>
 <div class="hero"><div class="wrap"><div>
 <p class="label eyebrow">Comparador gratuito</p>
 <h1>Quanto custa cada peça <span>com o frete?</span></h1>
@@ -124,7 +127,7 @@ footer .wrap{padding:20px 0 30px;border-top:1px solid var(--line);color:var(--mu
 <p class="copy">“Olá! Qual é o pedido mínimo? Posso misturar tamanhos e cores? Preciso saber o valor unitário, o frete para o meu CEP, se há outras taxas e o prazo de envio. Como funciona a troca de uma peça com defeito?”</p>
 <details><summary>Como é feita a conta?</summary><p>Multiplicamos a quantidade pelo preço de uma peça. Depois somamos o frete e as taxas do pedido inteiro e dividimos pelo número de peças. Se houver itens com preços diferentes, faça a conta por lote ou use o preço médio por peça. O resultado considera somente o que você informou.</p><p>O custo por peça aparece arredondado em centavos. A comparação usa o valor antes do arredondamento. Confira se as peças têm qualidade parecida e se você consegue vender a quantidade pedida.</p></details>
 </section>
-</div></main><footer><div class="wrap"><a href="https://lojalabs.com.br/#packs">Voltar aos materiais da Loja Labs</a><a target="_blank" rel="noopener noreferrer" href="https://members.ia.br/ajuda/minhas-compras">Já comprou? Veja como acessar o material</a></div></footer>
+</div></main><footer><div class="wrap"><a href="/#packs">Voltar aos materiais da Loja Labs</a><a target="_blank" rel="noopener noreferrer" href="https://members.ia.br/ajuda/minhas-compras">Já comprou? Veja como acessar o material</a></div></footer>
 <script>
 'use strict';
 const $ = id => document.getElementById(id);

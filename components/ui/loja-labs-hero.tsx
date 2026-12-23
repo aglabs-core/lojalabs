@@ -1,202 +1,363 @@
 "use client";
 
-import { preload } from "react-dom";
-import { ArrowUpRight, Menu } from "lucide-react";
+import Image from "next/image";
+import { DadosComerciais } from "@/components/dados-comerciais";
+import { flushSync } from "react-dom";
+import { useRef, useState } from "react";
 import {
-  Sheet,
-  SheetClose,
-  SheetContent,
-  SheetHeader,
-  SheetTitle,
-  SheetTrigger,
-} from "@/components/ui/sheet";
-import { Button } from "@/components/ui/button";
-import { Separator } from "@/components/ui/separator";
-import { motion } from "framer-motion";
-import Link from "next/link";
+  ArrowUp,
+  ArrowUpRight,
+  BookOpen,
+  BriefcaseBusiness,
+  ChevronLeft,
+  ChevronRight,
+  ChevronsRight,
+  Gift,
+  Headset,
+  Heart,
+  LayoutGrid,
+  PackageOpen,
+  Search,
+  ShoppingBag,
+  Sparkles,
+  Tags,
+  Zap,
+} from "lucide-react";
+import { PACKS, PRODUCTS, PURCHASE_HELP, WHATSAPP_URL } from "@/lib/catalog";
 
-const navigation = [
-  { name: "Produtos", href: "#produtos" },
-  { name: "Serviços", href: "#servicos" },
-  { name: "Avulsos", href: "#packs" },
-  { name: "Blog", href: "https://aglabs.ia.br/blog", external: true },
+const categories = [
+  ["Destaques", "#destaques", Sparkles],
+  ["Produtos", "#produtos", LayoutGrid],
+  ["Serviços", "#servicos", BriefcaseBusiness],
+  ["Materiais", "#packs", PackageOpen],
+  ["Grátis", "#gratis", Gift],
+  ["Achadinhos", "#achadinhos", Tags],
+  ["Blog", "https://aglabs.ia.br/blog", BookOpen],
+] as const;
+const benefits = [
+  [Gift, "Conteúdo grátis", "Sem cadastro", "#gratis"],
+  [Zap, "Acesso direto", "Apps e ferramentas", "#produtos"],
+  [ShoppingBag, "Compra única", "Materiais na Members", "#packs"],
+  [Headset, "Atendimento", "Fale pelo WhatsApp", WHATSAPP_URL],
+] as const;
+
+const tom = PRODUCTS.find((p) => p.id === "tom-crm")!;
+const app = PRODUCTS.find((p) => p.id === "aglabs")!;
+const trip = PRODUCTS.find((p) => p.id === "viajeki")!;
+const barber = PRODUCTS.find((p) => p.id === "barberias")!;
+const clips = PACKS.find((p) => p.id === "cortes")!;
+const slides = [
+  {
+    item: tom,
+    title: "Venda no",
+    accent: "WhatsApp",
+    copy:
+      "Organize conversas, contatos e vendas da equipe. Comece grátis ou adicione o Tom com IA.",
+    src: tom.banner!,
+  },
+  {
+    item: app,
+    title: "Crie com",
+    accent: "IA",
+    copy:
+      "Gere imagens, vídeos e músicas com " + app.price.split(" · ")[0] + ".",
+    src: "/loja/studio.webp",
+  },
+  {
+    item: trip,
+    title: "Viaje com",
+    accent: "IA",
+    copy: "Monte um roteiro dia a dia e planeje a viagem com seu grupo.",
+    src: "/loja/viagem-banner.webp",
+  },
+  {
+    item: barber,
+    title: "Agenda",
+    accent: "online",
+    copy:
+      "Organize os horários da sua barbearia com " +
+      barber.price.split(" · ")[1] +
+      ".",
+    src: "/loja/barber-banner.webp",
+  },
+  {
+    item: clips,
+    title: "Cortes",
+    accent: "Virais",
+    copy: "Aulas e links de vídeos para quem cria conteúdo nas redes sociais.",
+    src: "/loja/cortes-banner.webp",
+  },
 ];
 
-export function CommerceHero() {
-  // Fundo do card do topo (maior elemento da tela): sem o preload, só é
-  // descoberto quando o CSS inline é aplicado.
-  preload("/hero-bg.webp", { as: "image", fetchPriority: "high" });
-
+function Brand() {
   return (
-    <div className="w-full relative container px-2 mx-auto max-w-7xl">
-      {/* ─── Hero card ─── */}
-      <div
-        className="mt-6 rounded-2xl relative overflow-hidden"
-        style={{
-          backgroundImage: 'url("/hero-bg.webp")',
-          backgroundSize: "cover",
-          backgroundPosition: "center",
+    <span className="wordmark">
+      <svg viewBox="0 0 56 40" aria-hidden="true">
+        <path
+          fill="currentColor"
+          d="M0 10h52l-5 28H14l2-7h-5l-4-6h17l1-2H8l-4-6h23l1-2H3z"
+        />
+        <path
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="4"
+          d="M23 13C26-2 43-2 41 13"
+        />
+        <path fill="#130c1a" d="M32 15h7l-5 7h8L27 35l4-9h-6z" />
+      </svg>
+      <span>Loja</span>Labs
+    </span>
+  );
+}
+
+function Showcase() {
+  const [index, setIndex] = useState(0);
+  const start = useRef<number | null>(null);
+  const move = (delta: number) =>
+    setIndex((value) => (value + delta + slides.length) % slides.length);
+  const slide = slides[index];
+  return (
+    <>
+      <section
+        className={"campaign " + slide.item.id}
+        aria-label="Destaques"
+        aria-roledescription="carrossel"
+        id="destaques"
+        onTouchStart={(e) => {
+          start.current = e.touches[0].clientX;
+        }}
+        onTouchEnd={(e) => {
+          if (start.current === null) return;
+          const dx = e.changedTouches[0].clientX - start.current;
+          if (Math.abs(dx) > 65) move(dx < 0 ? 1 : -1);
+          start.current = null;
         }}
       >
-        {/* Dark overlay sobre o bg do card hero */}
-        <div className="absolute inset-0 bg-black/75 z-0" />
-        {/* ─── Header ─── */}
-        <header className="flex items-center relative z-10">
-          {/* Left: logo + nav */}
-          <div className="w-full md:w-2/3 lg:w-1/2 bg-background/95 backdrop-blur-sm p-4 rounded-br-2xl flex items-center gap-2">
-            <Link href="/" className="shrink-0 mr-2">
-              <img
-                src="/logo-aglabs.png"
-                alt="AG LABS"
-                className="h-8 w-auto brightness-0 invert"
+        <Image
+          className="scene"
+          src={slide.src}
+          alt=""
+          fill
+          loading="eager"
+          fetchPriority="high"
+        />
+        {slide.item.id === "aglabs" && (
+          <div className="gallery" aria-hidden="true">
+            {Array.from({ length: 8 }, (_, i) => (
+              <span
+                key={i}
+                style={{ backgroundPositionX: (100 * i) / 7 + "%" }}
               />
-            </Link>
-
-            <nav className="hidden lg:flex items-center justify-between w-full">
-              {navigation.map((item) => (
-                <Button
-                  key={item.name}
-                  variant="link"
-                  className="cursor-pointer relative group hover:text-primary transition-colors font-medium text-foreground/80"
-                  asChild
-                >
-                  <a
-                    href={item.href}
-                    {...(item.external
-                      ? { target: "_blank", rel: "noopener noreferrer" }
-                      : {})}
-                  >
-                    {item.name}
-                  </a>
-                </Button>
-              ))}
-            </nav>
-
-            {/* Mobile hamburger */}
-            <Sheet>
-              <SheetTrigger asChild className="lg:hidden ml-auto">
-                <Button
-                  variant="ghost"
-                  size="icon"
-                  className="hover:text-primary transition-colors"
-                >
-                  <Menu className="w-5 h-5" />
-                </Button>
-              </SheetTrigger>
-              <SheetContent
-                side="left"
-                className="w-[300px] sm:w-[400px] p-0 bg-background/95 backdrop-blur-md border-r border-border/50"
-              >
-                <SheetHeader className="p-6 text-left border-b border-border/50">
-                  <SheetTitle className="flex items-center justify-between">
-                    <Link href="/">
-                      <img
-                        src="/logo-aglabs.png"
-                        alt="AG LABS"
-                        className="h-7 w-auto brightness-0 invert"
-                      />
-                    </Link>
-                  </SheetTitle>
-                </SheetHeader>
-                <nav className="flex flex-col p-6 space-y-1">
-                  {navigation.map((item) => (
-                    // SheetClose: os links de âncora rolam a própria página,
-                    // então o menu precisa sair da frente ao tocar.
-                    <SheetClose key={item.name} asChild>
-                      <Button
-                        variant="ghost"
-                        className="justify-start px-2 h-12 text-base font-medium hover:bg-accent/20 hover:text-primary transition-colors"
-                        asChild
-                      >
-                        <a
-                          href={item.href}
-                          {...(item.external
-                            ? { target: "_blank", rel: "noopener noreferrer" }
-                            : {})}
-                        >
-                          {item.name}
-                        </a>
-                      </Button>
-                    </SheetClose>
-                  ))}
-                </nav>
-                <Separator className="mx-6" />
-                <div className="p-6">
-                  <Button
-                    className="w-full h-12 bg-primary text-primary-foreground hover:bg-primary/90 transition-all duration-300 shadow-lg hover:shadow-xl"
-                    asChild
-                  >
-                    <a
-                      href="https://aglabs.ia.br"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      Ir para AG LABS
-                      <ArrowUpRight className="w-4 h-4 ml-2" />
-                    </a>
-                  </Button>
-                </div>
-              </SheetContent>
-            </Sheet>
+            ))}
           </div>
-
-          {/* Right: CTA button */}
-          <div className="hidden md:flex w-1/2 justify-end items-center pr-4 gap-4 ml-auto">
-            <Button
-              variant="secondary"
-              className="cursor-pointer bg-primary/10 border border-primary/30 p-0 rounded-full shadow-lg hover:shadow-xl transition-all duration-300 group"
-              asChild
-            >
-              <a
-                href="https://aglabs.ia.br"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <span className="pl-4 py-2 text-sm font-medium text-foreground">
-                  Ir para AG LABS
-                </span>
-                <div className="rounded-full flex items-center justify-center m-auto bg-primary w-10 h-10 ml-2 group-hover:scale-110 transition-transform duration-300">
-                  <ArrowUpRight className="w-5 h-5 text-primary-foreground" />
-                </div>
-              </a>
-            </Button>
-          </div>
-        </header>
-
-        {/* ─── Hero text ─── */}
-        <motion.section
-          className="w-full px-4 py-24 relative z-10"
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, ease: "easeOut" }}
+        )}
+        <div
+          className="headline"
+          aria-live="polite"
+          aria-atomic="true"
+          key={index}
         >
-          <div className="mx-auto text-center">
-            <motion.h1
-              className="text-4xl md:text-5xl lg:text-7xl font-bold tracking-tight mb-6 leading-[1.15]"
-              style={{ fontFamily: "var(--font-syne), sans-serif" }}
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.2, ease: "easeOut" }}
-            >
-              <span className="bg-gradient-to-r from-primary via-primary/90 to-primary/70 bg-clip-text text-transparent">
-                Produtos da AG LABS
+          <p className="eyebrow">{slide.item.name}</p>
+          <h1>
+            {slide.title} <em>{slide.accent}</em>
+          </h1>
+          <p className="intro">{slide.copy}</p>
+          <a href={slide.item.href} className="cta">
+            {slide.item.cta ?? "Ver na Members"} <ChevronsRight />
+          </a>
+        </div>
+        <button
+          className="prev"
+          aria-label="Destaque anterior"
+          onClick={() => move(-1)}
+        >
+          <ChevronLeft />
+        </button>
+        <button
+          className="next"
+          aria-label="Próximo destaque"
+          onClick={() => move(1)}
+        >
+          <ChevronRight />
+        </button>
+        <div className="dots">
+          {slides.map(({ item }, i) => (
+            <button
+              key={item.id}
+              aria-label={item.name}
+              aria-pressed={index === i}
+              onClick={() => setIndex(i)}
+            />
+          ))}
+        </div>
+      </section>
+      <div className="benefits">
+        <div className="wrap">
+          {benefits.map(([Icon, title, copy, href]) => (
+            <a href={href} key={title}>
+              <Icon />
+              <span>
+                <b>{title}</b>
+                {copy}
               </span>
-              <br />
-              <span className="text-foreground">com preço na página.</span>
-            </motion.h1>
-            <motion.p
-              className="text-base md:text-lg text-muted-foreground max-w-2xl mx-auto leading-relaxed"
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.4, ease: "easeOut" }}
-            >
-              Sistemas e ferramentas de IA para assinar ou comprar direto,
-              sem reunião. E os serviços da AG LABS para quando o seu negócio
-              precisa de algo sob medida.
-            </motion.p>
-          </div>
-        </motion.section>
+            </a>
+          ))}
+        </div>
       </div>
-    </div>
+      <div className="wrap deals">
+        {[trip, barber].map((item, i) => (
+          <a key={item.id} href={item.href} className={"deal " + item.id}>
+            <span className="boxart">
+              <Image src={item.image} alt="" width={621} height={830} />
+            </span>
+            <span className="deal-copy">
+              <small>
+                {i ? "Gestão para barbearias" : "Planejador de viagens"}
+              </small>
+              <b>{item.name}</b>
+              <span>{item.price.split(" · ")[1]}</span>
+              <span className="cta">
+                {item.cta} <ChevronsRight />
+              </span>
+            </span>
+          </a>
+        ))}
+      </div>
+    </>
+  );
+}
+
+type HeaderProps = {
+  query: string;
+  onSearch: (q: string) => void;
+  savedOnly: boolean;
+  showSaved: () => void;
+  count: number;
+};
+export function CommerceHero({
+  query,
+  onSearch,
+  savedOnly,
+  showSaved,
+  count,
+}: HeaderProps) {
+  return (
+    <>
+      <header className="mast" id="topo">
+        <div className="wrap topbar">
+          <div className="top-left">
+            <a
+              className="utility"
+              href={WHATSAPP_URL}
+              aria-label="Atendimento pelo WhatsApp"
+            >
+              <Headset />
+              <span>Atendimento</span>
+            </a>
+            <label className="finder">
+              <Search />
+              <input
+                type="search"
+                aria-label="Buscar na loja"
+                placeholder="O que você procura?"
+                value={query}
+                onChange={(e) => onSearch(e.target.value)}
+                onKeyDown={(e) => {
+                  if (e.key === "Escape") onSearch("");
+                }}
+              />
+            </label>
+          </div>
+          <a
+            href="#topo"
+            aria-label="Loja Labs, início"
+            onClick={() => onSearch("")}
+          >
+            <Brand />
+          </a>
+          <div className="top-right">
+            <a
+              className="utility"
+              href={PURCHASE_HELP}
+              aria-label="Ajuda para acessar minhas compras na Members"
+            >
+              <ShoppingBag />
+              <span>Ajuda com compras</span>
+            </a>
+            <button
+              className="utility"
+              title="Favoritos"
+              aria-label={"Favoritos, " + count}
+              aria-pressed={savedOnly}
+              onClick={showSaved}
+            >
+              <Heart />
+              <span>Favoritos</span>
+              <b>{count}</b>
+            </button>
+          </div>
+        </div>
+        <nav
+          className="wrap category"
+          aria-label="Categorias"
+          onClick={() => flushSync(() => onSearch(""))}
+        >
+          {categories.map(([name, href, Icon]) => (
+            <a key={name} href={href}>
+              <Icon />
+              {name}
+            </a>
+          ))}
+        </nav>
+      </header>
+      {!query.trim() && !savedOnly && <Showcase />}
+    </>
+  );
+}
+
+export function StoreFooter({ clear }: { clear: () => void }) {
+  return (
+    <footer>
+      <div className="wrap footer-grid">
+        <div>
+          <a href="#topo" onClick={clear}>
+            <Brand />
+          </a>
+          <p>Produtos digitais e serviços da AG LABS.</p>
+          <a className="contact" href={WHATSAPP_URL}>
+            <Headset /> Atendimento pelo WhatsApp
+          </a>
+        </div>
+        <nav aria-label="Explorar" onClick={() => flushSync(clear)}>
+          <b>Explorar</b>
+          {categories.slice(1, 6).map(([name, href]) => (
+            <a key={name} href={href}>
+              {name}
+            </a>
+          ))}
+        </nav>
+        <nav aria-label="Ajuda">
+          <b>Atendimento</b>
+          <a href={PURCHASE_HELP}>Acessar compras na Members</a>
+          <a href={WHATSAPP_URL}>Tirar dúvidas</a>
+          <a href="https://members.ia.br/politica-de-taxas">Taxas da Members</a>
+        </nav>
+        <nav aria-label="AG LABS">
+          <b>AG LABS</b>
+          <a href="https://aglabs.ia.br/">
+            Site da AG LABS <ArrowUpRight />
+          </a>
+          <a href="https://aglabs.ia.br/blog">Blog</a>
+          <a href="https://bio.aglabs.ia.br/">Redes sociais</a>
+        </nav>
+      </div>
+      <div className="wrap copyright">
+        <DadosComerciais />
+        © AG LABS Intelligence LTDA
+        <a href="#topo">
+          Voltar ao topo <ArrowUp />
+        </a>
+      </div>
+    </footer>
   );
 }
