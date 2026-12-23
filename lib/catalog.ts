@@ -34,8 +34,8 @@ export const WHATSAPP_URL =
 export const PRODUCTS: Product[] = [
   {
     id: "tom-crm",
-    image: "/loja/tom-crm.webp",
-    banner: "/loja/tom-crm-banner.webp",
+    image: "/loja/tom-crm-capa.webp",
+    banner: "/loja/tom-crm-hero.webp",
     badge: "Novo",
     tag: "CRM para WhatsApp com IA",
     name: "Tom CRM",
