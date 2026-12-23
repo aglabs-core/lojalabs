@@ -11,7 +11,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly",
       priority: 1,
     },
-    ...["comparar-atacado", "posts-para-loja", "escolher-produto-digital"].map((slug) => ({
+    ...["figurinhas", "cortes-virais", "templates-canva", "fornecedores", "comparar-atacado", "posts-para-loja", "escolher-produto-digital"].map((slug) => ({
       url: `https://lojalabs.com.br/${slug}/`,
       changeFrequency: "monthly" as const,
       priority: 0.8,

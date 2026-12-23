@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+/*
+  Tema claro. Base creme (não branco puro, para não cansar a vista no
+  celular), texto em grafite azulado e acento em terracota suave — quente
+  o suficiente para parecer acolhedor, escuro o suficiente para o botão
+  ter contraste de verdade sobre o creme.
+*/
+@theme {
+  /* fundos e superfícies */
+  --color-cream-50: #fdfbf7;
+  --color-cream-100: #f8f3eb;
+  --color-cream-200: #f1e9dd;
+  --color-cream-300: #e5d9c8;
+
+  /* texto */
+  --color-ink-900: #232937;
+  --color-ink-700: #414859;
+  --color-ink-500: #5a6274;
+  --color-ink-400: #6b7387;
+
+  /* acento — terracota pastel */
+  --color-clay-100: #fbeee6;
+  --color-clay-200: #f4dacb;
+  --color-clay-300: #eabfa5;
+  --color-clay-400: #dc9b78;
+  --color-clay-500: #c87b55;
+  --color-clay-600: #9d5533;
+
+  /* verde para WhatsApp / PIX */
+  --color-sage-500: #4e9a74;
+  --color-sage-100: #e4f2ea;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background-color: var(--color-cream-50);
+  color: var(--color-ink-700);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+/* Fio de separação entre seções. */
+.rule-accent {
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--color-clay-300) 30%,
+    var(--color-clay-400) 50%,
+    var(--color-clay-300) 70%,
+    transparent
+  );
+}
