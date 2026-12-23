@@ -165,7 +165,7 @@ export const PACKS: Pack[] = [
     tag: "Stories, Status e WhatsApp",
     name: "Figurinhas que Vendem",
     description:
-      "292 figurinhas e selos para divulgar ofertas, preços e entregas. Inclui 30 fundos e dois bônus da Members.",
+      "292 figurinhas e selos para sua loja, 30 fundos e dois bônus. Explore mais de 15 mil figurinhas para Stories e a Caixa de Ferramentas.",
     href: "https://figurinhas.afag.shop/",
     price: "R$ 19,90",
     cta: "Ver o pack",
