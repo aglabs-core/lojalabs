@@ -665,7 +665,7 @@ footer a:hover,
 #produtos .featured .cover img {
   aspect-ratio: 16/9;
   object-fit: cover;
-  object-position: 72% center;
+  object-position: 100% center;
 }
 #produtos .featured .card-body {
   padding-top: 4px;
@@ -1200,6 +1200,12 @@ footer nav svg {
   }
 }
 @media (max-width: 760px) {
+  #produtos .featured {
+    margin-bottom: 0;
+  }
+  #produtos .featured .cover img {
+    aspect-ratio: 3/4;
+  }
   #produtos .featured .card {
     flex-direction: column;
     gap: 0;
@@ -1211,11 +1217,10 @@ footer nav svg {
     padding-top: 14px;
   }
   #produtos .featured .card-body strong {
-    font-size: 20px;
+    font-size: 16px;
   }
   .summary {
-    font-size: 14px;
-    margin-bottom: 12px;
+    display: none;
   }
   .shop .wrap {
     width: 92%;
@@ -1642,5 +1647,102 @@ footer nav svg {
   .shop * {
     animation: none !important;
     transition: none !important;
+  }
+}
+.rail-controls {
+  display: none;
+}
+.tom-crm h1 {
+  font-size: clamp(48px, 5.4vw, 112px);
+}
+@media (max-width: 760px) {
+  .campaign.tom-crm {
+    height: 485px;
+    background: linear-gradient(#10062f, #180d3b 55%, #100917);
+  }
+  .campaign.tom-crm .scene {
+    height: 234px !important;
+    object-position: 78% top;
+    mask-image: linear-gradient(#000 64%, transparent);
+  }
+  .tom-crm .headline {
+    margin-bottom: 49px;
+  }
+  .tom-crm h1 {
+    font-size: clamp(34px, 9vw, 54px);
+  }
+  .tom-crm .intro {
+    font-size: 14px;
+  }
+  .shop .aisle .catalog-rail {
+    --size: min(62vw, 245px);
+    display: flex;
+    margin-inline: -4vw;
+    padding: 6px 4vw;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: 4vw;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none;
+  }
+  .catalog-rail::-webkit-scrollbar {
+    display: none;
+  }
+  #servicos .catalog-rail,
+  .shop .aisle .catalog-rail.activities {
+    --size: min(81vw, 340px);
+  }
+  .catalog-rail li {
+    flex: 0 0 min(var(--size), 100%);
+    min-width: 0;
+    scroll-snap-align: start;
+  }
+  .catalog-rail li:last-child {
+    scroll-snap-align: end;
+  }
+  .catalog-rail li:only-child {
+    margin-inline: auto;
+  }
+  #servicos .card {
+    aspect-ratio: 1.1;
+  }
+  .rail-controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    margin-top: 10px;
+  }
+  .rail-controls button {
+    width: 42px;
+    height: 42px;
+    display: grid;
+    place-items: center;
+    border: 1px solid #ffffff40;
+    border-radius: 50%;
+    background: #21192d;
+  }
+  .rail-controls button:disabled {
+    opacity: 0.38;
+    cursor: default;
+  }
+  .rail-controls span {
+    position: relative;
+    width: 108px;
+    height: 4px;
+    border-radius: 4px;
+    background: #3d3249;
+  }
+  .rail-controls i {
+    position: absolute;
+    width: 25%;
+    height: 100%;
+    border-radius: inherit;
+    background: var(--pink);
+  }
+}
+@media (max-width: 760px) and (prefers-reduced-motion: no-preference) {
+  .catalog-rail {
+    scroll-behavior: smooth;
   }
 }

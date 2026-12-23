@@ -51,8 +51,8 @@ const slides = [
     title: "Venda no",
     accent: "WhatsApp",
     copy:
-      "Conversas, contatos e funil da equipe em um só lugar, com o Tom, assistente de IA. Comece grátis.",
-    src: "/loja/tom-crm-banner.webp",
+      "Organize conversas, contatos e vendas da equipe. Comece grátis ou adicione o Tom com IA.",
+    src: tom.banner!,
   },
   {
     item: app,

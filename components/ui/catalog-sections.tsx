@@ -1,4 +1,5 @@
 "use client";
+import { CatalogRail } from "./catalog-rail";
 import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import {
@@ -143,7 +144,11 @@ function Shelf({
       {kind === "packs" && (
         <p className="subtitle">Compra única pela Members</p>
       )}
-      <ul className="shelf">
+      <CatalogRail
+        className="shelf"
+        title={title}
+        key={items.map((item) => item.id).join(",")}
+      >
         {items.map((item) => {
           const liked = saved.includes(item.id);
           const featured = kind === "produtos" && !!item.badge;
@@ -168,7 +173,15 @@ function Shelf({
               >
                 <span className="cover">
                   {featured && item.banner ? (
-                    <Image src={item.banner} width={2172} height={724} alt="" />
+                    <picture>
+                      <source media="(max-width: 760px)" srcSet={item.image} />
+                      <Image
+                        src={item.banner}
+                        width={2172}
+                        height={724}
+                        alt=""
+                      />
+                    </picture>
                   ) : (
                     <Image src={item.image} width={620} height={830} alt="" />
                   )}
@@ -200,7 +213,7 @@ function Shelf({
             </li>
           );
         })}
-      </ul>
+      </CatalogRail>
       {kind === "packs" && (
         <a href={PURCHASE_HELP} className="help">
           <PackageOpen /> Já comprou? Veja como acessar o material{" "}

@@ -1,3 +1,4 @@
+import { CatalogRail } from "./catalog-rail";
 import Image from "next/image";
 import { ArrowRight } from "lucide-react";
 import type { Item } from "@/lib/catalog";
@@ -6,7 +7,11 @@ export function AtividadesAvulsas({ items }: { items: Item[] }) {
   return (
     <section className="aisle" id="gratis">
       <h2>Conteúdo grátis</h2>
-      <ul className="activities" aria-label="Atividades gratuitas">
+      <CatalogRail
+        className="activities"
+        title="Atividades gratuitas"
+        key={items.map((item) => item.id).join(",")}
+      >
         {items.map((item) => (
           <li key={item.id}>
             <a href={item.href}>
@@ -20,7 +25,7 @@ export function AtividadesAvulsas({ items }: { items: Item[] }) {
             </a>
           </li>
         ))}
-      </ul>
+      </CatalogRail>
     </section>
   );
 }
