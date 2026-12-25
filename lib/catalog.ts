@@ -165,7 +165,7 @@ export const PACKS: Pack[] = [
     tag: "Stories, Status e WhatsApp",
     name: "Figurinhas que Vendem",
     description:
-      "292 figurinhas e selos para sua loja, 30 fundos e dois bônus. Explore mais de 15 mil figurinhas para Stories e a Caixa de Ferramentas.",
+      "292 figurinhas e selos para sua loja, 30 fundos para Stories e dois bônus em PDF: 30 dias de Stories e 22 respostas para WhatsApp.",
     href: "https://lojalabs.com.br/figurinhas/",
     price: "R$ 19,90",
     cta: "Ver o pack",

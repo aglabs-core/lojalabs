@@ -57,6 +57,7 @@ fieldset{min-width:0;border:0;padding:0;margin:0}legend{padding:0}
 .reading a.btn{margin:15px 0 9px}
 .reading a:hover{text-decoration:underline}.reading .offer{background:#e1ecff;border-color:#cbdefe}
 .reading .offer p:not(.note,.tag){max-width:510px}
+.reading .offer h2 span{display:inline-block}
 .note a{color:var(--blue)}
 footer{padding:26px 0 36px}footer .wrap{font-size:.92rem;color:var(--muted)}
 .noscript{margin-bottom:16px}.sr{position:absolute;width:1px;min-width:0;height:1px;max-width:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
@@ -171,12 +172,11 @@ summary{padding-top:10px;cursor:pointer;color:var(--blue);font-weight:640;font-s
 <p><strong>Qual é o detalhe?</strong> Descreva uma característica visível, como a manga dobrada. Confira o recorte da segunda arte.</p>
 <p><strong>Quanto custa?</strong> Confira o preço e as opções disponíveis. Combine a entrega com o cliente antes de fechar o pedido.</p>
 </section>
-<section class="box offer"><p class="tag">Para continuar no Canva</p>
-<h2>Quer variar os modelos?</h2>
-<p>O Pack de Templates Canva tem aulas por tema. No módulo <strong>Lojas</strong>, procure “lançamentos”, “roupas” e “promoção”.</p>
-<p>As três artes desta oficina foram criadas para o exercício. O Pack é vendido à parte e tem outros modelos. Alguns elementos podem exigir Canva Pro.</p>
-<a class="btn" target="_blank" rel="noreferrer noopener" href="https://members.ia.br/marketplace/123">Ver o Pack por R$ 17 <span aria-hidden="true">↗</span></a>
-<div class="note">Oferta padrão na Members. Confira a descrição e o preço antes de comprar.</div>
+<section class="box offer"><p class="tag">Figurinhas para lojistas</p>
+<h2><span>Sua foto já está pronta.</span> <span>Falta o recado.</span></h2>
+<p>Figurinhas e selos de preço para Stories, Status e WhatsApp da loja. É só colocar por cima da foto.</p>
+<a class="btn" target="_blank" rel="noreferrer noopener" href="https://members.ia.br/marketplace/figurinhas-que-vendem-para-lojistas-stories-e-whatsapp-rrwxd?utm_source=lojalabs&amp;utm_medium=referral&amp;utm_campaign=figurinhas&amp;utm_content=posts-para-loja">Ver as figurinhas <span aria-hidden="true">↗</span></a>
+<div class="note">Vendidas à parte, na Members. Confira a descrição e o preço antes de comprar.</div>
 </section></div>
 
 </main>
@@ -367,25 +367,5 @@ on('baixar','click',()=>{
 });
 loadDemo();
 
-</script>
-<script>
-// Repassa apenas as quatro etiquetas fixas das duas peças desta atividade.
-(() => {
-  const destinos = [
-    'utm_source=instagram&utm_medium=organic_social&utm_campaign=loja_amostra_story&utm_content=story_tres_posts',
-    'utm_source=instagram&utm_medium=organic_social&utm_campaign=loja_amostra_reel&utm_content=reel_bolsa'
-  ];
-  const entrada = new URLSearchParams(location.search);
-  const autorizado = destinos.find(modelo =>
-    Array.from(new URLSearchParams(modelo)).every(([chave, valor]) =>
-      entrada.getAll(chave).length === 1 && entrada.get(chave) === valor
-    )
-  );
-  if (!autorizado) return;
-  const original = 'https://members.ia.br/marketplace/123';
-  for (const link of document.querySelectorAll('a[href]')) {
-    if (link.href === original) link.href = original + '?' + autorizado;
-  }
-})();
 </script>
 </body></html>
