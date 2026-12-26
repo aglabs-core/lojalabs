@@ -4,18 +4,25 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
-<meta name="description" content="292 figurinhas e selos para lojas, 30 fundos para Stories, plano de 30 dias e 22 respostas prontas para WhatsApp. R$ 19,90.">
+<meta name="description" content="383 figurinhas e selos para lojas, consultórios e advocacia. As três coleções por R$ 19,90, com 11 vídeos com áudio, painel e 4 bônus.">
 <link rel="icon" href="data:,">
-<title>Figurinhas que Vendem para Lojistas</title>
+<title>Figurinhas que Vendem | Lojas, Consultórios e Advocacia</title>
 <link rel="canonical" href="https://lojalabs.com.br/figurinhas/">
 <meta property="og:url" content="https://lojalabs.com.br/figurinhas/">
 <meta property="og:title" content="Figurinhas que Vendem | Loja Labs">
-<meta property="og:description" content="292 figurinhas e selos para a sua loja, 30 fundos para Stories e dois bônus em PDF.">
-<meta property="og:image" content="https://lojalabs.com.br/loja/figurinhas.webp">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Caveat:wght@700&display=swap" rel="stylesheet">
+<meta property="og:description" content="383 figurinhas e selos para lojas, consultórios e advocacia. As três coleções por R$ 19,90, com 11 vídeos com áudio, painel e 4 bônus.">
+<meta property="og:image" content="https://lojalabs.com.br/loja/figurinhas-383.webp">
+<meta property="og:image:type" content="image/webp">
+<meta property="og:image:width" content="1080">
+<meta property="og:image:height" content="1080">
+<meta property="og:image:alt" content="Figurinhas que Vendem para lojas, consultórios e advocacia. A lontra confirma uma consulta, a capivara reserva um pedido e a coruja recebe documentos.">
+
+
+
 <style>
+@font-face{font-family:"Bricolage Grotesque";font-style:normal;font-weight:200 800;font-display:swap;src:url("fontes/bricolage.woff2") format("woff2")}
+@font-face{font-family:"Caveat";font-style:normal;font-weight:700;font-display:swap;src:url("fontes/caveat.woff2") format("woff2")}
+
 :root{
   --ink:#1d0a24;
   --plum:#210b2e;
@@ -213,51 +220,411 @@ footer a{color:#fff;text-underline-offset:3px}
 .wall-grid img{width:100%;height:clamp(70px,9vw,122px);object-fit:contain}
 @media(max-width:680px){.extras{grid-template-columns:1fr}}
 </style>
-</head>
+<style>
+/* A própria oferta fornece a tipografia, a paleta e os componentes. */
+#llbar[hidden],#colecao-ll[hidden],#colecao-ll [hidden],
+body.ll-area>header.hero,body.ll-area>main,body.ll-area>footer,body.ll-area>#sticky{display:none!important}
+#llbar{position:absolute;z-index:3;top:6px;left:0;right:0;display:flex;justify-content:center;align-items:center;gap:clamp(12px,3vw,36px);min-height:44px}
+#llbar button{border:0;background:none;min-height:44px;padding:4px;color:var(--muted);font:inherit;font-weight:600;font-size:clamp(14px,2vw,16px);cursor:pointer}
+#llbar [aria-pressed=true],#llbar button:hover{color:var(--ink);text-decoration:underline;text-decoration-color:var(--pink);text-underline-offset:6px;text-decoration-thickness:3px}
+#llbar [aria-pressed=true]{font-weight:800}
+#llbar button:focus-visible,#colecao-ll :focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+#colecao-ll .wall :focus-visible,#colecao-ll footer :focus-visible{outline-color:var(--gold)}
+#colecao-ll .hero h1{font-size:clamp(28px,calc(11.65vw - 7px),96px)}
+#colecao-ll h1 span{display:block}
+#colecao-ll .hero .lead{max-width:630px;text-wrap:balance}
+#colecao-ll .hero .lead span{display:block}
+#colecao-ll .llagain{font-weight:800;display:inline-block;margin-top:23px;min-height:44px;padding:12px 4px;text-underline-offset:5px;text-decoration-color:var(--pink);text-decoration-thickness:2px}
+#colecao-ll .llagain:hover{color:#a2004c}
+@media(max-width:480px){.ll-nav>header.hero h1{max-width:7.3em;text-wrap:balance}}
+#colecao-ll .hero-note{text-wrap:balance}
+#colecao-ll .wall{padding:24px 0 30px}
+#colecao-ll .wall-grid{width:min(862px,100% - 24px);grid-template-columns:repeat(4,1fr);gap:clamp(5px,2vw,22px)}
+#colecao-ll .wall-grid button{padding:0;border:none;background:none;cursor:pointer;border-radius:15px}
+#colecao-ll .wall-grid img{height:clamp(70px,20vw,175px);transform:rotate(-4deg)}
+#colecao-ll .wall-grid button:nth-child(even) img{transform:rotate(3deg) translateY(6px)}
+#colecao-ll .wall-grid button:is(:hover,:focus-visible) img{transform:rotate(0) scale(1.07)}
+#colecao-ll .wall p{margin-top:15px}
+#colecao-ll .wall a{display:inline-block;padding:10px 6px;text-underline-offset:4px}
+#colecao-ll .dor{text-align:center}
+#colecao-ll .dor .wrap{max-width:780px}
+#colecao-ll h2{text-wrap:balance}
+#colecao-ll .tabs{justify-content:center;margin:26px 0}
+#colecao-ll .chat{max-width:540px;margin:auto;text-align:left}
+#colecao-ll .bubble{width:fit-content;max-width:90%}
+#colecao-ll .bubble.me{display:block;overflow-wrap:anywhere;white-space:pre-wrap}
+#colecao-ll .llscene img{width:146px;height:146px;margin:-4px 2px 8px auto}
+#colecao-ll .lltxt{display:block;resize:vertical;color:inherit;width:100%;min-height:114px;padding:12px 16px;background:white;border-radius:18px 18px 4px 18px;border:2px solid var(--ink);font:inherit}
+#colecao-ll .lledit{display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:center;margin:16px 0 0;gap:10px}
+#colecao-ll .lledit button{background:none;border:none;padding:7px 6px;min-height:44px;cursor:pointer;color:var(--ink);text-decoration:underline;text-underline-offset:4px;font:inherit;font-weight:600}
+#colecao-ll .lledit .llcopy{background:var(--ink);border-radius:40px;padding:10px 19px;color:#fff;text-decoration:none}
+#colecao-ll .lledit .llcopy:hover{background:var(--pink)}
+#colecao-ll .lledit button:disabled{opacity:.56;cursor:default}
+#colecao-ll .llfeed{width:100%;text-align:center;font-size:14px}
+#colecao-ll .galeria .wrap{max-width:860px;text-align:center}
+#colecao-ll .galeria .lead{margin:18px auto;text-wrap:balance}
+#colecao-ll .llnames{display:grid;grid-template-columns:repeat(2,1fr);gap:0 36px;padding:0;margin:34px 0 0;list-style:none;text-align:left;border-top:2px solid var(--ink)}
+#colecao-ll .llnames li{display:flex;align-items:center;line-height:1.25;font-size:18px;font-weight:600;padding:15px 0;gap:14px;border-bottom:1px solid var(--line)}
+#colecao-ll .llnames b{font-size:19px;color:#bd005d;min-width:26px;font-variant-numeric:tabular-nums}
+#colecao-ll .llnote{margin-top:30px;color:var(--muted);text-wrap:balance}
+#colecao-ll .llprice{display:block;margin-top:16px}
+#colecao-ll .faq{padding-top:60px}
+#colecao-ll .faq .wrap{max-width:760px}
+#colecao-ll footer a{padding:10px 0;display:inline-block}
+#colecao-ll .dor:focus{outline:none}
+@media(min-width:721px) and (max-height:770px){
+ #colecao-ll .wall{margin-top:32px;padding-top:18px}
+ #colecao-ll .wall-grid img{height:clamp(120px,21vh,156px)}
+ #colecao-ll .wall-grid{max-width:780px}
+}
+@media(max-width:720px){
+ #llbar{top:4px}
+ .ll-nav .hero{padding-top:58px}
+ .ll-nav>header.hero h1{font-size:clamp(34px,11.35vw,46px)}
+ #colecao-ll .wall{margin-top:38px;padding:23px 0 15px}
+ #colecao-ll .wall p{margin-top:10px}
+ #colecao-ll .wall-grid{width:calc(100% - 14px);gap:0}
+ #colecao-ll .wall-grid img{height:clamp(75px,24vw,147px)}
+ #colecao-ll .dor{padding-top:44px}
+ #colecao-ll .chat{padding:16px;box-shadow:5px 6px 0 var(--blush-2)}
+ #colecao-ll .tabs{display:grid;grid-template-columns:1fr 1fr;margin:22px auto;max-width:410px;gap:8px}
+ #colecao-ll .tabs button{padding:6px 4px;font-size:15px}
+ #colecao-ll .lledit{font-size:14px;gap:6px}
+ #colecao-ll .lledit .llcopy{padding:10px 13px}
+ #colecao-ll .llnames{grid-template-columns:1fr;margin-top:25px}
+ #colecao-ll .llnames li{padding:12px 0;font-size:17px}
+ #colecao-ll .hero-note{font-size:15px}#colecao-ll .hero-note strong{display:block}
+}
+@media(max-width:360px){#llbar{gap:8px}#colecao-ll .cta{padding-inline:12px}#colecao-ll .tabs button{font-size:14px}}
+@media(prefers-reduced-motion:reduce){#colecao-ll .wall-grid button img{transform:none!important}}
+</style>
+<style>
+/* Mural de áudio. A marca e os componentes da página são os mesmos. */
+body .hero .lead,#colecao-ll .hero .lead{margin-top:18px;max-width:630px;text-wrap:balance}
+body .hero .hero-cta{margin-top:24px}
+body .hero .hero-note{font-size:16px;line-height:1.4;margin-top:20px}
+body .hero .wall,#colecao-ll .hero .wall{padding:23px 0 22px;margin-top:32px;color:white}
+.wall::before{pointer-events:none}
+.llmural .lllisten{position:relative;font-size:clamp(23px,2.7vw,33px);letter-spacing:-.02em;font-weight:800;text-align:center;line-height:1.1}
+.lllisten span{color:#ffd16b}
+.llstage{display:flex;justify-content:center;gap:clamp(12px,4.3vw,72px);align-items:end;position:relative;width:min(910px,100% - 24px);margin:19px auto 0}
+#colecao-ll .llstage{gap:clamp(7px,2.6vw,50px)}
+.llsoundbtn,.llplayline{color:white;font:inherit;cursor:pointer;border:0;min-width:0;display:flex;align-items:center;justify-content:center;background:transparent;position:relative;outline-offset:3px;touch-action:manipulation}
+.llsoundbtn{padding:0;flex:0 1 196px;flex-direction:column;border-radius:15px}
+.llsoundbtn img{width:100%;height:auto;aspect-ratio:1;object-fit:contain;filter:drop-shadow(0 6px 9px #10021d66);transition:transform .18s ease}
+.llsoundbtn:nth-child(odd) img{transform:rotate(-4deg)}
+.llsoundbtn:nth-child(even) img{transform:rotate(3deg)}
+.llstage.lltrio .llsoundbtn:nth-child(2) img{transform:translateY(-3px) scale(1.055)}
+.llstage .llsoundbtn:is(:hover,:focus-visible,.is-playing) img,.llstage.lltrio .llsoundbtn:nth-child(2):is(:hover,:focus-visible,.is-playing) img{transform:scale(1.08) translateY(-3px)}
+.llsound{display:inline-flex;position:relative;align-items:center;justify-content:center;gap:9px;margin:11px 0 0;max-width:100%;width:128px;height:40px;--heard:#ffbe42;--mute:#efa4ce}
+.llplay{display:grid;place-items:center;border-radius:50%;width:33px;height:33px;flex:none;background:#fff;color:var(--plum);box-shadow:0 3px 0 #16081a}
+.llplay:before{content:'';width:0;height:0;margin-left:3px;border-top:6px solid transparent;border-bottom:6px solid transparent;border-left:10px solid}
+.llwave{display:flex;align-items:center;justify-content:space-between;flex:1;max-width:80px}
+.llwave i{display:block;flex:1 1 2px;min-width:1px;max-width:3px;border-radius:50px;background:currentColor}
+.llwave{background:none;gap:1.45px;min-width:0}
+.llwave i{background:var(--mute)}
+.llwave i.done{background:var(--heard)}
+.chosen .llplay,.is-playing .llplay,button:hover>.llsound .llplay{background:#ffd16b}
+.is-playing .llplay:before{margin:0;border:0;width:10px;height:10px;border-radius:1.5px;background:currentColor}
+.wall.llmural p.llquote,#colecao-ll .wall.llmural p.llquote,.llmural .llquote{position:relative;max-width:calc(100% - 28px);font-size:clamp(17px,2vw,21px);font-weight:600;color:#fff1f6;text-wrap:balance;margin:10px auto 0;line-height:1.34}
+.wall.llmural p.lljump,#colecao-ll .wall.llmural p.lljump{font-size:16px;margin:7px auto 0}
+.wall.llmural .lljump a,#colecao-ll .wall.llmural .lljump a{display:inline-flex;align-items:center;min-height:44px;padding:5px 2px;color:#ffd5e6;text-underline-offset:4px}
+#colecao-ll .llscene img,#loja-chat img{margin:0 0 0 auto;width:146px;height:146px;object-fit:contain}
+.llplayline{margin:-4px 0 4px auto;min-height:46px;padding:0 6px;border-radius:30px}
+.llplayline .llsound{margin:0;--mute:#532348;--heard:#e4006f}
+.llplayline .llplay{background:var(--ink);color:#fff;box-shadow:none}
+.llplayline:hover .llsound .llplay,.llplayline.is-playing .llplay{background:#c1005e}
+.chat .llwords{color:var(--muted);margin:0 0 13px auto;text-align:right;font-size:16px;text-wrap:balance}
+#loja-chat .bubble{width:fit-content;max-width:90%;text-align:left}
+#loja-chat .bubble.me{display:block}
+#loja-chat .bubble:last-child{margin-bottom:0}
+#loja-chat{max-width:500px;width:100%;margin:auto}
+.llmural[hidden],#por-dentro [hidden]{display:none!important}
+#galAudio{background:var(--plum);color:white;padding:30px 0 32px;border-radius:24px;text-align:center}
+#galAudio .llstage{max-width:760px}
+#galAudio .small{margin:14px auto 0;max-width:95%;color:#ffd7e8;font-size:16px;text-wrap:balance}
+#colecao-ll .llnames .llmark{font-weight:700;color:#a70050;font-size:14px;margin-left:auto;white-space:nowrap}
+#colecao-ll .llnames li{gap:10px}
+#colecao-ll .llnames{max-width:780px;margin-inline:auto}
+.llmural .llsoundbtn:focus-visible,#colecao-ll .llmural .llsoundbtn:focus-visible{outline:3px solid #ffdb86}
+#colecao-ll .llplayline:focus-visible,.llplayline:focus-visible{outline:3px solid var(--ink)}
+@media(min-width:721px) and (max-height:830px){
+ .llstage{max-width:716px;margin-top:14px}
+ .llsoundbtn{flex-basis:clamp(114px,20vh,164px)}
+ body .hero .wall,#colecao-ll .hero .wall{padding:17px 0 14px;margin-top:23px}
+ .ll-nav>header.hero h1,#colecao-ll .hero h1{font-size:clamp(52px,10vh,84px)}
+ body .hero .lead,#colecao-ll .hero .lead{margin-top:13px}
+ body .hero .hero-cta{margin-top:20px}
+ .llsound{margin-top:7px}
+}
+@media(max-width:720px){
+ body .hero .lead,#colecao-ll .hero .lead{margin-top:15px}
+ body .hero .hero-cta{margin-top:22px}
+ body .hero .hero-note,#colecao-ll .hero-note{font-size:15px}
+ #colecao-ll .hero .hero-note strong{display:inline}
+ body .hero .wall,#colecao-ll .hero .wall{margin-top:27px;padding:21px 0 14px}
+ .llstage{gap:7px;width:calc(100% - 18px);margin-top:19px}
+ #colecao-ll .llstage{gap:4px;width:calc(100% - 12px)}
+ .llsound{width:min(96%,110px);gap:6px;height:40px;margin:9px 0 0}
+ .llplay{width:30px;height:30px}
+ .llwave{gap:1.4px}
+ .llwave i:nth-child(3n){display:none}
+ .llplayline .llsound{margin:0}
+ .wall.llmural p.llquote,#colecao-ll .wall.llmural p.llquote,.llmural .llquote{min-height:2.68em;display:flex;justify-content:center;align-items:center;max-width:min(19em,100% - 30px);margin-top:6px}
+ .wall.llmural p.lljump,#colecao-ll .wall.llmural p.lljump{margin-top:1px}
+ #galAudio{margin-inline:-10px}
+ #galAudio .llstage{width:calc(100% - 10px)}
+ #colecao-ll .llnames .llmark{font-size:13px}
+}
+@media(max-width:360px){
+ .llsound{gap:5px;width:98%}
+ .llplay{width:27px;height:27px}
+ #colecao-ll .llstage .llwave i:nth-child(4n+1){display:none}
+ .wall.llmural p.llquote,#colecao-ll .wall.llmural p.llquote,.llmural .llquote{font-size:16px}
+ #loja-chat{padding:15px}
+}
+@media(prefers-reduced-motion:reduce){
+ .llstage .llsoundbtn img{transform:none!important}
+}
+body>main .dor-grid{display:flex;align-items:center;flex-direction:column;gap:30px;text-align:center;max-width:805px;text-wrap:balance}
+body>main .dor-grid .lead{max-width:640px;margin-inline:auto}
+body>main .dor-grid .lead+.lead{margin-top:8px}
+#loja-chat{text-wrap:wrap}
+@media(min-width:721px) and (max-height:945px){
+ .ll-nav>header.hero h1,#colecao-ll .hero h1{font-size:clamp(54px,min(9.5vw,9.85vh),92px)}
+ .ll-nav>header.hero h1{max-width:9em}
+ .llstage{max-width:810px;margin-top:15px}
+ .hero .llsoundbtn{flex-basis:clamp(120px,calc(30vh - 82px),193px)}
+ body .hero .wall,#colecao-ll .hero .wall{padding:17px 0 12px;margin-top:22px}
+ body .hero .lead,#colecao-ll .hero .lead{margin-top:12px}
+ body .hero .hero-cta{margin-top:20px}
+ .wall.llmural p.lljump,#colecao-ll .wall.llmural p.lljump{margin-top:2px}
+ .llsound{margin-top:7px}
+}
+@media(min-width:721px) and (max-height:790px){
+ .ll-nav .hero{padding-top:48px}
+ .ll-nav>header.hero h1,#colecao-ll .hero h1{font-size:clamp(52px,min(9vw,9.45vh),75px)}
+ body .hero .hero-note{margin-top:16px}
+ .wall .lllisten{font-size:26px}
+ .hero .wall.llmural p.llquote,#colecao-ll .wall.llmural p.llquote{margin-top:5px}
+ .hero .llstage{margin-top:12px}
+}
+@media(max-width:720px){
+ .ll-nav>header.hero h1{max-width:7.3em}
+}
+@media(max-width:390px){
+ .ll-nav .hero .hero-note,#colecao-ll .hero .hero-note{font-size:14px}
+}
+@media(max-width:720px){
+ html{scroll-padding-bottom:90px}
+ body:not(.ll-area)>footer{padding-bottom:100px}
+ #por-dentro .lead{margin-top:16px}
+ #por-dentro .tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;max-width:420px;margin:22px 0}
+ #por-dentro .tabs button{padding:7px 3px;min-height:44px;font-size:15px}
+}
+@media(max-width:720px) and (max-height:730px), (max-width:360px){
+ .ll-nav .hero{padding-top:47px}
+ .ll-nav .hero .lead,#colecao-ll .hero .lead{margin-top:12px;font-size:16px;line-height:1.38}
+ .ll-nav .hero .hero-cta{margin-top:17px}
+ .ll-nav .hero .hero-note,#colecao-ll .hero .hero-note{margin-top:16px;font-size:14px}
+ .ll-nav .hero .hero-cta .cta{min-height:50px;font-size:17px;padding:11px}
+ .ll-nav .hero .wall,#colecao-ll .hero .wall{margin-top:19px;padding:14px 0 9px}
+ .llstage{margin-top:12px}
+ .llsound{margin-top:5px}
+ #llbar{top:0}
+}
+</style>
+<style>body .hero .hero-note,#colecao-ll .hero .hero-note{font-size:16px}
+.hero-note a{font-weight:750;color:#9e004c;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:4px;padding-block:9px}
+body .hero .hero-cta .cta{background:#cf0063;font-size:18px;padding-inline:24px}
+#bonus,#album{padding:clamp(40px,6vw,78px) 0;text-align:center;scroll-margin:0}
+#bonus{background:linear-gradient(155deg,#ffe2ed,#fff1f6 40%,#ffebdf)}
+#album{background:#fffafc}
+#bonus .wrap,#album .wrap{max-width:965px}
+#bonus h2,#album h2{font-size:clamp(32px,5vw,60px);text-wrap:balance;line-height:1.04}
+#bonus .pink,#album .pink{color:#c4005c}
+#bonus p,#album p{margin:15px auto 0;max-width:625px;font-size:18px;color:var(--muted);text-wrap:balance}
+#bonus .books{display:flex;justify-content:center;gap:clamp(5px,2vw,25px);margin:37px auto 20px;position:relative}
+.books button{width:19%;border:0;background:none;cursor:pointer;position:relative;font:inherit;padding:0;display:flex;flex-direction:column;gap:12px;align-items:center;justify-content:flex-end;color:var(--ink);font-weight:700;border-radius:6px}
+.books button img{border-radius:2px 6px 6px 2px;width:95%;height:auto;box-shadow:0 2px 0 #ebd6e0,0 4px 0 white,0 6px 0 #5a184e,0 13px 18px #38173734;transition:transform .18s ease}
+.books button[aria-pressed=true] img{transform:translateY(-9px);outline:3px solid #d70069;outline-offset:5px}
+.books button span{font-size:16px;padding:8px 0;border-bottom:3px solid transparent}
+.books button[aria-pressed=true] span{border-color:var(--pink);color:#a5004f}
+.books button:focus-visible,#album button:focus-visible,#bonus button:focus-visible{outline:3px solid #510c60;outline-offset:5px}
+#bonus .paper{max-width:720px;margin:16px auto 0;background:#fffdfb;padding:clamp(20px,4vw,34px);border-radius:5px 5px 18px 5px;text-align:left;border-left:5px solid #e4006f;box-shadow:0 2px 1px #52244720,0 5px #fff,0 6px #33182722}
+#bonus .paper p{font-size:17px;text-wrap:pretty;margin:9px 0 0}
+#bonus .paper h3{font-size:clamp(23px,3vw,32px);line-height:1.12;letter-spacing:-.025em}
+#bonus .paper blockquote{font-size:clamp(18px,2vw,22px);font-weight:650;line-height:1.3;margin:14px 0}
+#bonus .paperbtn{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+#bonus .paperbtn button,#album button{font:inherit;font-weight:700;color:var(--ink);min-height:44px;cursor:pointer;background:none;border:none;text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--pink);text-decoration-thickness:2px}
+#bonus .paperbtn button:first-child{padding:10px 20px;color:#fff;background:var(--ink);border-radius:34px;text-decoration:none}
+#bonus .paperbtn button:disabled{opacity:.5}
+#bonus .paperbtn small{color:#9d0049;font-weight:600;font-size:15px}
+#album .amenu{display:flex;justify-content:center;gap:clamp(4px,2vw,24px);padding:18px 0 0}
+#album .amenu button{text-decoration:none;border-bottom:3px solid transparent;padding:4px}
+#album .amenu button[aria-pressed=true]{border-color:#df0064;color:#ae0055}
+#album .showroom{display:grid;grid-template-columns:repeat(6,1fr);align-items:center;gap:12px;max-width:920px;margin:20px auto 12px}
+#album .showroom img{width:100%;aspect-ratio:1;object-fit:contain}
+#album .through{display:flex;align-items:center;justify-content:center;gap:24px}
+#album .through span{font-size:16px;color:#593c64;min-width:72px;font-variant-numeric:tabular-nums}
+#album .through button{min-width:45px;font-size:24px;text-decoration:none;border:2px solid var(--ink);border-radius:100%;line-height:1}
+#album .through button:disabled{opacity:.33;cursor:auto}
+#album .through button:not(:disabled):hover{background:#210b2e;color:white}
+#album .take{display:inline-block;padding:11px 0;color:#9e004c;font-weight:750;text-underline-offset:4px;margin-top:14px}
+#comprar{background:#c30059}
+#comprar h2{max-width:900px}
+#comprar .lead,#comprar .market{color:#fff}
+#comprar .includes{max-width:900px;margin-inline:auto}
+#comprar .includes li{font-size:17px}
+#colecao-ll .preco :focus-visible{outline-color:#ffd052}
+#bonus .paper small:empty{display:none}
+#llwarn{margin:auto}#llwarn p{margin-top:10px}#llwarn::backdrop{background:#210b2ea1}
+@media(max-width:720px){
+ body .hero .hero-cta .cta{padding-inline:12px;font-size:17px;min-height:52px}
+ #album .showroom{grid-template-columns:repeat(3,1fr);gap:7px 5px}
+ #bonus .wrap,#album .wrap{width:calc(100% - 30px)}
+ #bonus .books{justify-content:space-between;margin-top:29px;margin-bottom:8px}
+ .books button{width:22%}.books button img{width:100%}.books button span{font-size:14px;line-height:1.1;padding-block:9px}
+ #album .amenu{justify-content:space-between}
+ #album .amenu button{font-size:15px;padding-inline:2px}
+ #bonus p,#album p,#bonus .paper p{font-size:16px}
+ #bonus .paper{padding:20px 17px;margin-top:10px}#bonus .paperbtn{gap:7px 18px}
+ #bonus .paperbtn button{font-size:15px}#bonus .paperbtn button:first-child{padding:10px 16px}
+ .ll-nav .hero .hero-note,#colecao-ll .hero .hero-note{font-size:15px}
+ #comprar .includes{width:100%;text-align:left}
+}
+@media(max-width:370px){.books button span,#album .amenu button{font-size:13px}#bonus .paperbtn button{font-size:14px}#bonus .paperbtn{column-gap:14px}#bonus .paperbtn button:first-child{padding:9px 11px}.ll-nav .hero .hero-cta .cta{font-size:16px}}
+@media(prefers-reduced-motion:reduce){.books button img{transition:none}}
+#album .showroom button{padding:0;appearance:none;transition:transform .18s ease;border-radius:18px;line-height:0}
+#album .showroom button:hover{transform:scale(1.045)}
+#album .showroom{min-height:140px}
+#caso{border:none;max-width:min(414px,94vw);max-height:90dvh;margin:auto;padding:21px 22px 25px;background:#fffafc;color:var(--ink);border-radius:24px;overscroll-behavior:contain;text-align:center}
+#caso::backdrop{background:#210b2ea8}body:has(#caso[open]){overflow:hidden}
+#caso header{display:flex;align-items:center;justify-content:space-between;text-align:left;gap:10px}
+#caso h3{font-size:23px;line-height:1.1;font-weight:800}
+#caso #xcaso{border:none;font:inherit;background:#210b2e;color:#fff;border-radius:50%;min-width:42px;height:42px;font-size:26px;cursor:pointer}
+#caso #duvida{margin:18px auto 8px 0;text-wrap:pretty;background:#fee6ed;color:#301533;border-radius:4px 16px 16px;padding:12px;text-align:left}
+#caso #mini{margin:0 auto;width:min(178px,42vw);height:auto}
+#caso #fala{font-weight:700;color:var(--ink);font-size:16px;margin:6px auto 12px}
+#caso #resposta{background:#361345;color:#fff;margin:10px auto 0;border-radius:16px 4px 16px 16px;padding:14px;text-align:left;font-size:17px;text-wrap:pretty}
+#caso #frase{font-size:15px;margin-top:10px;color:#56465c}
+#caso [hidden],#album [hidden]{display:none!important}
+#caso #tocar{background:var(--ink);border-radius:32px;padding:0 14px 7px}
+#caso #tocar .llsound{margin:7px 0 0}
+#caso button:focus-visible{outline:3px solid #c10058;outline-offset:3px}
+#album .showroom button:only-child{grid-column:1/-1;justify-self:center}
+#album .showroom button:only-child img{width:min(135px,33vw)}
+@media(max-width:720px){#album .showroom{min-height:clamp(200px,60vw,398px)}}
+@media(prefers-reduced-motion:reduce){#album .showroom button:hover{transform:none}}
+</style></head>
 <body>
+
+<nav id="llbar" aria-label="Figurinhas por área" hidden>
+ <button data-prof="lojas">Lojas</button>
+ <button data-prof="consultorios">Consultórios</button>
+ <button data-prof="advocacia">Advocacia</button>
+</nav>
+<div id="colecao-ll" hidden>
+ <header class="hero">
+  <div class="wrap">
+   <h1>Figurinhas para <span class="pink"></span></h1>
+   <p class="lead lllead"></p>
+   <div class="hero-cta"><a class="cta" data-comprar="1" href="https://members.ia.br/checkout/figurinhas-que-vendem-para-lojistas-stories-e-whatsapp-rrwxd?offer=5a97ca9c-2cff-448a-81e5-19ef80153c6e">Quero as 3 coleções por R$ 19,90</a></div>
+   <p class="hero-note">Pagamento único · <a href="#bonus">Ver os 4 bônus ↓</a></p>
+  </div>
+  <div class="wall llmural"><h2 class="lllisten">Toque para <span>ouvir</span></h2><div class="llstage" role="group" aria-label="Figurinhas com áudio"></div><p class="llquote" role="status"></p><p class="lljump"><a href="#conversa" class="llscroll">Testar as respostas na conversa ↓</a></p></div>
+ </header>
+ <main>
+  <section class="dor" id="conversa" aria-labelledby="llheading" tabindex="-1">
+   <div class="wrap">
+    <h2 id="llheading">Como você <span class="pink">responderia?</span></h2>
+    <p class="lead llpitch"></p>
+    <div class="tabs lltabs" role="group" aria-label="Situações de atendimento"></div>
+    <div class="chat">
+     <div class="llscene" aria-live="polite" aria-atomic="true">
+      <p class="bubble llask"></p>
+      <img alt="" width="146" height="146">
+      <button class="llplayline" type="button"></button><p class="llwords"></p>
+      <textarea class="lltxt" id="lltxt" hidden rows="3" maxlength="400" aria-label="Ajuste a resposta de exemplo" spellcheck="false" autocomplete="off"></textarea>
+      <p class="bubble me llout"></p>
+     </div>
+     <div class="lledit">
+      <button class="llreset" hidden>Restaurar</button>
+      <button class="llchange" aria-controls="lltxt" aria-expanded="false">Editar resposta</button>
+      <button class="llcopy">Copiar texto</button>
+      <span class="llfeed" role="status" hidden></span>
+     </div>
+    </div>
+    <a class="llagain" download></a>
+   </div>
+  </section>
+  <section class="faq">
+   <div class="wrap">
+    <h2>Perguntas frequentes</h2>
+    <details><summary>Preciso escolher uma coleção?</summary><p>Você recebe as três por R$ 19,90. O menu no topo só muda os exemplos. São 292 artes para divulgar a loja e 91 figurinhas de atendimento, com 19 da capivara, 36 da lontra e 36 da coruja.</p></details>
+    <details><summary>Como envio com áudio no WhatsApp?</summary><p>Abra a pasta MP4 e envie o vídeo na conversa com o som ligado. Se você enviar só a imagem em PNG ou WebP, a figurinha fica sem voz. O pacote não instala figurinhas sonoras no WhatsApp.</p></details>
+    <details><summary>O que vem na amostra grátis?</summary><p class="llfree"></p></details>
+    <details><summary>Como uso a figurinha?</summary><p>Salve a imagem no celular. No WhatsApp, abra as figurinhas, toque em Criar e escolha a imagem. Confira se a frase ficou inteira antes de enviar.</p></details>
+    <details><summary>O que posso editar?</summary><p>Você pode mudar o texto que acompanha a imagem. A frase desenhada e a gravação são fixas. Os ajustes destes exemplos duram até a página ser recarregada ou fechada.</p></details>
+    <details><summary>O que vem no pacote completo?</summary><p>Na Members, baixe os dois arquivos de lojistas e o pacote de atendimento com o painel e os quatro PDFs. Além das artes, há 11 vídeos com som. Quatro são de consultórios, quatro de advocacia e três de lojas.</p></details>
+   </div>
+  </section>
+ </main>
+ <footer><div class="wrap">
+  <span class="script">Figurinhas que Vendem</span>
+  <p>Produto digital da AG LABS, vendido na Members. Os exemplos são fictícios.</p>
+  <a class="llback" href="#llbar">Voltar às coleções ↑</a>
+ </div></footer>
+</div>
+
+
 
 <header class="hero">
   <div class="wrap">
     <h1>Figurinhas que <span class="pink">vendem</span></h1>
-    <p class="lead">Tire a foto do produto, coloque uma figurinha por cima e o Story da loja está pronto. São <strong>292 figurinhas e selos</strong> para chamar o cliente, mostrar o preço e lembrar a data.</p>
+    <p class="lead">Mostre o preço nos Stories. Confirme a reserva com a capivara no WhatsApp. <strong>383 figurinhas e selos, 11 vídeos com áudio.</strong></p>
     <div class="hero-cta">
-      <a class="cta" href="https://members.ia.br/checkout/figurinhas-que-vendem-para-lojistas-stories-e-whatsapp-rrwxd?offer=5a97ca9c-2cff-448a-81e5-19ef80153c6e">Quero o pack por R$ 19,90</a>
+      <a class="cta" data-comprar="1" href="https://members.ia.br/checkout/figurinhas-que-vendem-para-lojistas-stories-e-whatsapp-rrwxd?offer=5a97ca9c-2cff-448a-81e5-19ef80153c6e">Quero as 3 coleções por R$ 19,90</a>
     </div>
-    <p class="hero-note"><strong>Pagamento único.</strong> Download após a confirmação do pagamento.</p>
+    <p class="hero-note">Pagamento único · <a href="#bonus">Ver os 4 bônus ↓</a></p>
   </div>
-  <div class="wall" aria-label="Exemplos reais de figurinhas do pack">
-    <div class="wall-grid">
-      <img src="assets/ea05a57c4a0c.webp" alt="Promoção">
-      <img src="assets/95a55c577c5e.webp" alt="Pronta entrega">
-      <img src="assets/4101951d77d7.webp" alt="Novidade">
-      <img src="assets/bdd4bf0731e0.webp" alt="Chama no WhatsApp">
-      <img src="assets/d714e58c7426.webp" alt="50% OFF">
-      <img src="assets/4051310fedfd.webp" alt="Faça sua reserva">
-      <img src="assets/21c7c9c005dc.webp" alt="Nova coleção">
-      <img src="assets/f9d392fc573e.webp" alt="Obrigada pela compra">
-    </div>
-    <p><a href="#por-dentro">Ver o pack por dentro ↓</a></p>
-  </div>
+  <div class="wall llmural"><h2 class="lllisten">Toque para <span>ouvir</span></h2><div class="llstage lltrio" role="group" aria-label="Figurinhas com áudio"></div><p class="llquote" role="status"></p><p class="lljump"><a href="#album">Ver as 91 figurinhas ↓</a></p></div>
 </header>
 
 <main>
 <section class="dor">
   <div class="wrap dor-grid">
-    <div>
-      <h2>“Tem pronta entrega?” <span class="pink">Responda na foto.</span></h2>
-      <p class="lead">Imagine que você acabou de receber uma peça. Tire uma foto e adicione <strong>“Novidade”</strong> e <strong>“Pronta entrega”</strong>. Se vale desconto no Pix, destaque isso também.</p>
-      <p class="lead">Com a figurinha certa colada na foto, a cliente já entende a oferta, a condição e o próximo passo antes de chamar você.</p>
-    </div>
-    <div class="chat" aria-label="Exemplo de conversa com cliente">
-      <p class="bubble">Oi, quanto custa esse?</p>
-      <p class="bubble">Tem pronta entrega?</p>
-      <p class="bubble">Aceita Pix?</p>
-      <p class="bubble me"><img src="assets/76ec5f1c89bd.webp" alt="Figurinha Pronta Entrega"><span>Tem sim. Te separo um?</span></p>
-      <p class="small">Responda com a figurinha e siga a conversa.</p>
+    <div><h2><span id="lojapergunta">“Você guarda pra mim?”</span> <span class="pink">A capivara responde.</span></h2>
+    <p class="lead"><span id="lojafala">Ela senta na encomenda e leva a reserva a sério.</span></p>
+    <p class="lead">Envie o <strong>vídeo com som</strong> e complete a conversa com os detalhes do pedido. Se preferir uma figurinha silenciosa, use a imagem.</p></div>
+    <div id="loja-chat" class="chat" aria-label="Exemplo de conversa com cliente">
+      <p class="bubble"></p><img width="146" height="146" alt=""><button class="llplayline" type="button"></button>
+      <p class="llwords" role="status"></p><p class="bubble me"></p>
     </div>
   </div>
 </section>
 
+<section id="bonus" tabindex="-1"><div class="wrap">
+ <h2>Abra os <span class="pink">4 bônus</span></h2>
+ <p>O que postar hoje? Cada área tem 30 ideias de Stories com foto sugerida e legenda. O quarto guia traz 22 respostas para o WhatsApp da loja. Toque nas capas.</p>
+ <div class="books" role="group" aria-label="Prévia de cada PDF"></div>
+ <div class="paper">
+ <div aria-live="polite"><h3 id="pagina"></h3><p id="foto"></p><blockquote id="legenda"></blockquote></div>
+ <div class="paperbtn"><button type="button" id="copytext">Copiar legenda</button><button type="button" id="nexttext">Outro exemplo</button><small id="feed" role="status"></small></div>
+ </div></div></section>
+<section id="album"><div class="wrap">
+ <h2>As três coleções <span class="pink">vão juntas</span></h2>
+ <p>Toque em uma das 91 figurinhas e veja quando usar. Todas têm respostas editáveis no painel. Você também leva as 292 artes para divulgar a loja.</p>
+ <div class="amenu" role="group" aria-label="Folhear as coleções">
+ <button data-shelf="lojas">19 da loja</button><button data-shelf="consultorios">36 da recepção</button><button data-shelf="advocacia">36 do escritório</button></div>
+ <div id="artes" class="showroom"></div>
+ <div class="through"><button id="antes" aria-label="Figurinhas anteriores">←</button><span id="passo" role="status"></span><button id="depois" aria-label="Próximas figurinhas">→</button></div>
+ <a id="amostraLoja" class="take" download="Reservado.png" href="amostras/Reservado.png">Baixar “Reservado!” grátis em PNG</a>
+</div></section>
+<dialog id="caso" aria-labelledby="nomeCaso">
+<header><h3 id="nomeCaso"></h3><button type="button" id="xcaso" aria-label="Fechar exemplo">×</button></header>
+<p id="duvida"></p><img id="mini" width="178" height="178" alt=""><button id="tocar" hidden></button><p id="fala" hidden></p><p id="resposta" hidden></p><p id="frase"></p>
+</dialog>
 <section class="demo">
   <div class="wrap">
     <h2>Veja como fica <span class="gold">no seu Story</span></h2>
@@ -286,9 +653,10 @@ footer a{color:#fff;text-underline-offset:3px}
 <section class="galeria" id="por-dentro">
   <div class="wrap">
     <h2>Olhe o pack <span class="pink">por dentro</span></h2>
-    <p class="lead">Toque em uma categoria para ver as figurinhas reais dela. Aqui você vê o pack de 292 itens. São 9 categorias do dia a dia da loja, mais a Coleção Premium e os selos de preço.</p>
+    <p class="lead">Ouça as falas da capivara ou veja exemplos das 292 artes de divulgação por categoria.</p>
     <div class="tabs" id="tabs" role="group" aria-label="Categorias do pack"></div>
-    <div class="gal-grid">
+    <div class="llmural" id="galAudio"><h3 class="lllisten">Toque para <span>ouvir</span></h3><div class="llstage lltrio" role="group" aria-label="Figurinhas com áudio"></div><p class="llquote" role="status"></p><p class="small">A capivara vai em três vídeos com voz e efeitos. O pack também inclui as 292 artes para a loja.</p></div>
+    <div class="gal-grid" hidden>
       <div class="gal-img"><img id="galImg" src="assets/cd51ed9f8bcc.jpeg" alt="Prévia da Coleção Premium com 20 das 48 figurinhas"></div>
       <div class="gal-info">
         <div class="count" id="galCount">48</div>
@@ -303,6 +671,8 @@ footer a{color:#fff;text-underline-offset:3px}
   <div class="wrap">
     <h2>Tudo que você <span class="pink">recebe</span></h2>
     <div class="rows">
+      <div class="row"><div class="n">91</div><h3>Figurinhas de atendimento</h3><p>19 da capivara, 36 da lontra e 36 da coruja. Encontre a situação no painel e adapte a resposta.</p></div>
+      <div class="row"><div class="n">11</div><h3>Vídeos com áudio</h3><p>Três com a capivara animada e quatro de cada coleção profissional com arte ilustrada, voz e efeitos. São versões de 11 das 91 figurinhas.</p></div>
       <div class="row"><div class="n">180</div><h3>Figurinhas principais</h3><p>9 categorias com 20 figurinhas cada: promoção, novidade, pronta entrega, encomendas, pagamento, chamada para conversa, entrega e horário, relacionamento e campanhas.</p></div>
       <div class="row"><div class="n">48</div><h3>Coleção Premium</h3><p>As chamadas mais usadas em versão de destaque, para os posts que precisam chamar atenção primeiro.</p></div>
       <div class="row"><div class="n">40</div><h3>Selos de preço</h3><p>Descontos de 10% a 70% e preços a partir de R$ 9,90, para a cliente saber o valor sem perguntar.</p></div>
@@ -310,20 +680,10 @@ footer a{color:#fff;text-underline-offset:3px}
       <div class="row"><div class="n">30</div><h3>Fundos para Stories</h3><p>Fundos prontos no tamanho da tela, para montar o Story mesmo quando você não tem foto nova do produto.</p></div>
       <div class="row"><div class="n">2</div><h3>Guia e vídeo</h3><p>Guia rápido em PDF com 12 páginas, incluindo roteiro de postagens de 14 dias, e vídeo de instalação e uso.</p></div>
     </div>
-    <p class="total">Total: <strong>292 figurinhas e selos</strong>, mais 30 fundos, guia e vídeo.</p>
+    <p class="total"><strong>383 figurinhas e selos</strong> com as três coleções e os quatro bônus. PNG e WebP são dois formatos da mesma arte.</p>
   </div>
 </section>
 
-<section class="galeria">
-  <div class="wrap">
-    <h2>Mais dois <span class="pink">bônus</span></h2>
-    <p class="lead">Dois PDFs para baixar na Members, junto com os arquivos do pack.</p>
-    <div class="extras">
-      <article><small>BÔNUS 01</small><h3>30 dias de Stories</h3><p>Um plano com o que fotografar e o que escrever em cada dia.</p></article>
-      <article><small>BÔNUS 02</small><h3>22 respostas prontas para WhatsApp</h3><p>Do primeiro contato ao depois da venda.</p></article>
-    </div>
-  </div>
-</section>
 <section class="passos">
   <div class="wrap">
     <h2>Como funciona</h2>
@@ -332,25 +692,21 @@ footer a{color:#fff;text-underline-offset:3px}
       <div class="step"><div class="num">2</div><h3>Escolha pela situação</h3><p>Promoção, novidade, Pix, entrega. Você abre a pasta da situação e pega a figurinha pronta, sem pensar em arte.</p></div>
       <div class="step"><div class="num">3</div><h3>Cole e poste</h3><p>Aplique sobre a foto nos Stories e no Status, ou envie na conversa do WhatsApp como figurinha.</p></div>
     </div>
-    <p class="formats">Cada figurinha vem em <strong>PNG transparente 1080×1080</strong> para Stories e Status e em <strong>WebP 512×512</strong> para o WhatsApp.</p>
+    <p class="formats">As 383 artes vêm em <strong>PNG transparente e WebP</strong>. Para enviar uma das 11 respostas com áudio, escolha o <strong>vídeo MP4</strong> na galeria. As imagens em PNG e WebP não tocam a voz.</p>
   </div>
 </section>
 
 <section class="preco" id="comprar">
   <div class="wrap">
-    <h2>O pack completo para a sua loja</h2>
+    <h2>Um pagamento pelas três coleções</h2>
     <div class="price"><small>R$</small> 19,90</div>
-    <p class="lead">Pagamento único. Sem mensalidade. Você baixa uma vez e usa nas suas postagens e conversas.</p>
+    <p class="lead">Lojas, Consultórios e Advocacia na mesma compra. Baixe tudo pela Members, sem mensalidade.</p>
     <ul class="includes">
-      <li>292 figurinhas e selos</li>
-      <li>30 fundos para Stories</li>
-      <li>Guia em PDF</li>
-      <li>Vídeo de instalação</li>
-      <li>PNG e WebP</li>
-      <li>Bônus: 30 dias de Stories em PDF</li>
-      <li>Bônus: 22 respostas prontas para WhatsApp em PDF</li>
+      <li>383 figurinhas e selos</li><li>11 vídeos com áudio e faixas em MP3</li>
+      <li>91 respostas editáveis no painel</li><li>30 fundos, guia e vídeo de instalação</li>
+      <li>3 guias de Stories, um por área</li><li>22 mensagens para WhatsApp da loja</li>
     </ul>
-    <a class="cta" href="https://members.ia.br/checkout/figurinhas-que-vendem-para-lojistas-stories-e-whatsapp-rrwxd?offer=5a97ca9c-2cff-448a-81e5-19ef80153c6e">Quero o pack completo</a>
+    <a class="cta" href="https://members.ia.br/checkout/figurinhas-que-vendem-para-lojistas-stories-e-whatsapp-rrwxd?offer=5a97ca9c-2cff-448a-81e5-19ef80153c6e" data-comprar="2">Quero o pack completo</a>
     <br>
     <a class="market" href="https://members.ia.br/marketplace/figurinhas-que-vendem-para-lojistas-stories-e-whatsapp-rrwxd">Ver o produto no marketplace da Members</a>
   </div>
@@ -359,9 +715,11 @@ footer a{color:#fff;text-underline-offset:3px}
 <section class="faq">
   <div class="wrap">
     <h2>Perguntas frequentes</h2>
-    <details><summary>Onde encontro os bônus?</summary><p>Na Members, abra a sua compra. Os dois PDFs ficam junto dos arquivos ZIP.</p></details>
+    <details><summary>Preciso escolher uma coleção?</summary><p>Você recebe as três por R$ 19,90. O menu no topo só muda os exemplos. São 292 artes para divulgar a loja e 91 figurinhas de atendimento, com 19 da capivara, 36 da lontra e 36 da coruja.</p></details>
+    <details><summary>Como envio com áudio no WhatsApp?</summary><p>Abra a pasta MP4 e envie o vídeo na conversa com o som ligado. Se você enviar só a imagem em PNG ou WebP, a figurinha fica sem voz. O pacote não instala figurinhas sonoras no WhatsApp.</p></details>
+    <details><summary>Onde encontro os bônus?</summary><p>Na Members, abra a sua compra. Extraia o pacote de atendimento. Os quatro PDFs ficam junto do painel.</p></details>
     <details><summary>Preciso saber design para usar?</summary><p>Não. As figurinhas vêm prontas. Você escolhe a que combina com a situação, cola sobre a foto ou envia na conversa. O guia e o vídeo mostram o passo a passo.</p></details>
-    <details><summary>Funciona no Android e no iPhone?</summary><p>Sim. O PNG transparente serve para Stories e Status nos dois sistemas, e o WebP serve para usar como figurinha nas conversas do WhatsApp.</p></details>
+    <details><summary>Funciona no Android e no iPhone?</summary><p>Você recebe imagens em PNG e WebP e vídeos em MP4. Os passos para criar figurinhas e abrir o painel podem variar por aparelho. Se o painel não abrir, use os arquivos diretamente nas pastas.</p></details>
     <details><summary>Como recebo o pack?</summary><p>É um produto digital. Após a confirmação do pagamento no checkout da Members, você baixa os arquivos organizados por categoria. Não há envio físico.</p></details>
     <details><summary>Posso usar na minha loja?</summary><p>Sim, na divulgação dos seus produtos e serviços, nos seus Stories, Status e conversas. Não é permitido revender, compartilhar ou redistribuir os arquivos do pack.</p></details>
     <details><summary>As figurinhas vêm com a minha logo?</summary><p>Não. Elas são prontas para uso imediato, com as chamadas que a loja usa todo dia: promoção, pronta entrega, Pix, encomendas e chamada para o WhatsApp.</p></details>
@@ -380,9 +738,40 @@ footer a{color:#fff;text-underline-offset:3px}
 </footer>
 
 <div class="sticky-cta" id="sticky">
-  <a href="https://members.ia.br/checkout/figurinhas-que-vendem-para-lojistas-stories-e-whatsapp-rrwxd?offer=5a97ca9c-2cff-448a-81e5-19ef80153c6e">Quero o pack · R$ 19,90</a>
+  <a href="https://members.ia.br/checkout/figurinhas-que-vendem-para-lojistas-stories-e-whatsapp-rrwxd?offer=5a97ca9c-2cff-448a-81e5-19ef80153c6e" data-comprar="3">Quero o pack · R$ 19,90</a>
 </div>
 
+<script id="origem-figurinhas">
+(() => {
+  // Só repassa combinações completas. O endereço e a oferta vêm da página.
+  const campanhas = [
+    'utm_source=instagram&utm_medium=organic_social&utm_campaign=fig_lojas_02_som&utm_content=som',
+    'utm_source=instagram&utm_medium=organic_social&utm_campaign=fig_lojas_02_bonus&utm_content=bonus',
+    'utm_source=instagram&utm_medium=organic_social&utm_campaign=fig_consultorios_02_som&utm_content=som',
+    'utm_source=instagram&utm_medium=organic_social&utm_campaign=fig_consultorios_02_bonus&utm_content=bonus',
+    'utm_source=instagram&utm_medium=organic_social&utm_campaign=fig_advocacia_02_som&utm_content=som',
+    'utm_source=instagram&utm_medium=organic_social&utm_campaign=fig_advocacia_02_bonus&utm_content=bonus',
+    'utm_source=instagram&utm_medium=organic_social&utm_campaign=figurinhas&utm_content=direct',
+    'utm_source=lojalabs&utm_medium=referral&utm_campaign=figurinhas&utm_content=posts-para-loja',
+    'utm_source=instagram&utm_medium=organic_social&utm_campaign=fig_loja_01_tela&utm_content=tela',
+    'utm_source=instagram&utm_medium=organic_social&utm_campaign=fig_loja_01&utm_content=tela',
+    'utm_source=instagram&utm_medium=organic_social&utm_campaign=fig_loja_01_demo&utm_content=demo',
+    'utm_source=instagram&utm_medium=organic_social&utm_campaign=fig_loja_01&utm_content=demo'
+  ];
+  const entrada = new URLSearchParams(location.search);
+  const origem = campanhas.find(modelo =>
+    Array.from(new URLSearchParams(modelo)).every(([chave, valor]) =>
+      entrada.getAll(chave).length === 1 && entrada.get(chave) === valor
+    )
+  );
+  if (!origem) return;
+
+  const checkout = 'https://members.ia.br/checkout/figurinhas-que-vendem-para-lojistas-stories-e-whatsapp-rrwxd?offer=5a97ca9c-2cff-448a-81e5-19ef80153c6e';
+  for (const link of document.querySelectorAll('a[href]')) {
+    if (link.href === checkout) link.href = checkout + '&' + origem;
+  }
+})();
+</script>
 <script>
 var cenas = {
   promocao: { fundo:"assets/0b78c5c4e32c.jpeg", st:["assets/ea05a57c4a0c.webp","assets/d714e58c7426.webp","assets/edde0fd085c8.webp"], alt:["Figurinha Promoção","Selo 50% OFF","Figurinha Chama no WhatsApp"], cap:"<strong>Promoção:</strong> a oferta, o desconto e a chamada para o WhatsApp na mesma tela." },
@@ -429,6 +818,7 @@ var cats = [
   { nome:"Campanhas", count:"20", titulo:"Campanhas e avisos", img:"assets/249a6fdcdd96.jpeg", alt:"Prévia das 20 figurinhas de campanhas e avisos", desc:"Aniversário da loja, semana do cliente, Black Friday, feirão e aviso importante. Para as datas que movimentam a loja.", nota:"para as datas fortes" },
   { nome:"Selos", count:"40", titulo:"Selos de preço", img:"assets/acae6f9b64b8.jpeg", alt:"Prévia de 20 dos 40 selos de preço e desconto", desc:"Descontos de 10% a 70% e preços a partir de R$ 9,90. O valor aparece na foto e a pergunta mais repetida some.", nota:"preço na foto, conversa direta" }
 ];
+cats.unshift({nome:"Com áudio",audio:true});
 var tabs = document.getElementById("tabs");
 cats.forEach(function(c, i){
   var b = document.createElement("button");
@@ -437,6 +827,9 @@ cats.forEach(function(c, i){
   b.addEventListener("click", function(){
     tabs.querySelectorAll("button").forEach(function(x){ x.setAttribute("aria-pressed","false"); });
     b.setAttribute("aria-pressed","true");
+    document.getElementById('galAudio').hidden=!c.audio;
+    document.querySelector('#por-dentro .gal-grid').hidden=!!c.audio;
+    if(c.audio)return;
     var img = document.getElementById("galImg");
     img.src = c.img; img.alt = c.alt;
     document.getElementById("galCount").textContent = c.count;
@@ -447,12 +840,276 @@ cats.forEach(function(c, i){
 });
 
 var sticky = document.getElementById("sticky");
-var hero = document.querySelector(".hero");
+var hero = document.querySelector("body > header.hero");
 var preco = document.getElementById("comprar");
-var heroGone = false, precoSeen = false;
-function updateSticky(){ sticky.classList.toggle("show", heroGone && !precoSeen); }
+var heroGone = false, precoSeen = false, ouvindo = false;
+function updateSticky(){ sticky.classList.toggle("show", heroGone && !precoSeen && !ouvindo); }
+const pertoDosExemplos=new Set();
+var previews=new IntersectionObserver(function(entries){
+ entries.forEach(function(e){if(e.isIntersecting)pertoDosExemplos.add(e.target);else pertoDosExemplos.delete(e.target)});
+ ouvindo=pertoDosExemplos.size>0;updateSticky();
+});
+document.querySelectorAll('#galAudio,#loja-chat,body>footer,#bonus,#album').forEach(e=>previews.observe(e));
 new IntersectionObserver(function(e){ heroGone = !e[0].isIntersecting; updateSticky(); }).observe(hero);
 new IntersectionObserver(function(e){ precoSeen = e[0].isIntersecting; updateSticky(); }).observe(preco);
+</script>
+<script>
+(()=>{
+const db={"advocacia": [{"label": "Documentos recebidos", "tag": "Documentos", "file": "01-documentos-recebidos", "ask": "O PDF chegou aí?", "preview": "Se faltar algum documento, te aviso por aqui."}, {"label": "Vou conferir", "tag": "Conferência", "file": "02-vou-conferir"}, {"label": "Falta a assinatura", "tag": "Assinatura", "file": "03-falta-a-assinatura"}, {"label": "Em audiência", "tag": "Audiência", "file": "04-em-audiencia", "ask": "Posso ligar agora?", "preview": "Posso te ligar às 16h ou prefere mais tarde?"}, {"label": "Reunião confirmada", "tag": "Reunião", "file": "05-reuniao-confirmada"}, {"label": "Link enviado", "tag": "Link", "file": "06-link-enviado"}, {"label": "Posso ligar?", "tag": "Ligação", "file": "07-posso-ligar"}, {"label": "Vou consultar o processo", "tag": "Andamento", "file": "08-vou-consultar-o-processo", "ask": "Teve alguma movimentação?", "preview": "Se houver alguma novidade, te explico o que mudou por aqui."}, {"label": "Aguardando retorno", "tag": "Espera", "file": "09-aguardando-retorno"}, {"label": "Em análise", "tag": "Análise", "file": "10-em-analise"}, {"label": "Temos uma atualização", "tag": "Novidade", "file": "11-temos-uma-atualizacao"}, {"label": "Protocolo feito", "tag": "Protocolo", "file": "12-protocolo-feito", "ask": "O pedido já foi protocolado?", "preview": "Vou usar o mesmo e-mail que combinamos. Pode ser?"}], "consultorios": [{"label": "Consulta confirmada", "tag": "Consulta", "file": "01-consulta-confirmada", "ask": "Ficou marcado para sexta?", "preview": "Sexta, às 14h, na unidade Centro. Se precisar mudar, é só avisar."}, {"label": "Vou ver a agenda", "tag": "Agenda", "file": "02-vou-ver-a-agenda"}, {"label": "Vamos remarcar?", "tag": "Remarcação", "file": "03-vamos-remarcar", "ask": "Não vou conseguir ir amanhã.", "preview": "Tenho terça às 10h ou quinta às 15h. Qual fica melhor?"}, {"label": "Como chegar", "tag": "Endereço", "file": "04-como-chegar", "ask": "Qual é o endereço mesmo?", "preview": "A entrada fica ao lado da livraria. Estamos no segundo andar, sala 203."}, {"label": "Recepção online", "tag": "Recepção", "file": "05-recepcao-online"}, {"label": "Pode entrar!", "tag": "Chegada", "file": "06-pode-entrar"}, {"label": "Até amanhã!", "tag": "Véspera", "file": "07-ate-amanha"}, {"label": "Já está a caminho?", "tag": "Lembrete", "file": "08-ja-esta-a-caminho"}, {"label": "Cadastro concluído", "tag": "Cadastro", "file": "09-cadastro-concluido"}, {"label": "Recado anotado", "tag": "Recado", "file": "10-recado-anotado"}, {"label": "Só mais um instante", "tag": "Espera", "file": "11-so-mais-um-instante", "ask": "Já vão me chamar?", "preview": "Vou conferir a previsão e já te aviso por aqui."}, {"label": "Agradecemos a visita!", "tag": "Despedida", "file": "12-agradecemos-a-visita"}]}, imgs={"advocacia": {"0": "colecoes/advocacia-01-documentos-recebidos.webp", "free": "colecoes/advocacia-amostra.png", "3": "colecoes/advocacia-04-em-audiencia.webp", "7": "colecoes/advocacia-08-vou-consultar-o-processo.webp", "11": "colecoes/advocacia-12-protocolo-feito.webp"}, "consultorios": {"0": "colecoes/consultorios-01-consulta-confirmada.webp", "free": "colecoes/consultorios-amostra.png", "2": "colecoes/consultorios-03-vamos-remarcar.webp", "3": "colecoes/consultorios-04-como-chegar.webp", "10": "colecoes/consultorios-11-so-mais-um-instante.webp"}}, mode="amostra";
+const root=document.getElementById("colecao-ll"), bar=document.getElementById('llbar'), get=s=>root.querySelector(s), url=new URL(location.href),base=document.title;
+const entrada=url.searchParams.get('area'), pedido=url.searchParams.get('intro');
+const teste=pedido==='teste'&&Object.hasOwn(db,entrada);
+let variant=teste?(Math.random()<.5?'geral':'especifica'):pedido==='geral'?'geral':'especifica';
+const seen=new Set();
+let manualSwitch=false;
+const nms=['lojas','advocacia','consultorios'],buttons=bar.querySelectorAll('[data-prof]');
+let area='', activeIndex=0;
+const input=get('.lltxt'),out=get('.llout'),change=get('.llchange'),reset=get('.llreset'),copy=get('.llcopy'),feedback=get('.llfeed');
+const drafts=new Map();
+const draftKey=()=>area+'-'+activeIndex;
+function replyStatus(text){feedback.textContent=text;feedback.hidden=!text}
+function edit(open,focus=false){
+ input.hidden=!open;out.hidden=open;change.setAttribute('aria-expanded',String(open));change.textContent=open?'Concluir':'Editar resposta';
+ reset.hidden=!open;copy.disabled=change.disabled=!input.value.trim();out.textContent=input.value.trim();
+ replyStatus(open?'Use dados fictícios. O texto fica só nesta página.':'');
+ if(focus){input.focus();input.select()}
+}
+function displaySample(i){activeIndex=i;input.value=drafts.get(draftKey())??db[area][i].preview;edit(!input.value.trim())}
+change.onclick=()=>{const opening=input.hidden;edit(opening,opening);if(opening)log('abrir_editor',activeIndex+1)};
+input.oninput=()=>{
+ const first=!drafts.has(draftKey());drafts.set(draftKey(),input.value.trim()?input.value:'');
+ copy.disabled=change.disabled=!input.value.trim();replyStatus(copy.disabled?'Digite uma resposta ou toque em Restaurar.':'Use dados fictícios. O texto fica só nesta página.');
+ if(first)log('ajustar_texto',activeIndex+1);
+};
+reset.onclick=()=>{drafts.delete(draftKey());input.value=db[area][activeIndex].preview;edit(true,true)};
+copy.onclick=async()=>{
+ const key=draftKey(),value=input.value.trim();if(!value)return;
+ try{await navigator.clipboard.writeText(value);if(key!==draftKey()||value!==input.value.trim())return;edit(false);replyStatus('Texto copiado. Confira antes de enviar.');log('copiar_texto',activeIndex+1)}
+ catch{if(key!==draftKey()||value!==input.value.trim())return;edit(true,true);replyStatus('Texto selecionado. Toque em Copiar no aparelho.')}
+};
+function log(act,i){
+const id=area+'_'+act;
+const detail={area,abertura:area==='lojas'?'lojas':variant,evento:act,exemplo:i,primeiro:!seen.has(id),teste:teste&&!manualSwitch&&entrada===area};
+seen.add(id);window.dispatchEvent(new CustomEvent('lojalabs_fig',{detail}));}
+const clips={"lojas":{"0":{"file":"Achei","quote":"Tava lá!","label":"Achei!","form":[3,4,4,7,5,6,5,6,3,15,13,8,14,15,15,18,18,15,5,2,2,2,2,2],"src":"sons/lojas/Achei.mp3","poster":"sons/lojas/Achei.webp","animation":"sons/lojas/Achei-animada.webp"},"1":{"file":"Reservado","quote":"Pode deixar. Eu tô em cima do seu pedido.","label":"Reservado!","form":[9,6,5,18,11,13,12,14,6,2,2,16,17,18,16,18,16,14,16,13,15,12,13,2],"src":"sons/lojas/Reservado.mp3","poster":"sons/lojas/Reservado.webp","animation":"sons/lojas/Reservado-animada.webp"},"2":{"file":"Pode-vir","quote":"Pode vir buscar! Eu já tô aqui!","label":"Pode vir!","form":[7,6,15,16,16,15,15,12,10,4,5,5,4,11,18,15,15,13,13,15,2,2,2,2],"src":"sons/lojas/Pode-vir.mp3","poster":"sons/lojas/Pode-vir.webp","animation":"sons/lojas/Pode-vir-animada.webp"}},"consultorios":{"0":{"file":"01-consulta-confirmada","quote":"Tudo certo! Seu horário tá guardadinho.","label":"Consulta confirmada","form":[7,14,13,12,13,7,6,5,7,14,18,15,14,11,12,10,14,14,14,10,11,10,5,2],"src":"sons/consultorios/01-consulta-confirmada.mp3"},"2":{"file":"03-vamos-remarcar","quote":"Sem problema! Qual dia fica melhor pra você?","label":"Vamos remarcar?","form":[5,12,16,12,15,18,14,8,2,4,18,14,17,15,10,11,14,14,10,11,9,11,7,2],"src":"sons/consultorios/03-vamos-remarcar.mp3"},"3":{"file":"04-como-chegar","quote":"Vou te mandar a localização por aqui.","label":"Como chegar","form":[5,7,18,11,14,16,16,16,17,17,7,16,15,16,11,14,12,11,17,10,5,9,5,2],"src":"sons/consultorios/04-como-chegar.mp3"},"10":{"file":"11-so-mais-um-instante","quote":"Só um instante. Já volto com você.","label":"Só mais um instante","form":[4,10,16,16,13,9,14,8,7,6,2,2,8,14,9,18,8,8,12,14,10,10,3,2],"src":"sons/consultorios/11-so-mais-um-instante.mp3"}},"advocacia":{"0":{"file":"01-documentos-recebidos","quote":"Recebi o arquivo. Vou conferir as páginas.","label":"Documentos recebidos","form":[3,18,15,15,18,17,6,6,11,7,11,12,9,12,15,16,8,12,11,9,9,6,4,2],"src":"sons/advocacia/01-documentos-recebidos.mp3"},"3":{"file":"04-em-audiencia","quote":"Estou em audiência. Posso te ligar depois?","label":"Em audiência","form":[4,12,18,16,15,13,14,10,10,6,2,7,17,11,11,14,14,10,12,16,15,6,5,2],"src":"sons/advocacia/04-em-audiencia.mp3"},"7":{"file":"08-vou-consultar-o-processo","quote":"Vou consultar o processo e te aviso.","label":"Vou consultar o processo","form":[5,8,17,16,11,11,13,15,8,18,10,18,11,10,4,13,9,17,14,12,12,9,4,2],"src":"sons/advocacia/08-vou-consultar-o-processo.mp3"},"11":{"file":"12-protocolo-feito","quote":"Já protocolei. Vou te enviar o comprovante.","label":"Protocolo feito","form":[7,13,12,14,12,14,18,11,2,2,6,16,10,13,13,14,11,13,17,13,8,9,6,2],"src":"sons/advocacia/12-protocolo-feito.mp3"}}},reduce=window.matchMedia('(prefers-reduced-motion:reduce)');
+let live=null;
+const quote=c=>'“'+c.quote+'”';
+function stopClip(){
+ if(!live)return;
+ const {au,b,im,still,clip,raf}=live;live=null;
+ au.onended=au.onerror=au.onplaying=null;au.pause();
+ au.removeAttribute('src');au.load();
+ cancelAnimationFrame(raf);
+ if(im&&im.getAttribute('src')!==still)im.src=still;
+ b.classList.remove('is-playing');b.removeAttribute('aria-busy');
+ b.querySelectorAll('i').forEach(x=>x.classList.remove('done'));b.setAttribute('aria-label','Ouvir '+clip.label);
+}
+function playClip(b,clip,i,im,status){
+ const again=live?.b===b;
+ stopClip();
+ if(again)return;
+ const au=new Audio();
+ const run=live={au,b,im,clip,still:im?.getAttribute('src'),raf:0};
+ const fail=()=>{
+   if(live!==run)return;stopClip();
+   status.textContent='O áudio não abriu. Toque de novo ou abra a página no navegador. '+quote(clip)
+ };
+ const tick=()=>{
+   if(live!==run)return;
+   if(au.duration>0){const n=Math.ceil(clip.form.length*au.currentTime/au.duration);if(n!==run.n){b.querySelectorAll('i').forEach((x,i)=>x.classList.toggle('done',i<n));run.n=n}}
+   run.raf=requestAnimationFrame(tick);
+ };
+ const finish=()=>{if(live===run){stopClip();log('audio_completo',i+1)}};
+ au.onerror=fail;au.onended=finish;
+ au.onplaying=()=>{
+   if(live!==run||run.started)return;
+   run.started=true;b.removeAttribute('aria-busy');b.classList.add('is-playing');
+   if(im&&clip.animation&&!reduce.matches)im.src=clip.animation;
+   if(!reduce.matches)tick();
+   log('ouvir_audio',i+1)
+ };
+ b.setAttribute('aria-busy','true');b.setAttribute('aria-label','Parar '+clip.label);
+ status.textContent=quote(clip);
+ au.src=clip.src;
+ try{au.play()?.catch(fail)}catch{fail()}
+}
+function waveform(c){
+ const box=document.createElement('span');box.className='llsound';box.setAttribute('aria-hidden','true');
+ const dot=document.createElement('span');dot.className='llplay';
+ const bars=document.createElement('span');bars.className='llwave';
+ for(let n of c.form){const bar=document.createElement('i');bar.style.height=n+'px';bars.append(bar)}
+ box.append(dot,bars);return box;
+}
+document.addEventListener('visibilitychange',()=>{if(document.hidden)stopClip()});
+window.addEventListener('pagehide',stopClip);
+document.addEventListener('keydown',e=>{if(e.key==='Escape')stopClip()});
+
+const sales=document.querySelector('body>header.hero'),storeChat=document.querySelector('#loja-chat');
+const conversa=[
+ ['Ainda tem aquele vestido no meu tamanho?','Achei o M em vermelho. Quer que eu separe?'],
+ ['Você guarda pra mim até as seis?','Guardo sim! O pedido fica separado até as 18h.'],
+ ['Já posso buscar meu pedido?','Pode vir! É só dar seu nome no balcão.']
+];
+function hook(btn,im,clip,i,caption){
+ btn.type='button';btn.setAttribute('aria-label','Ouvir '+clip.label);
+ btn.title=clip.quote;btn.replaceChildren(waveform(clip));
+ btn.onclick=()=>playClip(btn,clip,i,im,caption);
+}
+function shopSample(i){
+ document.querySelector('#lojapergunta').textContent=['“Tem no meu tamanho?”','“Você guarda pra mim?”','“Já posso buscar?”'][i];
+ document.querySelector('#lojafala').textContent=['Ela encontra o vestido e mostra o achado à cliente.','Ela senta na encomenda e leva a reserva a sério.','Ela aparece na sacola para avisar que o pedido está pronto.'][i];
+ const m=clips.lojas[i],im=storeChat.querySelector('img'),btn=storeChat.querySelector('button');
+ const s=storeChat.querySelector('.llwords');
+ s.textContent=quote(m);
+ im.src=m.poster;im.alt=m.label;
+ storeChat.querySelector('.bubble').textContent=conversa[i][0];
+ storeChat.querySelector('.me').textContent=conversa[i][1];
+ hook(btn,im,m,i,s);
+}
+function mural(slot,group,numbers,pick,poster){
+ const box=slot.querySelector('.llstage'),cc=slot.querySelector('.llquote');
+ box.replaceChildren();
+ cc.textContent=quote(clips[group][group==='lojas'?1:0]);
+ numbers.forEach(i=>{
+   const m=clips[group][i],pic=document.createElement('button'),im=document.createElement('img');
+   const still=poster(i);im.src=still;im.alt=m.label;im.width=196;im.height=196;
+   pic.type='button';pic.className='llsoundbtn';pic.setAttribute('aria-label','Ouvir '+m.label);
+   pic.title=m.quote;pic.append(im,waveform(m));box.append(pic);
+   pic.onclick=()=>{
+    if(live?.b!==pic){
+      pick(i);box.querySelectorAll('button').forEach(x=>x.classList.toggle('chosen',x===pic));
+    }
+    playClip(pic,m,i,im,cc);
+   };
+ });
+ box.children[group==='lojas'?1:0].classList.add('chosen');
+}
+const lojaPic=i=>clips.lojas[i].poster;
+mural(sales,'lojas',[0,1,2],shopSample,lojaPic);
+mural(document.getElementById('galAudio'),'lojas',[0,1,2],shopSample,lojaPic);
+shopSample(1);
+document.getElementById('tabs').addEventListener('click',()=>stopClip());
+
+const previews={"lojas":[["Achei!","amostras/lojas-0.webp","Tem no meu tamanho?","Achei o [tamanho] em [cor]. Quer que eu te mande uma foto antes de separar?"],["Reservado!","amostras/lojas-1.webp","Guarda até que horas?","Deixei o [produto] no seu nome até [hora] de [dia]. Quem vai retirar?"],["Pode vir!","amostras/lojas-2.webp","Já dá para buscar?","Está tudo pronto. Pode retirar em [endereço] até [hora]. É só falar o nome de quem fez o pedido."],["Loja aberta!","amostras/lojas-3.webp","Já abriram?","Oi! Hoje ficamos aqui até [hora]. Quer passar na loja ou ver as peças por aqui?"],["Olha quem chegou!","amostras/lojas-4.webp","Tem novidade?",""],["Vou medir!","amostras/lojas-5.webp","Qual o tamanho real?",""],["Qual cor?","amostras/lojas-6.webp","Tem outras cores?","Temos [cores]. Quer ver as duas lado a lado na luz natural?"],["Te passo o valor!","amostras/lojas-7.webp","Quanto custa esse modelo?","O [modelo] sai por R$ [valor] à vista. Com [acessório] fica R$ [total]. Qual você prefere?"],["Aceitamos cartão","amostras/lojas-8.webp","Consigo pagar no cartão?",""],["Pix recebido!","amostras/lojas-9.webp","O Pix caiu?",""],["É para presente?","amostras/lojas-10.webp","Vocês embrulham?","Temos a opção de embrulho [condição]. Quer que eu inclua um recadinho? Me passe a frase do cartão."],["Saiu para entrega!","amostras/lojas-11.webp","Já saiu daí?","O pedido está a caminho. A previsão de chegada é entre [hora inicial] e [hora final]. Tem alguém para receber?"],["Vou rastrear","amostras/lojas-12.webp","Minha encomenda atrasou.",""],["Nossa localização","amostras/lojas-13.webp","Como chego à loja?",""],["Vamos trocar?","amostras/lojas-14.webp","Não serviu. E agora?","Vamos resolver. Você prefere ver outro tamanho ou conversar sobre a devolução? Vou localizar seu pedido por aqui."],["Última unidade","amostras/lojas-15.webp","Ainda tem no estoque?",""],["Voltou!","amostras/lojas-16.webp","Chegou reposição?",""],["Amei sua escolha!","amostras/lojas-17.webp","Pode fechar esse então.",""],["Até amanhã!","amostras/lojas-18.webp","Vocês estão atendendo ainda?",""]],"consultorios":[["Consulta confirmada","amostras/consultorios-0.webp","Ficou marcado para sexta?","Sua consulta está confirmada para [dia], às [hora], na unidade [local]. Se precisar remarcar, é só avisar."],["Vou ver a agenda","amostras/consultorios-1.webp","Tem vaga essa semana?","Vou conferir os horários disponíveis. Para você é melhor de manhã ou à tarde?"],["Vamos remarcar?","amostras/consultorios-2.webp","Não vou conseguir ir amanhã.","Posso te oferecer [opção A] ou [opção B]. Alguma dessas opções fica boa para você?"],["Como chegar","amostras/consultorios-3.webp","Qual é o endereço mesmo?","Estamos na [rua e número], [andar e sala]. A entrada fica perto de [referência]. Aqui vai o mapa [link]."],["Recepção online","amostras/consultorios-4.webp","Oi, estou falando com a recepção?",""],["Pode entrar!","amostras/consultorios-5.webp","Cheguei. Aguardo lá fora?",""],["Até amanhã!","amostras/consultorios-6.webp","Confirmo, estarei aí.","Até amanhã, às [hora]! Se surgir algum imprevisto, você pode avisar por aqui."],["Já está a caminho?","amostras/consultorios-7.webp","Contato da recepção antes do horário","Oi! Seu horário é às [hora]. Você já está a caminho ou precisa de ajuda para encontrar o endereço?"],["Cadastro concluído","amostras/consultorios-8.webp","Deu certo o meu cadastro?",""],["Recado anotado","amostras/consultorios-9.webp","Pode deixar um recado para a equipe?",""],["Só mais um instante","amostras/consultorios-10.webp","Já vão me chamar?","A equipe está finalizando o atendimento anterior. Vou conferir a previsão e já volto com você."],["Agradecemos a visita!","amostras/consultorios-11.webp","Obrigada pelo atendimento!","Que bom receber você! Se quiser deixar uma sugestão sobre o atendimento da recepção, pode escrever por aqui."],["Bom dia!","amostras/consultorios-12.webp","Tem alguém na recepção?",""],["Abriu um horário!","amostras/consultorios-13.webp","Se alguém desmarcar vocês me avisam?",""],["Lista de espera","amostras/consultorios-14.webp","Tem como me encaixar?","Posso colocar seu nome na lista de espera? Qual dia e período você prefere para receber um aviso?"],["Agenda cheia","amostras/consultorios-15.webp","Tem vaga para amanhã?",""],["Traga o documento","amostras/consultorios-16.webp","Preciso levar alguma coisa?",""],["Qual é o convênio?","amostras/consultorios-17.webp","Atendem o meu plano?",""],["Consulta por vídeo","amostras/consultorios-18.webp","É presencial?",""],["Onde estacionar","amostras/consultorios-19.webp","Tem estacionamento perto?","A opção mais próxima fica em [local]. A entrada para veículos é pela [rua]. Quer que eu envie o mapa?"],["Qual andar?","amostras/consultorios-20.webp","Já estou no prédio.",""],["Recibo pronto","amostras/consultorios-21.webp","Posso pegar meu recibo?",""],["Vou falar com a equipe","amostras/consultorios-22.webp","É preciso algum preparo?",""],["Confira seu e-mail","amostras/consultorios-23.webp","Já mandaram a confirmação?",""],["Houve um atraso","amostras/consultorios-24.webp","O horário está mantido?",""],["Pode aguardar","amostras/consultorios-25.webp","Já fiz o cadastro, e agora?","Seu cadastro está pronto. Pode aguardar em [local]. A equipe vai chamar você por lá."],["Vamos marcar o retorno?","amostras/consultorios-26.webp","Como marco a volta?",""],["Boa noite!","amostras/consultorios-27.webp","A recepção fecha que horas?",""],["Qual período?","amostras/consultorios-28.webp","Que horários vocês têm?",""],["Horário cancelado","amostras/consultorios-29.webp","Pode cancelar meu horário?",""],["Outra entrada","amostras/consultorios-30.webp","A porta da frente está fechada.","Hoje a entrada é por [local]. Use [referência] como ponto de chegada. Posso enviar uma foto do acesso."],["Retire sua senha","amostras/consultorios-31.webp","Acabei de chegar. Onde faço a ficha?",""],["É sua vez!","amostras/consultorios-32.webp","Já posso ir para o balcão?",""],["Pode confirmar?","amostras/consultorios-33.webp","Qual era mesmo o dia?",""],["Acesso sem degraus","amostras/consultorios-34.webp","Qual é o caminho sem escada?",""],["Acompanhante","amostras/consultorios-35.webp","Posso levar alguém?",""]],"advocacia":[["Documentos recebidos","amostras/advocacia-0.webp","O PDF chegou aí?","Recebi o arquivo. Vou conferir se todas as páginas estão legíveis e aviso se faltar alguma coisa."],["Vou conferir","amostras/advocacia-1.webp","Conseguiu ver se falta algo?","Vou comparar os anexos com a lista e te retorno até [horário] com o que faltar."],["Falta a assinatura","amostras/advocacia-2.webp","Está tudo certo com o contrato?","Falta a assinatura no campo [campo]. Você consegue assinar pelo link que enviei por [canal]?"],["Em audiência","amostras/advocacia-3.webp","Posso ligar agora?","Estou em audiência. Posso te ligar às [horário] ou prefere combinar outro momento?"],["Reunião confirmada","amostras/advocacia-4.webp","Nossa reunião ficou para amanhã?",""],["Link enviado","amostras/advocacia-5.webp","Onde entro na reunião?",""],["Posso ligar?","amostras/advocacia-6.webp","É um pouco difícil explicar por aqui.","Quer conversar por telefone? Tenho disponibilidade às [hora A] ou às [hora B]. Qual fica melhor?"],["Vou consultar o processo","amostras/advocacia-7.webp","Teve alguma movimentação?","Vou consultar o andamento e te explicar por aqui o que mudou desde o nosso último contato."],["Aguardando retorno","amostras/advocacia-8.webp","Já responderam ao pedido?",""],["Em análise","amostras/advocacia-9.webp","Já leu a proposta?",""],["Temos uma atualização","amostras/advocacia-10.webp","Tem notícia do meu caso?","Recebemos uma atualização. Você pode falar em particular agora ou prefere que eu ligue mais tarde?"],["Protocolo feito","amostras/advocacia-11.webp","O pedido já foi protocolado?","O pedido foi protocolado em [data]. Vou enviar o comprovante pelo canal que combinamos."],["Boas-vindas!","amostras/advocacia-12.webp","É aqui que agendo uma conversa?",""],["Reunião por vídeo","amostras/advocacia-13.webp","Pode ser online?",""],["Confirme os dados","amostras/advocacia-14.webp","Recebi a minuta. E agora?","Confira seus dados no documento enviado pelo canal combinado. Se precisar corrigir algo, me avise antes de assinar."],["Foto sem foco","amostras/advocacia-15.webp","Dá para ler o que enviei?",""],["Frente e verso","amostras/advocacia-16.webp","Mando só a frente?",""],["Envie em PDF","amostras/advocacia-17.webp","Qual formato é melhor?",""],["Tudo em ordem!","amostras/advocacia-18.webp","Ficou faltando algum arquivo?",""],["Vamos ver as datas","amostras/advocacia-19.webp","Quando preciso entregar isso?","Vou conferir as datas com a equipe responsável e te retorno até [hora]. Se recebeu uma nova comunicação, avise agora."],["Canal seguro","amostras/advocacia-20.webp","Mando meus dados neste chat?",""],["E-mail enviado","amostras/advocacia-21.webp","Já enviou a cópia?",""],["Nosso endereço","amostras/advocacia-22.webp","A reunião é no escritório?",""],["Recado anotado","amostras/advocacia-23.webp","Pode pedir para me ligarem?",""],["Contrato assinado","amostras/advocacia-24.webp","Minha assinatura apareceu?",""],["Em reunião","amostras/advocacia-25.webp","Pode falar agora?","Estou em uma reunião até [hora]. Posso te ligar depois ou prefere outro horário?"],["Cópia disponível","amostras/advocacia-26.webp","Consigo uma segunda via?",""],["Até amanhã!","amostras/advocacia-27.webp","Ainda estão no escritório?",""],["Acesso liberado","amostras/advocacia-28.webp","Já consigo abrir a pasta?",""],["Vamos agendar?","amostras/advocacia-29.webp","Quando podemos conversar?",""],["No fórum","amostras/advocacia-30.webp","Você está no escritório?","Estou no fórum e volto ao escritório às [hora]. Se precisar, posso combinar um retorno na sequência."],["Em diligência","amostras/advocacia-31.webp","Pode me retornar?",""],["Faltou o anexo","amostras/advocacia-32.webp","Recebeu a mensagem toda?",""],["Conferindo os valores","amostras/advocacia-33.webp","Conseguiu ver a planilha?",""],["Minuta pronta","amostras/advocacia-34.webp","Já tem uma versão para ler?",""],["Agradeço a confiança","amostras/advocacia-35.webp","Obrigado pela atenção.",""]]},booksData={"lojas":{"title":"Loja","cover":"amostras/lojas-capa.jpg","alt":"30 dias de Stories para Lojas","samples":[["Dia 15 · Pedido pronto","O pacote fechado, sem nome nem endereço aparecendo.","Mais um pedido pronto para sair."],["Dia 2 · O produto da semana","Uma peça só, perto da janela, com o fundo limpo.","Chegou esta semana: [produto]. R$ [preço] à vista."],["Dia 5 · Dois jeitos de usar","Duas fotos do mesmo produto em situações diferentes.","Qual você prefere, 1 ou 2? (use a enquete)"]]},"consultorios":{"title":"Recepção","cover":"amostras/consultorios-capa.jpg","alt":"30 dias de Stories para Consultórios","samples":[["Dia 4 · Para confirmar","Use a lontra do calendário e uma tela sem nomes.","Recebeu nosso lembrete? Responda “Confirmo” ou avise se precisar de outro horário."],["Dia 1 · A porta certa","Mostre a fachada vista da calçada, sem pessoas.","Chegou à [rua]? A entrada da recepção fica ao lado de [referência]."],["Dia 10 · Escolha de turno","Use os dois relógios da lontra.","Ao pedir um horário, diga o melhor dia e se prefere manhã ou tarde. Assim podemos buscar opções de uma vez."]]},"advocacia":{"title":"Escritório","cover":"amostras/advocacia-capa.jpg","alt":"30 dias de Stories para Advocacia","samples":[["Dia 5 · Uma foto legível","Fotografe uma folha em branco sobre uma mesa escura.","Na foto de um documento, mostre os quatro cantos. Confira se o texto está nítido antes de enviar."],["Dia 8 · Reunião por vídeo","Mostre a câmera e o microfone na bancada.","Antes da reunião online, confirme o horário, teste o áudio e escolha um lugar reservado."],["Dia 7 · O que é uma minuta?","Mostre uma pasta sem identificação e uma caneta.","A minuta é uma versão para leitura e revisão. Confira qual arquivo é o final antes de assinar."]]},"whatsapp":{"title":"WhatsApp","cover":"amostras/whatsapp-capa.jpg","alt":"22 respostas prontas para a loja","samples":[["Reserva","Quando o produto não está na mão","Separei para você até [dia], às [hora]. Depois disso ele volta para a vitrine, combinado?"],["Achou caro","Quando a pessoa está em dúvida","Entendo. Tenho este outro por R$ [valor]. A diferença é [diferença]. Quer ver a foto?"],["Entrega","Quando é hora de fechar","Entrego em [bairros], por R$ [valor], em até [prazo]. Qual é o seu bairro?"]]}};
+const by=id=>document.getElementById(id);
+const album=by("album"), bonus=by('bonus'),price=by('comprar'),bookList=bonus.querySelector('.books');
+const areaNames=['lojas','consultorios','advocacia'];
+const dialogue=by('caso');
+by('xcaso').onclick=()=>dialogue.close();
+dialogue.onclose=()=>{if(!dialogue.open)stopClip()};
+function tryArt(idx){
+ const [label,src,ask,ans]=previews[shelf][idx],clip=clips[shelf][idx];
+ stopClip();by('nomeCaso').textContent=label;by('duvida').textContent=ask;
+ by('mini').src=src;by('tocar').hidden=by('fala').hidden=!clip;
+ if(clip){hook(by('tocar'),by('mini'),clip,idx,by('fala'));by('fala').textContent=quote(clip)}
+ by('resposta').hidden=!ans;by('resposta').textContent=ans;
+ by('frase').textContent=ans?'Exemplo do painel. Ajuste a mensagem antes de enviar.':'O painel inclui uma resposta editável para esta situação.';
+ dialogue.showModal();dialogue.scrollTop=0;log('abrir_arte_'+shelf,idx+1);
+}
+let shelf,pg,opened,line;
+function drawAlbum(key,start){
+ shelf=key;pg=start;
+ const pics=previews[shelf],part=pics.slice(pg,pg+6);
+ album.querySelectorAll('[data-shelf]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.shelf===shelf)));
+ const host=by('artes');host.replaceChildren();
+ for(const [j,[name,src]] of part.entries()){
+  const im=new Image(138,138);im.alt=name;im.src=src;const b=document.createElement("button");b.type="button";b.append(im);b.onclick=()=>tryArt(pg+j);host.append(b)
+ }
+ by('antes').disabled=pg===0;by('depois').disabled=pg+6>=pics.length;
+ by('passo').textContent=(pg+1)+' a '+(pg+part.length)+' de '+pics.length;
+}
+album.querySelectorAll('[data-shelf]').forEach(b=>b.onclick=()=>{drawAlbum(b.dataset.shelf,0);log('colecao',areaNames.indexOf(shelf)+1)});
+by('antes').onclick=()=>{drawAlbum(shelf,Math.max(0,pg-6));log('pagina_catalogo',pg/6+1)};
+by('depois').onclick=()=>{drawAlbum(shelf,pg+6);log('pagina_catalogo',pg/6+1)};
+function drawBook(key,n){
+ opened=key;line=n;
+ const book=booksData[key],item=book.samples[n];
+ for(const b of bookList.children)b.setAttribute('aria-pressed',String(b.dataset.book===key));
+ by('pagina').textContent=item[0];by('foto').textContent=item[1];by('legenda').textContent='“'+item[2].replaceAll("“","‘").replaceAll("”","’")+'”';by('copytext').textContent=key==='whatsapp'?'Copiar resposta':'Copiar legenda';
+ by('feed').textContent='';
+}
+function group(key){
+ const anchor=key==='lojas'?document.querySelector('body>main .demo'):get('main .faq');
+ anchor.before(bonus,album,dialogue);
+ (key==='lojas'?document.querySelector('body>main .faq'):get('main .faq')).before(price);
+ const order=[key,'whatsapp',...areaNames.filter(a=>a!==key)];
+ bookList.replaceChildren();
+ for(const k of order){
+   const info=booksData[k],b=document.createElement('button'),im=new Image(),label=document.createElement('span');
+   b.type='button';b.dataset.book=k;im.src=info.cover;im.alt=info.alt;im.width=176;im.height=242;
+   label.textContent=info.title;b.append(im,label);bookList.append(b);
+   b.onclick=()=>{drawBook(k,0);log('ver_bonus',Object.keys(booksData).indexOf(k)+1)}
+ }
+ drawBook(key,0);drawAlbum(key,0);
+ by('amostraLoja').hidden=key!=='lojas';by('amostraLoja').onclick=()=>log('clique_amostra',2);
+}
+by('nexttext').onclick=()=>{drawBook(opened,(line+1)%booksData[opened].samples.length);log('proxima_amostra',line+1)};
+by('copytext').onclick=async()=>{
+ const text=booksData[opened].samples[line][2];
+ try{await navigator.clipboard.writeText(text);by('feed').textContent=text.includes('[')?'Copiado. Ajuste os colchetes.':'Copiado.';log('copiar_bonus',Object.keys(booksData).indexOf(opened)+1)}
+ catch{const r=document.createRange();r.selectNodeContents(by('legenda'));const sel=window.getSelection();sel.removeAllRanges();sel.addRange(r);by('feed').textContent='Selecione Copiar no aparelho.'}
+};
+document.querySelectorAll('[data-comprar]').forEach(b=>b.addEventListener('click',()=>log('clique_compra',+b.dataset.comprar)));
+
+function render(key,manual){
+ stopClip();
+ area=key;group(key);
+ const u=db[area],s=!!u,law=key==='advocacia';
+ bar.hidden=false;root.hidden=!s;
+ document.body.classList.add('ll-nav');
+ document.body.classList.toggle('ll-area',s);
+ if(manual)for(const a of root.querySelectorAll('details'))a.open=false;
+ bar.dataset.area=root.dataset.area=key;
+ buttons.forEach(b=>b.setAttribute('aria-pressed',String(key===b.dataset.prof)));
+ if(manual){
+  manualSwitch=true;variant='especifica';url.searchParams.delete('intro');url.searchParams.set('area',area);url.hash='';
+  if(location.protocol!=='file:'){try{history.replaceState(null,'',url)}catch{}}
+  window.scrollTo({top:0,behavior:'instant'});
+ }
+ if(!s){input.value='';out.textContent='';replyStatus('');document.title=base;log("vitrine",0);return}
+ const name=law?'Advocacia':'Consultórios';
+ document.title='Figurinhas para '+name+' | Loja Labs';
+ get('h1 .pink').textContent=variant==='geral'?'atendimento':name;
+ const offer='<strong>36 figurinhas da '+(law?'coruja':'lontra')+' e 4 vídeos com áudio</strong> no pack com 383 artes.';
+ get('.lllead').innerHTML=(law?'Avise que o PDF chegou e combine o retorno. ':'Confirme consultas e remarque horários. ')+offer;
+ get('.llpitch').textContent=law?'Escolha uma mensagem do cliente e ajuste a resposta do escritório.':'Escolha uma mensagem do paciente e ajuste a resposta da recepção.';
+ get('.llfree').textContent='Você baixa a figurinha “'+u[0].label+'” em PNG. Também pode editar e copiar as quatro respostas desta página.';
+ const show=law?[0,3,7,11]:[0,2,3,10];
+ const btns=get('.lltabs');
+ btns.replaceChildren();
+ function sample(i){
+  stopClip();
+  const cc=get('.llscene .llwords'),clip=clips[key][i];
+  cc.textContent=quote(clip);
+  hook(get('.llscene .llplayline'),get('.llscene img'),clip,i,cc);
+  const r=u[i];get('.llscene img').src=imgs[key][i];get('.llscene img').alt=r.label;
+  get('.llask').textContent=r.ask;displaySample(i);
+  for(const b of btns.children)b.setAttribute('aria-pressed',String(+b.dataset.ind===i));
+ }
+ show.forEach(i=>{
+  const r=u[i],b=document.createElement('button');
+  b.textContent=r.tag;b.dataset.ind=i;
+  b.onclick=()=>{sample(i);log('exemplo',i+1)};btns.append(b);
+ });
+ mural(root,key,show,i=>sample(i),i=>imgs[key][i]);
+ sample(0);get('.llagain').href=imgs[key].free;get('.llagain').download=name+'-'+u[0].file+'.png';
+ get('.llagain').textContent='Baixar “'+u[0].label+'” grátis';
+ log('vitrine',0);
+}
+function openExample(){
+ const target=get('#conversa');
+ target.focus({preventScroll:true});target.scrollIntoView({block:'start'});log('ver_conversa',activeIndex+1);
+}
+get('.llagain').onclick=()=>log('clique_amostra',1);
+get('.llscroll').onclick=e=>{e.preventDefault();openExample()};
+get('.llback').onclick=e=>{e.preventDefault();bar.querySelector('[aria-pressed=true]').focus({preventScroll:true});window.scrollTo({top:0})};
+buttons.forEach(b=>b.onclick=()=>{if(b.dataset.prof!==area)render(b.dataset.prof,true)});
+const k=url.searchParams.get('area');render(nms.includes(k)?k:'lojas',false);
+if('IntersectionObserver' in window){
+ const pack=album;
+ new IntersectionObserver(events=>{if(area!=='lojas'&&events.some(o=>o.isIntersecting))log('ver_pacote',0)}).observe(pack);
+}
+})();
 </script>
 </body>
 </html>

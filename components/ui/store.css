@@ -630,6 +630,14 @@ footer a:hover,
     transform 0.35s,
     filter 0.35s;
 }
+/* A arte quadrada mantém a proporção e deixa espaço para o favorito. */
+#packs .cover img[src="/loja/figurinhas-383.webp"] {
+  object-fit: contain;
+  object-position: center 58%;
+  background:
+    linear-gradient(90deg, #280b33, #541642, #811f55) top / 100% 50% no-repeat,
+    linear-gradient(90deg, #2f0e3d, #230b2e);
+}
 .cover:after {
   content: "";
   position: absolute;

@@ -161,11 +161,11 @@ export const SERVICES: Service[] = [
 export const PACKS: Pack[] = [
   {
     id: "figurinhas",
-    image: "/loja/figurinhas.webp",
+    image: "/loja/figurinhas-383.webp",
     tag: "Stories, Status e WhatsApp",
     name: "Figurinhas que Vendem",
     description:
-      "292 figurinhas e selos para sua loja, 30 fundos para Stories e dois bônus em PDF: 30 dias de Stories e 22 respostas para WhatsApp.",
+      "383 figurinhas e selos para lojas, consultórios e advocacia, 11 vídeos com som, 91 respostas editáveis e 4 bônus em PDF.",
     href: "https://lojalabs.com.br/figurinhas/",
     price: "R$ 19,90",
     cta: "Ver o pack",
