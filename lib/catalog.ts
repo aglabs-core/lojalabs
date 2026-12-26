@@ -142,7 +142,7 @@ export const SERVICES: Service[] = [
     name: "Atendente de IA",
     description:
       "Atendente no WhatsApp treinado com as informações da sua empresa, que responde e registra os contatos.",
-    price: "A partir de R$ 147/mês",
+    price: "A partir de R$ 297/mês",
     href: "https://aglabs.ia.br/atendente-de-ia",
   },
   {
