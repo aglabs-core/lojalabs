@@ -12,9 +12,9 @@
 - VibeKit — 52 templates React; R$ 97, pagamento único: https://templates.aglabs.ia.br/
 
 ## Serviços da AG LABS
-- Site profissional — oferta padrão com domínio .com.br; R$ 497 de criação + R$ 97/mês de hospedagem, SSL, suporte e uma atualização mensal. Primeira versão em até 48 horas após confirmar o escopo, o pagamento e receber os materiais necessários. Projetos com escopo adicional recebem orçamento próprio: https://lp.aglabs.ia.br/
-- Atendente de IA para WhatsApp — a partir de R$ 147/mês: https://rag.aglabs.ia.br/
-- Automações (Workflows) — sob proposta: https://wf.aglabs.ia.br/
+- Site profissional — oferta padrão com domínio .com.br; R$ 497 de criação + R$ 97/mês de hospedagem, SSL, suporte e uma atualização mensal. Primeira versão em até 48 horas após confirmar o escopo, o pagamento e receber os materiais necessários. Projetos com escopo adicional recebem orçamento próprio: https://aglabs.ia.br/desenvolvimento-web
+- Atendente de IA para WhatsApp — a partir de R$ 147/mês: https://aglabs.ia.br/atendente-de-ia
+- Automações (Workflows) — sob proposta: https://aglabs.ia.br/automacoes
 
 ## Materiais avulsos
 - Comparador de pedidos no atacado, gratuito https://lojalabs.com.br/comparar-atacado/

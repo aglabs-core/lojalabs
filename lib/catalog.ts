@@ -133,7 +133,7 @@ export const SERVICES: Service[] = [
     priceNote:
       "R$ 497 de criação + R$ 97/mês de hospedagem, SSL, suporte e uma atualização mensal. Projetos com escopo adicional recebem orçamento próprio.",
     cta: "Ver a oferta e pedir orçamento",
-    href: "https://lp.aglabs.ia.br/",
+    href: "https://aglabs.ia.br/desenvolvimento-web",
   },
   {
     id: "atendimento",
@@ -143,7 +143,7 @@ export const SERVICES: Service[] = [
     description:
       "Atendente no WhatsApp treinado com as informações da sua empresa, que responde e registra os contatos.",
     price: "A partir de R$ 147/mês",
-    href: "https://rag.aglabs.ia.br/",
+    href: "https://aglabs.ia.br/atendente-de-ia",
   },
   {
     id: "automacoes",
@@ -153,7 +153,7 @@ export const SERVICES: Service[] = [
     description:
       "Processos e integrações entre sistemas automatizados, com escopo definido em diagnóstico.",
     price: "Sob proposta",
-    href: "https://wf.aglabs.ia.br/",
+    href: "https://aglabs.ia.br/automacoes",
   },
 ];
 
