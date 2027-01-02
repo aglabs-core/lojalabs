@@ -22,15 +22,15 @@ import { url } from "@/lib/site";
 const FAQ_BASE = [
   {
     q: "Os contatos respondem mesmo?",
-    a: "São contatos comerciais que os próprios fornecedores divulgam publicamente para vender no atacado — é o canal que eles usam para receber pedido. Ainda assim, nem todos respondem no mesmo dia, e alguns perfis mudam ou saem do ar com o tempo. Não temos vínculo com nenhum deles.",
+    a: "O prazo de resposta varia. Perfis e telefones podem mudar. Compare pelo menos duas cotações antes de escolher.",
   },
   {
     q: "Preciso de CNPJ para comprar no atacado?",
-    a: "Depende do fornecedor. Boa parte atende pessoa física com pedido mínimo, outros pedem CNPJ. Cada contato tem o Instagram e o WhatsApp — dá para perguntar as condições antes de fechar qualquer coisa.",
+    a: "Cada fornecedor define suas condições. Confirme se vende para pessoa física, qual é o pedido mínimo e quanto custa enviar ao seu CEP.",
   },
   {
     q: "Como recebo depois de pagar?",
-    a: "O link de acesso chega no seu e-mail assim que o pagamento é aprovado — no PIX, em poucos minutos. O material é um PDF que abre no celular, com cada @ e cada telefone clicável.",
+    a: "Informe seu e-mail na compra. Após a aprovação, consulte as instruções da Cakto e confira a pasta de spam.",
   },
   {
     q: "E se não for para mim?",
@@ -187,20 +187,20 @@ export default async function PaginaNicho({
                   href={checkout(n.offerId)}
                   className="group flex items-center gap-2 rounded-xl bg-clay-600 px-7 py-3.5 text-base font-bold text-white shadow-[0_12px_34px_-14px_rgba(157,85,51,0.75)] transition hover:bg-clay-500 active:translate-y-px"
                 >
-                  Quero esta lista — {brl(n.preco)}
+                  Ver avulsa por {brl(n.preco)}
                   <Zap className="size-4 transition-transform group-hover:translate-x-0.5" />
                 </a>
+                <p className="text-xs text-ink-700">Confira o valor final e os itens selecionados na Cakto antes de pagar.</p>
                 <div className="flex flex-wrap items-center gap-x-4 gap-y-1.5 text-xs text-ink-500">
                   <span className="inline-flex items-center gap-1.5">
-                    <Zap className="size-3 text-clay-600" /> Entrega imediata
+                    <Zap className="size-3 text-clay-600" /> Lista em PDF
                   </span>
                   <span className="inline-flex items-center gap-1.5">
                     <ShieldCheck className="size-3 text-clay-600" /> 7 dias de
                     garantia
                   </span>
                   <span className="inline-flex items-center gap-1.5">
-                    <MessageCircle className="size-3 text-sage-500" /> PIX na
-                    hora
+                    <MessageCircle className="size-3 text-sage-500" /> Pagamento na Cakto
                   </span>
                 </div>
               </div>
@@ -208,27 +208,27 @@ export default async function PaginaNicho({
 
             {/* cartão-resumo */}
             <div className="rounded-3xl border border-cream-200 bg-white p-6 shadow-[0_20px_50px_-30px_rgba(35,41,55,0.45)] sm:p-7">
-              <div className="flex items-baseline justify-between gap-4">
+              <div className="flex items-baseline justify-between gap-2">
                 <div>
-                  <p className="text-5xl font-extrabold leading-none tabular-nums text-clay-600">
+                  <p className="text-3xl font-extrabold leading-none tabular-nums text-clay-600 sm:text-5xl">
                     {n.contatos.toLocaleString("pt-BR")}
                   </p>
                   <p className="mt-1.5 text-xs uppercase tracking-wider text-ink-400">
-                    contatos diretos
+                    registros
                   </p>
                 </div>
                 <div className="text-right">
                   <p className="text-2xl font-extrabold text-ink-900">
                     {brl(n.preco)}
                   </p>
-                  <p className="text-[0.65rem] text-ink-400">pagamento único</p>
+                  <p className="text-[0.65rem] text-ink-400">lista avulsa</p>
                 </div>
               </div>
 
               <ul className="mt-6 space-y-2.5 border-t border-cream-200 pt-5">
                 {[
-                  "Instagram e WhatsApp clicáveis",
-                  "Organizado por cidade e segmento",
+                  "Canais variam por fornecedor",
+                  "Lista por nicho ou região",
                   "PDF que abre no celular",
                   "Sem mensalidade e sem renovação",
                 ].map((i) => (
@@ -266,9 +266,8 @@ export default async function PaginaNicho({
               ))}
             </ul>
             <p className="mt-6 text-sm leading-relaxed text-ink-500">
-              Cada linha traz nome, segmento, Instagram e WhatsApp. No celular,
-              o @ abre o perfil e o telefone abre a conversa — sem copiar, colar
-              ou procurar.
+              Escolha os fornecedores que combinam com a sua loja. Use o canal
+              disponível para pedir catálogo, valores e prazo de entrega.
             </p>
           </div>
           <AmostraFormato />
@@ -280,17 +279,16 @@ export default async function PaginaNicho({
         <div className="mx-auto w-full max-w-3xl">
           <Eyebrow>{c.quebraTitulo}</Eyebrow>
           <h2 className="text-xl font-bold text-ink-900 sm:text-2xl">
-            Você vê exatamente onde está cada contato
+            Veja como a lista está dividida
           </h2>
           <p className="mt-2 text-sm text-ink-500">
-            O índice do PDF leva direto à seção — você não rola {n.contatos}{" "}
-            linhas para achar o que precisa.
+            Cada linha conta como um registro. A mesma empresa pode aparecer mais de uma vez.
           </p>
 
           <ul className="mt-7 space-y-1.5">
             {c.quebra.map((q) => (
               <li key={q.nome} className="flex items-center gap-3">
-                <span className="w-44 shrink-0 truncate text-sm text-ink-700 sm:w-56">
+                <span className="w-44 shrink-0 text-sm text-ink-700 sm:w-56">
                   {q.nome}
                 </span>
                 <span
@@ -315,7 +313,7 @@ export default async function PaginaNicho({
           titulo={n.nome}
           preco={n.preco}
           href={checkout(n.offerId)}
-          nota={`${n.contatos.toLocaleString("pt-BR")} contatos · edição 2026`}
+          nota="Confira o valor final da lista avulsa na Cakto antes de pagar."
         />
       </Section>
 
@@ -326,18 +324,19 @@ export default async function PaginaNicho({
             <Eyebrow>Vende mais de um segmento?</Eyebrow>
             <h2 className="text-xl font-bold text-ink-900 sm:text-2xl">
               O Combo Completo tem{" "}
-              {COMBO.contatos.toLocaleString("pt-BR")} contatos
+              {COMBO.contatos.toLocaleString("pt-BR")} registros
             </h2>
             <p className="mt-2 text-sm leading-relaxed text-ink-500">
               Os {COMBO.segmentos} segmentos em um material só, por{" "}
-              {brl(COMBO.preco)} na Members.
+              {brl(COMBO.preco)} na Members. Os recortes podem ter referências
+              em comum. Se já tem uma lista, compare o conteúdo antes de comprar outra.
             </p>
           </div>
           <a
             href={CHECKOUT_COMBO}
             className="flex shrink-0 items-center gap-2 rounded-xl border border-clay-300 bg-white px-6 py-3.5 text-sm font-bold text-clay-600 transition hover:bg-clay-100"
           >
-            Ver o Combo — {brl(COMBO.preco)}
+            Combo por {brl(COMBO.preco)}
             <ArrowRight className="size-4" />
           </a>
         </div>
@@ -350,7 +349,7 @@ export default async function PaginaNicho({
         <div className="mx-auto w-full max-w-5xl">
           <Eyebrow>Outras listas</Eyebrow>
           <h2 className="text-xl font-bold text-ink-900">
-            Vende outro segmento também?
+            Compare os recortes por segmento ou região
           </h2>
           <div className="mt-6 grid gap-x-8 sm:grid-cols-2 lg:grid-cols-3">
             {outros.map((o) => (
@@ -362,7 +361,7 @@ export default async function PaginaNicho({
                 <span className="w-11 shrink-0 text-right text-xs font-bold tabular-nums text-clay-600">
                   {o.contatos.toLocaleString("pt-BR")}
                 </span>
-                <span className="min-w-0 flex-1 truncate text-sm text-ink-700 transition group-hover:text-ink-900">
+                <span className="min-w-0 flex-1 text-sm text-ink-700 transition group-hover:text-ink-900">
                   {o.curto}
                 </span>
                 <span className="shrink-0 text-xs font-semibold text-ink-500">

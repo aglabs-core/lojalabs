@@ -29,23 +29,23 @@ import {
 const FAQ = [
   {
     q: "Os contatos respondem mesmo?",
-    a: "São contatos comerciais que os próprios fornecedores divulgam publicamente para vender no atacado — é o canal que eles usam para receber pedido. Ainda assim, nem todos respondem no mesmo dia, e alguns perfis mudam ou saem do ar com o tempo. Não temos vínculo com nenhum deles.",
+    a: "O prazo de resposta varia. Perfis e telefones podem mudar. Compare pelo menos duas cotações antes de escolher.",
   },
   {
     q: "Preciso de CNPJ para comprar no atacado?",
-    a: "Depende do fornecedor. Boa parte atende pessoa física com pedido mínimo, outros pedem CNPJ. Cada contato tem o Instagram e o WhatsApp — dá para perguntar as condições antes de fechar qualquer coisa.",
+    a: "Cada fornecedor define suas condições. Confirme se vende para pessoa física, qual é o pedido mínimo e quanto custa enviar ao seu CEP.",
   },
   {
     q: "Preciso ir até São Paulo?",
-    a: "Não. A lista foi montada com foco em quem negocia à distância: os contatos têm WhatsApp e Instagram, e boa parte dos fornecedores envia por transportadora para todo o Brasil.",
+    a: "Você pode pedir catálogo e cotação à distância pelos canais disponíveis. Confirme se a empresa entrega na sua cidade antes de fazer o pedido.",
   },
   {
     q: "Como recebo depois de pagar?",
-    a: "O link de acesso chega no seu e-mail assim que o pagamento é aprovado — no PIX, em poucos minutos. O material é um PDF que abre no celular, com cada @ e cada telefone clicável.",
+    a: "Depois da aprovação, entre na Members com o e-mail da compra. Abra a biblioteca e baixe o PDF da lista. Para ler a cópia salva, basta um leitor de PDF.",
   },
   {
-    q: "Isso é um curso?",
-    a: "Não. É uma lista de contatos de fornecedores, organizada por segmento e cidade. Não há aulas, comunidade ou promessa de resultado — o que você faz com os contatos depende do seu trabalho.",
+    q: "O combo traz Instagram e WhatsApp em todos os registros?",
+    a: "Das 1.681 referências do combo, 497 têm os dois canais. Outras 1.178 têm link para um deles ou para outro site. Seis estão sem link. Uma empresa pode aparecer mais de uma vez.",
   },
   {
     q: "E se não for para mim?",
@@ -56,23 +56,23 @@ const FAQ = [
 /** Exemplo do formato da tabela. Dados mascarados de propósito. */
 const AMOSTRA = [
   { n: "Fornecedor A", seg: "Moda Feminina", ig: "@•••••••••••", wpp: "(11) 9••••-••••" },
-  { n: "Fornecedor B", seg: "Plus Size", ig: "@••••••••", wpp: "(85) 9••••-••••" },
-  { n: "Fornecedor C", seg: "Jeans", ig: "@•••••••••••••", wpp: "(11) 9••••-••••" },
-  { n: "Fornecedor D", seg: "Calçados", ig: "@••••••••••", wpp: "(62) 9••••-••••" },
+  { n: "Fornecedor B", seg: "Plus Size", ig: "@••••••••", wpp: "Sem número" },
+  { n: "Fornecedor C", seg: "Jeans", ig: "Sem perfil", wpp: "(11) 9••••-••••" },
+  { n: "Fornecedor D", seg: "Calçados", ig: "@••••••••••", wpp: "Sem número" },
 ];
 
 const PASSOS = [
   {
-    t: "Você paga no PIX",
-    d: "Aprovação em poucos minutos. Cartão também funciona, com parcelamento.",
+    t: "Escolha como pagar",
+    d: "Confira o valor final e a forma de pagamento antes de concluir.",
   },
   {
-    t: "O acesso chega no e-mail",
-    d: "Um link com o PDF completo. Não expira e abre quantas vezes quiser.",
+    t: "Baixe o PDF na Members",
+    d: "Após a aprovação, entre com o e-mail da compra e abra sua biblioteca.",
   },
   {
-    t: "Você chama no WhatsApp",
-    d: "Abre no segmento que vende, toca no contato e negocia direto.",
+    t: "Peça uma cotação",
+    d: "Escolha uma referência e pergunte sobre pedido mínimo, frete e prazo.",
   },
 ];
 
@@ -88,19 +88,19 @@ export default function Home() {
         <div className="grid items-start gap-10 lg:grid-cols-2 lg:gap-14">
           <div>
             <Eyebrow>O que você recebe</Eyebrow>
-            <H2>Uma agenda pronta, não um monte de link solto.</H2>
+            <H2>Abra o índice e vá direto ao que você vende.</H2>
             <p className="mt-5 text-pretty leading-relaxed text-ink-700">
-              Cada linha é um fornecedor: nome, segmento, Instagram e WhatsApp.
-              No celular, o @ abre o perfil e o telefone abre a conversa — sem
-              copiar, colar ou procurar.
+              Quer repor o estoque de jeans? Nas páginas 47 e 48, compare as 64
+              referências da seção. Pergunte sobre grade, quantidade mínima
+              e frete antes de fechar o pedido.
             </p>
 
             <ul className="mt-7 space-y-3.5">
               {[
                 "Índice que leva direto ao segmento que você vende",
-                "Separação por cidade: Brás, São Paulo, Fortaleza e Goiânia",
-                "Instagram e WhatsApp clicáveis, um toque para falar",
-                "PDF que abre no celular, sem app e sem login",
+                "12 segmentos, de moda feminina a calçados e acessórios",
+                "O canal varia entre Instagram, WhatsApp e outros sites",
+                "Baixe o PDF na Members e consulte no celular",
               ].map((item) => (
                 <li key={item} className="flex gap-3">
                   <span className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-clay-100 text-clay-600">
@@ -120,7 +120,7 @@ export default function Home() {
                 Exemplo do formato
               </span>
               <span className="text-[0.65rem] text-ink-400">
-                dados ocultos nesta prévia
+                dados ilustrativos
               </span>
             </div>
             <div className="divide-y divide-cream-200">
@@ -146,8 +146,9 @@ export default function Home() {
               ))}
             </div>
             <p className="border-t border-cream-200 px-5 py-3 text-[0.7rem] leading-relaxed text-ink-400">
-              Na lista completa, cada @ e cada telefone é um link real e
-              clicável.
+              No combo, 1.675 registros têm algum link. Em 497 deles você encontra
+              Instagram e WhatsApp juntos. Seis registros estão sem link.
+              Confirme os dados com a empresa antes de fazer um pedido.
             </p>
           </Card>
         </div>
@@ -166,7 +167,7 @@ export default function Home() {
                 <span className="text-clay-600">
                   {COMBO.contatos.toLocaleString("pt-BR")}
                 </span>{" "}
-                contatos
+                registros
               </p>
             </div>
 
@@ -177,7 +178,7 @@ export default function Home() {
                   key={s.slug}
                   className="flex items-baseline justify-between gap-2 border-b border-cream-200 py-1"
                 >
-                  <span className="truncate text-xs text-ink-500">
+                  <span className="min-w-0 text-xs text-ink-500">
                     {s.curto}
                   </span>
                   <span className="shrink-0 text-xs font-bold tabular-nums text-clay-600">
@@ -190,7 +191,7 @@ export default function Home() {
 
           <div className="mt-6 flex flex-wrap items-center gap-x-2 gap-y-2 border-t border-cream-200 pt-5">
             <span className="text-[0.7rem] uppercase tracking-wider text-ink-500">
-              Cidades
+              Regiões para pesquisar
             </span>
             {CIDADES.map((c) => (
               <span
@@ -205,6 +206,11 @@ export default function Home() {
               </span>
             ))}
           </div>
+          <p className="mt-3 text-sm text-ink-700">
+            Confirme a cidade de envio antes de comparar o frete. A lista avulsa
+            do Brás reúne vários segmentos da mesma região e pode repetir
+            referências do combo.
+          </p>
         </div>
       </section>
 
@@ -259,20 +265,17 @@ export default function Home() {
 
             <div className="my-8">
               <p className="text-sm text-ink-400">
-                Comprando os nichos separados, sairia{" "}
-                <span className="line-through decoration-ink-400">
-                  {brl(NICHOS.reduce((s, n) => s + n.preco, 0))}
-                </span>
+                Um PDF com índice por segmento, pela Members
               </p>
               <p className="mt-2 text-5xl font-extrabold tracking-tight text-ink-900 sm:text-6xl">
                 {brl(COMBO.preco)}
               </p>
               <p className="mt-2 text-sm text-ink-500">
-                pagamento único · ou parcelado no cartão
+                pagamento único
               </p>
             </div>
 
-            <CtaButton href={CHECKOUT_COMBO} sub="Você recebe o acesso por e-mail">
+            <CtaButton href={CHECKOUT_COMBO} sub="PDF na biblioteca da Members">
               Comprar agora
             </CtaButton>
 
@@ -296,13 +299,15 @@ export default function Home() {
         <div className="mx-auto w-full max-w-5xl">
           <div className="flex flex-wrap items-end justify-between gap-x-8 gap-y-3">
             <div>
-              <Eyebrow>Prefere só um segmento?</Eyebrow>
+              <Eyebrow>Listas avulsas</Eyebrow>
               <h2 className="text-xl font-bold sm:text-2xl">
-                Leve apenas o nicho que você vende
+                Escolha um segmento ou a região do Brás
               </h2>
             </div>
             <p className="max-w-sm text-xs leading-relaxed text-ink-500">
-              Listas independentes por segmento, com pagamento pela Cakto.
+              O combo da Members reúne 12 segmentos. A lista do Brás é um recorte
+              regional vendido à parte. Antes de pagar uma avulsa, confira o
+              valor final e os itens selecionados na Cakto.
             </p>
           </div>
 
@@ -327,8 +332,11 @@ export default function Home() {
                 <span className="w-11 shrink-0 text-right text-xs font-bold tabular-nums text-clay-600">
                   {n.contatos.toLocaleString("pt-BR")}
                 </span>
-                <span className="min-w-0 flex-1 truncate text-sm text-ink-700 transition group-hover:text-ink-900">
+                <span className="min-w-0 flex-1 text-sm text-ink-700 transition group-hover:text-ink-900">
                   {n.curto}
+                  {!temPagina && (
+                    <span className="block text-xs text-ink-500">Abrir na Cakto</span>
+                  )}
                 </span>
                 <span className="shrink-0 text-xs font-semibold text-ink-500 transition group-hover:text-clay-600">
                   {brl(n.preco)}

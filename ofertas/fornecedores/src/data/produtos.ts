@@ -1,6 +1,5 @@
 /**
- * Fonte única dos produtos. Os IDs de oferta vêm da Cakto — o checkout é
- * sempre https://pay.cakto.com.br/{offerId}.
+ * O combo usa a Members. As listas avulsas usam os códigos da Cakto.
  *
  * `bumpOfferId` é a oferta reduzida que aparece como order bump no checkout
  * de outro produto. Não é vendida direto, mas fica aqui para referência.
@@ -43,7 +42,7 @@ export const NICHOS: Nicho[] = [
     preco: 29.9,
     offerId: "z32t23d",
     bumpOfferId: "886qc8t",
-    chamada: "Atacado de moda direto da fonte, em São Paulo.",
+    chamada: "Recorte regional em 18 grupos de produtos.",
   },
   {
     slug: "moda-feminina",
@@ -53,7 +52,7 @@ export const NICHOS: Nicho[] = [
     preco: 27,
     offerId: "9eh5psh",
     bumpOfferId: "b6jbxqf",
-    chamada: "O maior volume da lista, em todo o Brasil.",
+    chamada: "Pesquisa por região, do Brás a Fortaleza.",
   },
   {
     slug: "moda-masculina-streetwear",
