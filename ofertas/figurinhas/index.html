@@ -470,6 +470,15 @@ body .hero .hero-cta .cta{background:#cf0063;font-size:18px;padding-inline:24px}
 #album .through button{min-width:45px;font-size:24px;text-decoration:none;border:2px solid var(--ink);border-radius:100%;line-height:1}
 #album .through button:disabled{opacity:.33;cursor:auto}
 #album .through button:not(:disabled):hover{background:#210b2e;color:white}
+body.ll-area #album .oferta-galeria{display:none}
+#album .oferta-galeria{margin:12px auto 0;padding-top:18px;border-top:1px solid var(--line);max-width:540px}
+#album .oferta-galeria p{margin:0 auto 14px;max-width:36ch;line-height:1.35;color:var(--ink)}
+#album .oferta-galeria .cta{background:#cf0063;min-height:52px;max-width:100%;font-size:clamp(16px,4.5vw,18px);line-height:1.25;padding:13px clamp(14px,4vw,28px)}
+#album .oferta-galeria .cta:focus-visible{outline:3px solid var(--ink);outline-offset:5px}
+#album .oferta-galeria small{display:block;margin-top:19px;font-size:15px;color:var(--muted)}
+@media(max-height:620px){#album .oferta-galeria{margin-top:3px;padding-top:10px}#album .oferta-galeria p{margin-bottom:10px}#album .oferta-galeria small{margin-top:15px;line-height:1.25}}
+@media(min-width:760px) and (max-height:430px){#album .oferta-galeria p{max-width:none;font-size:16px;margin-bottom:7px}}
+@media(prefers-reduced-motion:reduce){#album .oferta-galeria .cta:hover{transform:none}}
 #album .take{display:inline-block;padding:11px 0;color:#9e004c;font-weight:750;text-underline-offset:4px;margin-top:14px}
 #comprar{background:#c30059}
 #comprar h2{max-width:900px}
@@ -620,6 +629,11 @@ body .hero .hero-cta .cta{background:#cf0063;font-size:18px;padding-inline:24px}
  <div id="artes" class="showroom"></div>
  <div class="through"><button id="antes" aria-label="Figurinhas anteriores">←</button><span id="passo" role="status"></span><button id="depois" aria-label="Próximas figurinhas">→</button></div>
  <a id="amostraLoja" class="take" download="Reservado.png" href="amostras/Reservado.png">Baixar “Reservado!” grátis em PNG</a>
+ <div class="oferta-galeria">
+  <p id="conteudo-pack"><strong>91 figurinhas</strong> de atendimento e <strong>292 artes</strong> para divulgar sua loja.</p>
+  <a class="cta" data-comprar="4" aria-describedby="conteudo-pack pagamento-pack" href="https://members.ia.br/checkout/figurinhas-que-vendem-para-lojistas-stories-e-whatsapp-rrwxd?offer=5a97ca9c-2cff-448a-81e5-19ef80153c6e">Comprar o pack por R$&nbsp;19,90</a>
+  <small id="pagamento-pack">Pagamento único pelas 3 coleções.</small>
+ </div>
 </div></section>
 <dialog id="caso" aria-labelledby="nomeCaso">
 <header><h3 id="nomeCaso"></h3><button type="button" id="xcaso" aria-label="Fechar exemplo">×</button></header>
