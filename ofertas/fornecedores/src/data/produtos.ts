@@ -181,3 +181,10 @@ export const CIDADES = [
 
 export const brl = (v: number) =>
   v.toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
+
+// Resumo Pix das 13 ofertas avulsas da Cakto, conferido em 02/01/2027.
+// Revalidar ao trocar de oferta ou de política de taxa. Não incluir adicionais.
+const TAXA_PIX_CENTAVOS = 99;
+export const taxaPixCakto = brl(TAXA_PIX_CENTAVOS / 100);
+export const totalPixAvulsa = (preco: number) =>
+  (Math.round(preco * 100) + TAXA_PIX_CENTAVOS) / 100;

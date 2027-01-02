@@ -9,7 +9,7 @@ import {
   IconShield,
   IconArrow,
 } from "@/components/icons";
-import { brl } from "@/data/produtos";
+import { brl, taxaPixCakto, totalPixAvulsa } from "@/data/produtos";
 
 /** Exemplo do formato da tabela. Dados mascarados de propósito. */
 const AMOSTRA = [
@@ -132,10 +132,10 @@ export function CaixaOferta({
 
         <div className="my-8">
           <p className="mt-2 text-5xl font-extrabold tracking-tight text-ink-900 sm:text-6xl">
-            {brl(preco)}
+            {brl(totalPixAvulsa(preco))}
           </p>
           <p className="mt-2 text-sm text-ink-500">
-            lista avulsa
+            Total no Pix. Lista de {brl(preco)} + {taxaPixCakto} de taxa de serviço.
           </p>
         </div>
 
@@ -227,16 +227,16 @@ export function BarraFixa({
     <div className="fixed inset-x-0 bottom-0 z-50 border-t border-cream-200 bg-white/95 px-4 py-3 backdrop-blur sm:hidden">
       <div className="flex items-center gap-3">
         <div className="shrink-0">
-          <p className="text-[0.65rem] leading-none text-ink-400">{rotulo}</p>
+          <p className="text-[0.65rem] leading-none text-ink-400">{rotulo} · Pix</p>
           <p className="mt-1 text-lg font-extrabold leading-none text-ink-900">
-            {brl(preco)}
+            {brl(totalPixAvulsa(preco))}
           </p>
         </div>
         <a
           href={href}
           className="flex flex-1 items-center justify-center gap-1.5 rounded-lg bg-clay-600 px-4 py-3 text-center text-sm font-bold text-white transition active:translate-y-px"
         >
-          Ver total na Cakto
+          Ver na Cakto
           <IconArrow className="size-4" />
         </a>
       </div>

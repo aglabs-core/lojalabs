@@ -5,6 +5,8 @@ import {
   SEGMENTOS_COMBO,
   CIDADES,
   brl,
+  taxaPixCakto,
+  totalPixAvulsa,
   checkout,
 } from "@/data/produtos";
 import { SLUGS_COM_PAGINA } from "@/data/paginas";
@@ -306,8 +308,8 @@ export default function Home() {
             </div>
             <p className="max-w-sm text-xs leading-relaxed text-ink-500">
               O combo da Members reúne 12 segmentos. A lista do Brás é um recorte
-              regional vendido à parte. Antes de pagar uma avulsa, confira o
-              valor final e os itens selecionados na Cakto.
+              regional vendido à parte. Os totais no Pix das avulsas incluem a
+              taxa de serviço de {taxaPixCakto} da Cakto. Adicionais são opcionais.
             </p>
           </div>
 
@@ -339,7 +341,7 @@ export default function Home() {
                   )}
                 </span>
                 <span className="shrink-0 text-xs font-semibold text-ink-500 transition group-hover:text-clay-600">
-                  {brl(n.preco)}
+                  {brl(totalPixAvulsa(n.preco))} <span className="block text-right">no Pix</span>
                 </span>
                 <IconArrow className="size-3.5 shrink-0 text-ink-400 transition group-hover:translate-x-0.5 group-hover:text-clay-600" />
               </Tag>
