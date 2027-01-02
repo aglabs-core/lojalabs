@@ -788,6 +788,7 @@ body.ll-area #album .oferta-galeria{display:none}
     )
   );
   if (!origem) return;
+  if (document.currentScript) document.currentScript.dataset.entradaLoja = origem;
 
   const checkout = 'https://members.ia.br/checkout/figurinhas-que-vendem-para-lojistas-stories-e-whatsapp-rrwxd?offer=5a97ca9c-2cff-448a-81e5-19ef80153c6e';
   const ficha = 'https://members.ia.br/marketplace/figurinhas-que-vendem-para-lojistas-stories-e-whatsapp-rrwxd';
@@ -1139,5 +1140,6 @@ if('IntersectionObserver' in window){
 }
 })();
 </script>
+<script defer src="/loja-uso.js"></script>
 </body>
 </html>

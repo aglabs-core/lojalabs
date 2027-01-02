@@ -380,6 +380,7 @@ loadDemo();
     )
   );
   if (!campanha) return;
+  if (document.currentScript) document.currentScript.dataset.entradaLoja = campanha;
   const convite = document.querySelector('.offer a.btn');
   if (convite?.getAttribute('href') === '/figurinhas/?area=lojas&utm_source=lojalabs&utm_medium=referral&utm_campaign=figurinhas&utm_content=posts-para-loja') {
     convite.href = '/figurinhas/?area=lojas&' + campanha;
@@ -387,4 +388,5 @@ loadDemo();
 })();
 
 </script>
+<script defer src="/loja-uso.js"></script>
 </body></html>
