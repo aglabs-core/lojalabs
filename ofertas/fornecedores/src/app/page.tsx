@@ -271,7 +271,7 @@ export default function Home() {
                 {brl(COMBO.preco)}
               </p>
               <p className="mt-2 text-sm text-ink-500">
-                pagamento único · ou parcelado no cartão
+                pagamento único
               </p>
             </div>
 
