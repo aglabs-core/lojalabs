@@ -10,7 +10,7 @@ const ROTACAO_MS = 4200;
 /** Os quatro produtos que giram no card principal — os de maior volume. */
 const DESTAQUES = [
   {
-    etiqueta: "Mais completo",
+    etiqueta: "Combo",
     nome: "Combo Completo",
     contatos: COMBO.contatos,
     preco: COMBO.preco,
@@ -24,7 +24,7 @@ const DESTAQUES = [
     (slug, i) => {
       const n = NICHOS.find((x) => x.slug === slug)!;
       return {
-        etiqueta: ["Só São Paulo", "Maior volume", "Mais pedido"][i],
+        etiqueta: ["Recorte regional", "Moda feminina", "Acessórios"][i],
         nome: n.nome,
         contatos: n.contatos,
         preco: n.preco,
@@ -32,7 +32,7 @@ const DESTAQUES = [
         detalhe: n.chamada,
         chips:
           slug === "fornecedores-do-bras"
-            ? ["Brás", "18 segmentos", "Atacado SP"]
+            ? ["Brás", "18 grupos", "Atacado SP"]
             : slug === "moda-feminina"
               ? ["Brás", "Fortaleza", "Goiânia", "São Paulo"]
               : ["Calçados", "Bolsas", "Semijoias", "Bijuteria"],
@@ -152,16 +152,16 @@ export default function Hero() {
         </p>
 
         <h1 className="text-balance text-center text-4xl font-light leading-[1.05] tracking-tight text-ink-900 sm:text-6xl xl:text-7xl">
-          {COMBO.contatos.toLocaleString("pt-BR")} fornecedores,
+          {COMBO.contatos.toLocaleString("pt-BR")} registros,
           <br />
           <span className="font-semibold text-clay-600">
-            um toque de distância
+            12 segmentos de atacado
           </span>
         </h1>
 
         <p className="mx-auto mt-5 max-w-xl text-center text-pretty text-base leading-relaxed text-ink-700 sm:text-lg">
-          Atacado de moda com Instagram e WhatsApp clicáveis, separados por
-          segmento e cidade. Abra no celular e chame o fornecedor.
+          Peça duas cotações e compare o custo com frete antes de repor o estoque.
+          O PDF do combo reúne 1.675 registros com link e seis sem link.
         </p>
 
         <div className="mt-8 flex flex-col items-center gap-3">
@@ -169,18 +169,18 @@ export default function Hero() {
             href={CHECKOUT_COMBO}
             className="group flex items-center gap-2 rounded-xl bg-clay-600 px-7 py-3.5 text-base font-bold text-white shadow-[0_12px_34px_-14px_rgba(173,97,64,0.75)] transition hover:bg-clay-500 hover:shadow-[0_16px_40px_-14px_rgba(173,97,64,0.85)] active:translate-y-px"
           >
-            Quero a lista completa — {brl(COMBO.preco)}
+            Comprar por {brl(COMBO.preco)}
             <Zap className="size-4 transition-transform group-hover:translate-x-0.5" />
           </a>
           <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1.5 text-xs text-ink-500">
             <span className="inline-flex items-center gap-1.5">
-              <Zap className="size-3 text-clay-600" /> Entrega imediata
+              <Zap className="size-3 text-clay-600" /> PDF na Members
             </span>
             <span className="inline-flex items-center gap-1.5">
               <ShieldCheck className="size-3 text-clay-600" /> 7 dias de garantia
             </span>
             <span className="inline-flex items-center gap-1.5">
-              <MessageCircle className="size-3 text-sage-500" /> PIX na hora
+              <MessageCircle className="size-3 text-sage-500" /> Pix ou cartão
             </span>
           </div>
         </div>
@@ -213,13 +213,13 @@ export default function Hero() {
             <div
               className={`h-1.5 w-full bg-gradient-to-r ${atual.acento} transition-all duration-700`}
             />
-            <div className="p-6 sm:p-8">
+            <div className="p-5 sm:p-8">
               <div className="flex items-start justify-between gap-4">
                 <div className="min-w-0">
                   <span className="inline-block rounded-full bg-clay-100 px-2.5 py-1 text-[0.65rem] font-semibold uppercase tracking-wider text-clay-600">
                     {atual.etiqueta}
                   </span>
-                  <h2 className="mt-3 truncate text-xl font-bold text-ink-900 sm:text-2xl">
+                  <h2 className="mt-3 text-base font-bold text-ink-900 sm:text-2xl">
                     {atual.nome}
                   </h2>
                   <p className="mt-1 text-sm text-ink-500">{atual.detalhe}</p>
@@ -229,7 +229,7 @@ export default function Hero() {
                     {atual.contatos.toLocaleString("pt-BR")}
                   </p>
                   <p className="mt-1 text-[0.65rem] uppercase tracking-wider text-ink-400">
-                    contatos
+                    registros
                   </p>
                 </div>
               </div>
@@ -245,12 +245,12 @@ export default function Hero() {
                 ))}
               </div>
 
-              <div className="mt-6 flex items-center justify-between border-t border-cream-200 pt-5">
+              <div className="mt-6 flex items-center justify-between gap-2 border-t border-cream-200 pt-5">
                 <div>
                   <p className="text-[0.65rem] uppercase tracking-wider text-ink-400">
-                    pagamento único
+                    {atual.href === CHECKOUT_COMBO ? "Combo na Members" : "Avulsa na Cakto"}
                   </p>
-                  <p className="text-2xl font-extrabold text-ink-900">
+                  <p className="text-xl font-extrabold text-ink-900 sm:text-2xl">
                     {brl(atual.preco)}
                   </p>
                 </div>
@@ -261,6 +261,11 @@ export default function Hero() {
               </div>
             </div>
           </a>
+
+          <p className="relative mt-5 text-center text-xs text-ink-700">
+            Antes de pagar, confira o valor final do combo na Members ou da
+            lista avulsa na Cakto.
+          </p>
 
           {/* indicadores */}
           <div className="mt-7 flex items-center justify-center gap-2.5">

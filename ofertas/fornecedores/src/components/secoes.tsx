@@ -14,9 +14,9 @@ import { brl } from "@/data/produtos";
 /** Exemplo do formato da tabela. Dados mascarados de propósito. */
 const AMOSTRA = [
   { n: "Fornecedor A", seg: "Moda Feminina", ig: "@•••••••••••", wpp: "(11) 9••••-••••" },
-  { n: "Fornecedor B", seg: "Plus Size", ig: "@••••••••", wpp: "(85) 9••••-••••" },
-  { n: "Fornecedor C", seg: "Jeans", ig: "@•••••••••••••", wpp: "(11) 9••••-••••" },
-  { n: "Fornecedor D", seg: "Calçados", ig: "@••••••••••", wpp: "(62) 9••••-••••" },
+  { n: "Fornecedor B", seg: "Plus Size", ig: "@••••••••", wpp: "Sem número" },
+  { n: "Fornecedor C", seg: "Jeans", ig: "Sem perfil", wpp: "(11) 9••••-••••" },
+  { n: "Fornecedor D", seg: "Calçados", ig: "@••••••••••", wpp: "Sem número" },
 ];
 
 export function AmostraFormato() {
@@ -27,7 +27,7 @@ export function AmostraFormato() {
           Exemplo do formato
         </span>
         <span className="text-[0.65rem] text-ink-400">
-          dados ocultos nesta prévia
+          dados ilustrativos
         </span>
       </div>
       <div className="divide-y divide-cream-200">
@@ -51,7 +51,7 @@ export function AmostraFormato() {
         ))}
       </div>
       <p className="border-t border-cream-200 px-5 py-3 text-[0.7rem] leading-relaxed text-ink-400">
-        Na lista completa, cada @ e cada telefone é um link real e clicável.
+        Exemplo ilustrativo. Os canais disponíveis variam de uma linha para outra.
       </p>
     </Card>
   );
@@ -59,16 +59,16 @@ export function AmostraFormato() {
 
 const PASSOS = [
   {
-    t: "Você paga no PIX",
-    d: "Aprovação em poucos minutos. Cartão também funciona, com parcelamento.",
+    t: "Escolha como pagar",
+    d: "Confira o valor final e a forma de pagamento antes de concluir.",
   },
   {
-    t: "O acesso chega no e-mail",
-    d: "Um link com o PDF completo. Não expira e abre quantas vezes quiser.",
+    t: "Confira seu e-mail",
+    d: "Após a aprovação, consulte as instruções da Cakto no e-mail da compra.",
   },
   {
-    t: "Você chama no WhatsApp",
-    d: "Abre no segmento que vende, toca no contato e negocia direto.",
+    t: "Peça uma cotação",
+    d: "Escolha uma referência e pergunte sobre pedido mínimo, frete e prazo.",
   },
 ];
 
@@ -110,13 +110,11 @@ export function ComoFunciona() {
 
 export function CaixaOferta({
   titulo,
-  precoDe,
   preco,
   href,
   nota,
 }: {
   titulo: string;
-  precoDe?: number;
   preco: number;
   href: string;
   nota?: string;
@@ -133,23 +131,15 @@ export function CaixaOferta({
         </h2>
 
         <div className="my-8">
-          {precoDe && (
-            <p className="text-sm text-ink-400">
-              Comprando separado sairia{" "}
-              <span className="line-through decoration-ink-400">
-                {brl(precoDe)}
-              </span>
-            </p>
-          )}
           <p className="mt-2 text-5xl font-extrabold tracking-tight text-ink-900 sm:text-6xl">
             {brl(preco)}
           </p>
           <p className="mt-2 text-sm text-ink-500">
-            pagamento único · ou parcelado no cartão
+            lista avulsa
           </p>
         </div>
 
-        <CtaButton href={href} sub="Você recebe o acesso por e-mail">
+        <CtaButton href={href} sub="Ver pagamento na Cakto">
           Comprar agora
         </CtaButton>
 
@@ -246,7 +236,7 @@ export function BarraFixa({
           href={href}
           className="flex flex-1 items-center justify-center gap-1.5 rounded-lg bg-clay-600 px-4 py-3 text-center text-sm font-bold text-white transition active:translate-y-px"
         >
-          Quero minha lista
+          Ver total na Cakto
           <IconArrow className="size-4" />
         </a>
       </div>

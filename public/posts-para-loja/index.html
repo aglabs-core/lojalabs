@@ -367,5 +367,26 @@ on('baixar','click',()=>{
 });
 loadDemo();
 
+// A oficina conserva a indicação original nas demais visitas.
+(() => {
+  const campanhas = [
+    'utm_source=instagram&utm_medium=organic_social&utm_campaign=fig_oficina_01&utm_content=agl_story',
+    'utm_source=youtube&utm_medium=organic_social&utm_campaign=fig_lojas_yt_oficina&utm_content=oficina'
+  ];
+  const entrada = new URLSearchParams(location.search);
+  const campanha = campanhas.find(modelo =>
+    Array.from(new URLSearchParams(modelo)).every(([chave, valor]) =>
+      entrada.getAll(chave).length === 1 && entrada.get(chave) === valor
+    )
+  );
+  if (!campanha) return;
+  if (document.currentScript) document.currentScript.dataset.entradaLoja = campanha;
+  const convite = document.querySelector('.offer a.btn');
+  if (convite?.getAttribute('href') === '/figurinhas/?area=lojas&utm_source=lojalabs&utm_medium=referral&utm_campaign=figurinhas&utm_content=posts-para-loja') {
+    convite.href = '/figurinhas/?area=lojas&' + campanha;
+  }
+})();
+
 </script>
+<script defer src="/loja-uso.js"></script>
 </body></html>

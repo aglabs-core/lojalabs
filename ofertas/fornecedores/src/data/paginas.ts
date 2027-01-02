@@ -28,19 +28,19 @@ export type ConteudoNicho = {
 export const PAGINAS: Record<string, ConteudoNicho> = {
   "fornecedores-do-bras": {
     seoTitle:
-      "Fornecedores do Brás: 1.169 Contatos Diretos no Atacado (Edição 2026)",
+      "Fornecedores do Brás: 1.169 Registros no Atacado (Edição 2026)",
     seoDesc:
-      "Lista com 1.169 fornecedores do Brás e região, em 18 segmentos, com Instagram e WhatsApp clicáveis. Negocie por WhatsApp sem precisar ir a São Paulo.",
-    h1: "1.169 fornecedores do",
-    h1Destaque: "Brás, no seu WhatsApp",
-    sub: "O maior polo de moda no atacado do país, organizado em 18 segmentos. Você fala com o fornecedor direto, sem atravessador e sem pegar estrada.",
+      "PDF com 1.169 registros de fornecedores do Brás e região em 18 grupos. Os canais de contato variam por fornecedor.",
+    h1: "1.169 registros do",
+    h1Destaque: "Brás e região",
+    sub: "Use os 18 grupos para planejar sua visita ao Brás ou pedir uma cotação antes de viajar.",
     paraQuem: [
       "Quer comprar no Brás mas mora longe de São Paulo",
       "Já foi ao Brás e se perdeu no meio das galerias",
       "Está montando o estoque inicial da sua loja",
       "Quer comparar preço entre vários fornecedores antes de fechar",
     ],
-    quebraTitulo: "Os 18 segmentos do Brás",
+    quebraTitulo: "Os 18 grupos da lista do Brás",
     quebra: [
       { nome: "Moda Feminina", n: 786 },
       { nome: "Jeans", n: 63 },
@@ -64,30 +64,30 @@ export const PAGINAS: Record<string, ConteudoNicho> = {
     faq: [
       {
         q: "Preciso viajar até o Brás para comprar?",
-        a: "Não. Todos os contatos têm WhatsApp ou Instagram, e boa parte dos fornecedores do Brás fecha pedido por mensagem e envia por transportadora. Se você for presencialmente, a lista serve como roteiro para não perder tempo.",
+        a: "Use a lista para consultar disponibilidade e envio antes da viagem. Se preferir ir pessoalmente, confirme endereço e horário antes de sair.",
       },
       {
         q: "Qual a diferença dessa lista para o Combo Completo?",
-        a: "Esta é focada no Brás e região de São Paulo. O Combo tem 1.681 contatos e inclui fornecedores de Fortaleza, Goiânia e outras cidades, além de segmentos que aqui aparecem em menor número, como calçados e beleza.",
+        a: "A avulsa cobre o Brás e a região em 18 grupos. O combo da Members reúne 1.681 registros em 12 segmentos de várias regiões. Pode haver fornecedores em comum.",
       },
     ],
   },
 
   "moda-feminina": {
     seoTitle:
-      "Fornecedores de Moda Feminina no Atacado: 987 Contatos (Edição 2026)",
+      "Fornecedores de Moda Feminina no Atacado: 987 Registros (Edição 2026)",
     seoDesc:
-      "987 fornecedores de moda feminina no atacado, do Brás a Fortaleza e Goiânia, com Instagram e WhatsApp clicáveis. Entrega imediata em PDF.",
-    h1: "987 fornecedores de",
+      "PDF com 987 registros de fornecedores de moda feminina no atacado, do Brás a Fortaleza e Goiânia. Os canais de contato variam por fornecedor.",
+    h1: "987 registros de",
     h1Destaque: "moda feminina no atacado",
-    sub: "O segmento que mais gira na revenda, com contatos em quatro polos do país. De peça básica a festa — tudo com o @ e o WhatsApp na mão.",
+    sub: "Filtre sua pesquisa por região. Compare o mesmo tipo de peça em duas cidades e veja como o frete muda o custo por unidade.",
     paraQuem: [
       "Revende roupa feminina pelo Instagram ou WhatsApp",
       "Quer sair do fornecedor único e ter opção de preço",
       "Está começando e não sabe onde comprar barato",
       "Quer testar peça nova sem comprar lote grande",
     ],
-    quebraTitulo: "Onde estão os 987 fornecedores",
+    quebraTitulo: "987 registros por região",
     quebra: [
       { nome: "São Paulo — Brás", n: 541 },
       { nome: "São Paulo (outras regiões)", n: 254 },
@@ -99,30 +99,30 @@ export const PAGINAS: Record<string, ConteudoNicho> = {
     faq: [
       {
         q: "Serve para quem vende só pelo Instagram?",
-        a: "Sim — é justamente o caso mais comum. Boa parte desses fornecedores atende revendedora que vende por rede social, com pedido mínimo baixo, e vários mandam foto do mostruário no WhatsApp para você repassar.",
+        a: "Sim. Peça o catálogo e confirme se você pode usar as fotos dos produtos na sua loja.",
       },
       {
         q: "Tem fornecedor fora de São Paulo?",
-        a: "Tem. Além dos 795 de São Paulo, a lista traz 62 de Fortaleza, 43 de Goiânia e 86 de outras cidades — útil para reduzir frete dependendo de onde você mora.",
+        a: "Sim. O recorte reúne 795 registros de São Paulo, 62 de Fortaleza, 43 de Goiânia, um de Minas e 86 de outras localidades.",
       },
     ],
   },
 
   "moda-masculina-streetwear": {
     seoTitle:
-      "Fornecedores de Moda Masculina e Streetwear: 145 Contatos no Atacado",
+      "Fornecedores de Moda Masculina e Streetwear: 145 Registros no Atacado",
     seoDesc:
-      "145 fornecedores de moda masculina e streetwear no atacado, com Instagram e WhatsApp clicáveis. Camiseta, moletom e peças de marca no atacado.",
-    h1: "145 fornecedores de",
-    h1Destaque: "masculina e streetwear",
-    sub: "Camiseta, moletom, bermuda e peça de marca no atacado. Um nicho com menos revendedor disputando e ticket médio mais alto que o feminino.",
+      "PDF com 145 registros de fornecedores de moda masculina e streetwear no atacado. Os canais de contato variam por fornecedor.",
+    h1: "145 registros de",
+    h1Destaque: "moda masculina e streetwear",
+    sub: "Procure camisetas, bermudas e moletons. Compare o pedido mínimo e a grade que cada fornecedor oferece.",
     paraQuem: [
       "Vende roupa masculina e não acha fornecedor bom",
-      "Quer entrar em streetwear, que tem menos concorrência",
+      "Quer comparar peças de streetwear",
       "Já vende feminino e quer abrir uma segunda linha",
       "Procura fornecedor fora de São Paulo",
     ],
-    quebraTitulo: "Onde estão os 145 fornecedores",
+    quebraTitulo: "145 registros por região",
     quebra: [
       { nome: "Outras cidades", n: 88 },
       { nome: "São Paulo — Brás", n: 50 },
@@ -131,30 +131,30 @@ export const PAGINAS: Record<string, ConteudoNicho> = {
     faq: [
       {
         q: "Tem fornecedor de peça de marca?",
-        a: "A lista inclui atacadistas e marcas de streetwear que vendem no atacado. Sobre autenticidade, política de revenda e exigência de CNPJ, cada fornecedor tem a sua regra — pergunte direto no WhatsApp antes de fechar.",
+        a: "Consulte cada fornecedor sobre a origem das peças, a emissão de nota fiscal e as condições para revenda.",
       },
       {
         q: "A maioria é de São Paulo?",
-        a: "Não. Neste segmento a maior parte está fora de São Paulo: são 88 contatos em outras cidades contra 57 na capital, o que ajuda quem quer diversificar frete e prazo.",
+        a: "Há 88 registros em outras cidades e 57 na capital paulista. Compare prazo e frete para o seu endereço.",
       },
     ],
   },
 
   "calcados-bolsas-acessorios": {
     seoTitle:
-      "Fornecedores de Calçados, Bolsas e Semijoias no Atacado: 119 Contatos",
+      "Fornecedores de Calçados, Bolsas e Semijoias no Atacado: 119 Registros",
     seoDesc:
-      "119 fornecedores de calçados, bolsas, semijoias e bijuteria no atacado, com Instagram e WhatsApp clicáveis. Entrega imediata em PDF.",
-    h1: "119 fornecedores de",
+      "PDF com 119 registros de fornecedores de calçados, bolsas, semijoias e bijuteria no atacado. Os canais de contato variam por fornecedor.",
+    h1: "119 registros de",
     h1Destaque: "calçados, bolsas e semijoias",
-    sub: "O complemento que aumenta o ticket de quem já vende roupa. Cliente que compra vestido leva bolsa junto — e acessório tem margem melhor.",
+    sub: "Quer montar um conjunto com bolsa e calçado? Compare opções de grade, prazo e pedido mínimo antes de fechar o kit.",
     paraQuem: [
       "Já vende roupa e quer aumentar o valor de cada venda",
-      "Quer vender semijoia, que tem margem alta e frete barato",
+      "Quer comparar o custo de revenda de semijoias",
       "Procura calçado no atacado com pedido mínimo baixo",
       "Quer montar kit (roupa + acessório) para vender mais caro",
     ],
-    quebraTitulo: "A divisão dos 119 fornecedores",
+    quebraTitulo: "119 registros por categoria",
     quebra: [
       { nome: "Calçados", n: 56 },
       { nome: "Bolsas e Acessórios", n: 51 },
@@ -163,30 +163,30 @@ export const PAGINAS: Record<string, ConteudoNicho> = {
     faq: [
       {
         q: "Dá para comprar calçado sem fechar grade inteira?",
-        a: "Depende do fornecedor. Alguns trabalham com grade fechada (uma numeração de cada), outros aceitam pedido avulso. Como você tem o WhatsApp de 56 fornecedores de calçado, dá para perguntar em vários e escolher a condição que cabe no seu caixa.",
+        a: "Depende do fornecedor. Pergunte se aceita pares avulsos e se permite escolher a numeração antes de calcular o pedido mínimo.",
       },
       {
         q: "Semijoia vale a pena para quem está começando?",
-        a: "É o item com melhor relação margem/frete da lista: ocupa pouco espaço, quebra pouco e o valor agregado é alto. Por isso muita revendedora começa por acessório antes de estocar roupa.",
+        a: "Compare o custo por peça com frete, embalagem e trocas. Para testar a procura, verifique se é possível começar com poucas unidades.",
       },
     ],
   },
 
   "moda-infantil-bebe": {
     seoTitle:
-      "Fornecedores de Moda Infantil e Bebê no Atacado: 87 Contatos Diretos",
+      "Fornecedores de Moda Infantil e Bebê no Atacado: 87 Registros",
     seoDesc:
-      "87 fornecedores de moda infantil, bebê, gestante e mãe e filha no atacado, com Instagram e WhatsApp clicáveis. Entrega imediata.",
-    h1: "87 fornecedores de",
+      "PDF com 87 registros de fornecedores de moda infantil, bebê, gestante e mãe e filha no atacado. Os canais de contato variam por fornecedor.",
+    h1: "87 registros de",
     h1Destaque: "moda infantil e bebê",
-    sub: "Infantil, bebê, gestante e mãe e filha. Um nicho que repete compra sozinho: criança cresce e a mãe volta a comprar a cada estação.",
+    sub: "Para repor as peças que mais saem, pergunte se pode combinar tamanhos de bebê e infantil no mesmo pedido.",
     paraQuem: [
       "Vende para mães e quer variedade de tamanho",
       "Quer um nicho com recompra natural",
       "Procura enxoval de bebê no atacado",
       "Quer entrar em mãe e filha, que vende conjunto",
     ],
-    quebraTitulo: "Onde estão os 87 fornecedores",
+    quebraTitulo: "87 registros por região",
     quebra: [
       { nome: "São Paulo — Brás", n: 59 },
       { nome: "Outras cidades", n: 19 },
@@ -196,26 +196,26 @@ export const PAGINAS: Record<string, ConteudoNicho> = {
     faq: [
       {
         q: "Tem fornecedor de enxoval e gestante?",
-        a: "Sim, a lista cobre infantil, bebê, gestante e mãe e filha. A quantidade por subsegmento varia — o índice do PDF mostra onde está cada um antes de você começar a chamar.",
+        a: "A lista reúne referências de moda infantil, bebê, gestante e mãe e filha. Confirme tamanhos e modelos com o fornecedor.",
       },
     ],
   },
 
   "importados-multimarcas": {
     seoTitle:
-      "Fornecedores de Importados e Multimarcas no Atacado: 66 Contatos",
+      "Fornecedores de Importados e Multimarcas no Atacado: 66 Registros",
     seoDesc:
-      "66 fornecedores de importados, multimarcas, outlet e premium no atacado, com Instagram e WhatsApp clicáveis. Entrega imediata em PDF.",
-    h1: "66 fornecedores de",
+      "PDF com 66 registros de fornecedores de importados, multimarcas, outlet e premium no atacado. Os canais de contato variam por fornecedor.",
+    h1: "66 registros de",
     h1Destaque: "importados e multimarcas",
-    sub: "Importado, multimarca, outlet e premium. Ticket mais alto por peça e um público que pesquisa menos preço do que o de moda básica.",
+    sub: "Compare procedência, prazo de entrega e condições de troca ao pesquisar marcas e pontas de estoque.",
     paraQuem: [
       "Quer vender peça de ticket mais alto",
       "Já tem clientela e quer subir o padrão do que oferece",
       "Procura outlet e ponta de estoque de marca",
       "Quer fugir da guerra de preço da moda básica",
     ],
-    quebraTitulo: "Onde estão os 66 fornecedores",
+    quebraTitulo: "66 registros por região",
     quebra: [
       { nome: "Outras cidades", n: 60 },
       { nome: "São Paulo — Brás", n: 5 },
@@ -224,29 +224,29 @@ export const PAGINAS: Record<string, ConteudoNicho> = {
     faq: [
       {
         q: "São produtos originais?",
-        a: "Não temos como atestar a procedência do que cada fornecedor vende — não há vínculo comercial com nenhum deles. Peça nota fiscal e informação de origem antes de comprar, principalmente em peça de marca.",
+        a: "A lista não certifica a origem das peças. Verifique a procedência de cada modelo com o fornecedor.",
       },
       {
         q: "Por que quase nenhum é do Brás?",
-        a: "Porque importado e multimarca se concentram em outros polos, não no Brás. Dos 66 contatos, 60 estão fora de São Paulo — é um perfil de fornecedor diferente do resto da lista.",
+        a: "A lista apresenta 60 dos 66 registros fora de São Paulo. Confirme a cidade de envio de cada pedido.",
       },
     ],
   },
 
   "fornecedores-de-jeans": {
-    seoTitle: "Fornecedores de Jeans no Atacado: 64 Contatos Diretos (2026)",
+    seoTitle: "Fornecedores de Jeans no Atacado: 64 Registros (2026)",
     seoDesc:
-      "64 fornecedores de jeans feminino, masculino e denim no atacado, com Instagram e WhatsApp clicáveis. Entrega imediata em PDF.",
-    h1: "64 fornecedores de",
+      "PDF com 64 registros de fornecedores de jeans feminino, masculino e denim no atacado. Os canais de contato variam por fornecedor.",
+    h1: "64 registros de",
     h1Destaque: "jeans no atacado",
-    sub: "Jeans feminino, masculino e denim. A peça que mais sai o ano inteiro e a que a cliente menos negocia preço — desde que sirva bem.",
+    sub: "Pergunte se o pedido permite misturar lavagens e tamanhos. Uma grade fechada muda o custo do seu estoque.",
     paraQuem: [
       "Vende jeans e quer fornecedor com modelagem boa",
       "Cansou de receber peça com caimento ruim",
       "Quer comparar preço entre fábricas antes de fechar",
       "Procura jeans em vários tamanhos, inclusive plus",
     ],
-    quebraTitulo: "Onde estão os 64 fornecedores",
+    quebraTitulo: "64 registros por região",
     quebra: [
       { nome: "São Paulo — Brás", n: 44 },
       { nome: "São Paulo (outras regiões)", n: 19 },
@@ -255,26 +255,26 @@ export const PAGINAS: Record<string, ConteudoNicho> = {
     faq: [
       {
         q: "Tem fábrica ou só revendedor?",
-        a: "A lista mistura fábricas e atacadistas. Quem compra de fábrica costuma conseguir preço melhor a partir de um volume maior — pergunte no WhatsApp qual é o caso e qual o pedido mínimo.",
+        a: "Use a lista para perguntar se a empresa fabrica ou distribui as peças. Compare o pedido mínimo e o custo total de cada opção.",
       },
     ],
   },
 
   "moda-plus-size": {
     seoTitle:
-      "Fornecedores de Moda Plus Size no Atacado: 63 Contatos Diretos (2026)",
+      "Fornecedores de Moda Plus Size no Atacado: 63 Registros (2026)",
     seoDesc:
-      "63 fornecedores de moda plus size no atacado, no Brás, Goiânia e Fortaleza, com Instagram e WhatsApp clicáveis. Entrega imediata em PDF.",
-    h1: "63 fornecedores de",
+      "PDF com 63 registros de fornecedores de moda plus size no atacado, incluindo Brás, Goiânia e Fortaleza. Os canais de contato variam por fornecedor.",
+    h1: "63 registros de",
     h1Destaque: "moda plus size",
-    sub: "Um nicho com demanda alta e pouca oferta boa. A cliente plus size é fiel a quem tem numeração de verdade — e volta sempre.",
+    sub: "Peça a tabela em centímetros antes de comparar numerações. Confirme quais tamanhos podem entrar no mesmo pedido.",
     paraQuem: [
       "Vende plus size e sofre para achar fornecedor",
       "Quer um nicho com menos concorrência que a moda comum",
       "Procura numeração acima do 46 no atacado",
       "Já tem clientela plus e quer ampliar o mix",
     ],
-    quebraTitulo: "Onde estão os 63 fornecedores",
+    quebraTitulo: "63 registros por região",
     quebra: [
       { nome: "São Paulo — Brás", n: 32 },
       { nome: "São Paulo (outras regiões)", n: 17 },
@@ -285,7 +285,7 @@ export const PAGINAS: Record<string, ConteudoNicho> = {
     faq: [
       {
         q: "Vai até que numeração?",
-        a: "Varia por fornecedor. Alguns trabalham até o 48, outros vão além. Como a lista traz o WhatsApp de todos, dá para perguntar a grade antes de comprar em vez de descobrir depois que a peça chegou.",
+        a: "A grade varia por fornecedor. Peça as medidas de busto, cintura e quadril em centímetros e confirme o estoque de cada tamanho.",
       },
     ],
   },
