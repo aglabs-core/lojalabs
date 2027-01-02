@@ -54,6 +54,10 @@
     try { cookies=document.cookie; } catch { return; }
     for (const pair of cookies.split(';')) {
       const n = pair.split('=')[0].trim();
+      if (n==='_ga_QGMEW8RXQW') {
+        for(const dominio of ['', '; Domain=lojalabs.com.br'])
+          document.cookie=n+'=; Path=/; Max-Age=0; SameSite=Lax; Secure'+dominio;
+      }
       if (/^(?:llf|llteste)_+ga(?:_QGMEW8RXQW)?$/.test(n))
         document.cookie = n+'=; Path=/; Max-Age=0; SameSite=Lax; Secure';
     }
@@ -64,13 +68,17 @@
     window['ga-disable-'+id] = false;
     if (iniciou) return;
     iniciou = true;
+    // O carregador pode criar a primeira visualização antes de processar config.
+    // Aplicar as restrições também ao escopo global, antes de iniciar a biblioteca.
+    const padrao = {...dados,...origem,send_page_view:false,allow_google_signals:false,
+      allow_ad_personalization_signals:false,ignore_referrer:true,
+      cookie_prefix:qa?'llteste':'llf',cookie_domain:'none',cookie_expires:60*60*24*90,cookie_update:false,
+      ...(qa?{debug_mode:true, cookie_expires:60}:{})};
+    tag('set',padrao);
     tag('consent','default',{analytics_storage:'granted',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
     tag('set','ads_data_redaction',true);
     tag('js',new Date());
-    tag('config',id,{...dados,...origem,send_page_view:false,allow_google_signals:false,
-      allow_ad_personalization_signals:false,ignore_referrer:true,
-      cookie_prefix:qa?'llteste':'llf',cookie_domain:'none',cookie_expires:60*60*24*90,cookie_update:false,
-      ...(qa?{debug_mode:true, cookie_expires:60}:{})});
+    tag('config',id,padrao);
     enviar('page_view');
     const s=document.createElement('script');
     s.async=true;s.referrerPolicy='no-referrer';
