@@ -5,7 +5,7 @@ import { notFound } from "next/navigation";
 import { ArrowRight, Zap, ShieldCheck, MessageCircle } from "lucide-react";
 
 import { PAGINAS, SLUGS_COM_PAGINA } from "@/data/paginas";
-import { NICHOS, COMBO, CHECKOUT_COMBO, brl, checkout } from "@/data/produtos";
+import { NICHOS, COMBO, CHECKOUT_COMBO, brl, checkout, taxaPixCakto, totalPixAvulsa } from "@/data/produtos";
 import { Section, Eyebrow, H2, AccentRule } from "@/components/primitives";
 import {
   AmostraFormato,
@@ -90,7 +90,7 @@ export default async function PaginaNicho({
         brand: { "@type": "Brand", name: "Fornecedores 2026" },
         offers: {
           "@type": "Offer",
-          price: n.preco.toFixed(2),
+          price: totalPixAvulsa(n.preco).toFixed(2),
           priceCurrency: "BRL",
           availability: "https://schema.org/InStock",
           url: checkout(n.offerId),
@@ -187,10 +187,10 @@ export default async function PaginaNicho({
                   href={checkout(n.offerId)}
                   className="group flex items-center gap-2 rounded-xl bg-clay-600 px-7 py-3.5 text-base font-bold text-white shadow-[0_12px_34px_-14px_rgba(157,85,51,0.75)] transition hover:bg-clay-500 active:translate-y-px"
                 >
-                  Ver avulsa por {brl(n.preco)}
+                  Ver lista · {brl(totalPixAvulsa(n.preco))} no Pix
                   <Zap className="size-4 transition-transform group-hover:translate-x-0.5" />
                 </a>
-                <p className="text-xs text-ink-700">Confira o valor final e os itens selecionados na Cakto antes de pagar.</p>
+                <p className="text-xs text-ink-700">Lista de {brl(n.preco)} + {taxaPixCakto} de taxa de serviço da Cakto. Adicionais são opcionais.</p>
                 <div className="flex flex-wrap items-center gap-x-4 gap-y-1.5 text-xs text-ink-500">
                   <span className="inline-flex items-center gap-1.5">
                     <Zap className="size-3 text-clay-600" /> Lista em PDF
@@ -219,9 +219,9 @@ export default async function PaginaNicho({
                 </div>
                 <div className="text-right">
                   <p className="text-2xl font-extrabold text-ink-900">
-                    {brl(n.preco)}
+                    {brl(totalPixAvulsa(n.preco))}
                   </p>
-                  <p className="text-[0.65rem] text-ink-400">lista avulsa</p>
+                  <p className="text-[0.65rem] text-ink-400">total no Pix</p>
                 </div>
               </div>
 
@@ -313,7 +313,7 @@ export default async function PaginaNicho({
           titulo={n.nome}
           preco={n.preco}
           href={checkout(n.offerId)}
-          nota="Confira o valor final da lista avulsa na Cakto antes de pagar."
+          nota="Adicionais são opcionais. Confira os itens no resumo antes de pagar."
         />
       </Section>
 
@@ -365,7 +365,7 @@ export default async function PaginaNicho({
                   {o.curto}
                 </span>
                 <span className="shrink-0 text-xs font-semibold text-ink-500">
-                  {brl(o.preco)}
+                  {brl(totalPixAvulsa(o.preco))} <span className="block text-right">no Pix</span>
                 </span>
               </Link>
             ))}

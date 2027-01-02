@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import { ArrowRight, Zap, ShieldCheck, MessageCircle } from "lucide-react";
-import { COMBO, NICHOS, CHECKOUT_COMBO, brl, checkout } from "@/data/produtos";
+import { COMBO, NICHOS, CHECKOUT_COMBO, brl, checkout, taxaPixCakto, totalPixAvulsa } from "@/data/produtos";
 
 const ROTACAO_MS = 4200;
 
@@ -27,7 +27,7 @@ const DESTAQUES = [
         etiqueta: ["Recorte regional", "Moda feminina", "Acessórios"][i],
         nome: n.nome,
         contatos: n.contatos,
-        preco: n.preco,
+        preco: totalPixAvulsa(n.preco),
         href: checkout(n.offerId),
         detalhe: n.chamada,
         chips:
@@ -248,7 +248,7 @@ export default function Hero() {
               <div className="mt-6 flex items-center justify-between gap-2 border-t border-cream-200 pt-5">
                 <div>
                   <p className="text-[0.65rem] uppercase tracking-wider text-ink-400">
-                    {atual.href === CHECKOUT_COMBO ? "Combo na Members" : "Avulsa na Cakto"}
+                    {atual.href === CHECKOUT_COMBO ? "Combo na Members" : "Total no Pix"}
                   </p>
                   <p className="text-xl font-extrabold text-ink-900 sm:text-2xl">
                     {brl(atual.preco)}
@@ -263,12 +263,13 @@ export default function Hero() {
           </a>
 
           <p className="relative mt-5 text-center text-xs text-ink-700">
-            Antes de pagar, confira o valor final do combo na Members ou da
-            lista avulsa na Cakto.
+            {atual.href === CHECKOUT_COMBO
+              ? "Antes de pagar, confira o valor final do combo na Members."
+              : <>Inclui {taxaPixCakto} de taxa de serviço da Cakto. Adicionais são opcionais.</>}
           </p>
 
           {/* indicadores */}
-          <div className="mt-7 flex items-center justify-center gap-2.5">
+          <div className="relative mt-7 flex items-center justify-center gap-2.5">
             {DESTAQUES.map((d, i) => (
               <button
                 key={d.nome}
