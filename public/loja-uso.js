@@ -106,6 +106,14 @@
     aviso.classList.remove('ll-inline');document.body.append(aviso);aviso.hidden=false;
     if (de) { nao.focus({preventScroll:true});return; }
     // Em telas curtas o aviso entra no fluxo, sem encobrir um botão ou campo.
+    if (loja && location.hash==='#artes' && !document.body.classList.contains('ll-area')) {
+      // A navegação por âncora só termina após a carga. Não deixar a escolha na seção anterior.
+      if (innerHeight<790 || innerWidth<355) {
+        aviso.classList.add('ll-inline');
+        document.getElementById('album').after(aviso);
+      }
+      return;
+    }
     const box=aviso.getBoundingClientRect();
     const coberto=Array.from(document.querySelectorAll('main a,header a,main button,main input,main textarea,header button,#sticky.show a')).find(e=>{
       const r=e.getBoundingClientRect();
