@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { DadosComerciais } from "@/components/dados-comerciais";
 import { flushSync } from "react-dom";
 import { useRef, useState } from "react";
 import {
@@ -351,6 +352,7 @@ export function StoreFooter({ clear }: { clear: () => void }) {
         </nav>
       </div>
       <div className="wrap copyright">
+        <DadosComerciais />
         © AG LABS Intelligence LTDA
         <a href="#topo">
           Voltar ao topo <ArrowUp />
