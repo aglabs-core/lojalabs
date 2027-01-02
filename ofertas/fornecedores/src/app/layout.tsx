@@ -12,13 +12,13 @@ const inter = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   alternates: { canonical: url("/") },
-  title: "1.681 Fornecedores de Moda no Atacado — Contatos Diretos | Edição 2026",
+  title: "Fornecedores de moda no atacado em 12 segmentos | Edição 2026",
   description:
-    "Lista com 1.681 contatos diretos de fornecedores de moda no atacado, com Instagram e WhatsApp clicáveis, organizados por 12 segmentos. Entrega imediata em PDF.",
+    "Compare referências de atacado em 12 segmentos. A lista em PDF tem 1.681 registros, dos quais 1.675 têm link. Acesso pela Members.",
   openGraph: {
-    title: "1.681 Fornecedores de Moda no Atacado — Edição 2026",
+    title: "Fornecedores de moda no atacado em 12 segmentos — Edição 2026",
     description:
-      "Contatos diretos com Instagram e WhatsApp clicáveis, organizados por segmento e cidade. Entrega imediata.",
+      "Consulte 12 segmentos de atacado em PDF. Os canais de contato variam por fornecedor.",
     type: "website",
     locale: "pt_BR",
   },
